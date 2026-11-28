@@ -56,6 +56,7 @@ button { font-family: inherit; }
 
 .bar { position: sticky; top: 0; z-index: 20; background: var(--bg); padding-top: env(safe-area-inset-top, 0px); }
 .bar.tinted { background: var(--course); color: var(--on-course); }
+.bar.tinted + .k-desk { margin-top: -1px; }
 .owl-mark { flex: none; }
 .bar.tinted .owl-mark { box-sizing: content-box; padding: 2px; border-radius: 8px; background: #fffdf8; }
 .bar .wrap { display: flex; align-items: center; gap: 8px; min-height: 56px; }
@@ -508,6 +509,112 @@ footer { color: var(--muted); font-size: 15px; }
 .pdf-view img { display: block; width: 100%; height: auto; margin: 0 auto 8px; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.35); }
 .pdf-msg { margin: 24px 8px; color: #fff; font: 600 16px var(--body); text-align: center; }
 .pdf-msg a { color: #fff; }
+
+/* ===== Course page: the course desk (draft 28/11). The course colour is a felt mat, its object lies on it, a wooden edge below.
+   The top follows the student's questions in order: when is the next class, what to do now, what is the next date. ===== */
+.k-wrap { max-width: 680px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.k-desk { color: #fff; background: radial-gradient(120% 80% at 80% 0%, rgba(255,255,255,.14), rgba(255,255,255,0) 60%), repeating-radial-gradient(circle at 30% 40%, rgba(0,0,0,.035) 0 1px, rgba(0,0,0,0) 1px 3px), var(--course); }
+.k-hero { display: grid; grid-template-columns: minmax(0,1fr) 78px; gap: 12px; align-items: center; padding: 4px 0 14px; }
+.k-hero h1 { font-size: 25px; line-height: 1.15; padding: 0; }
+.k-hero p { margin: 3px 0 0; font-size: 15px; opacity: .88; }
+.k-thing { position: relative; display: grid; place-items: center; width: 78px; aspect-ratio: 1; rotate: -9deg; container-type: inline-size;
+  filter: drop-shadow(0 2px 1px rgba(0,0,0,.35)) drop-shadow(0 10px 10px rgba(0,0,0,.35)); }
+.k-thing svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.k-thing .lab { position: relative; display: grid; justify-items: center; line-height: .95; font-family: "Karantina", var(--title); font-weight: 700; }
+.k-thing .lab small { font-size: 12.9cqw; opacity: .9; } .k-thing .lab b { font-size: 20cqw; font-weight: 700; }
+.k-lesson { border-top: 1px solid rgba(255,255,255,.22); padding: 14px 0 22px; }
+.k-desk.has-card .k-lesson { padding-bottom: 54px; }
+.k-hero:last-child { padding-bottom: 22px; } .k-desk.has-card .k-hero:last-child { padding-bottom: 54px; }
+.k-lesson small { display: block; font: 700 13px var(--title); letter-spacing: .04em; opacity: .88; }
+.k-when { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 12px; margin: 2px 0 0; }
+.k-when b { font: 400 34px/1.1 var(--display); }
+.k-when span { font: 700 17px var(--title); opacity: .92; }
+.k-left { margin: 2px 0 12px; font-size: 15px; opacity: .9; }
+.k-acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.k-left + .k-acts { margin-top: 0; }
+.k-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 8px 16px; border-radius: 12px; font: 700 16px var(--body); text-decoration: none; background: #fffdf8; color: var(--fg); box-shadow: 0 2px 0 rgba(0,0,0,.15); }
+.k-btn.ghost { background: rgba(255,255,255,.12); color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.7); }
+.k-btn.off { background: rgba(255,255,255,.9); }
+.k-dot { width: 10px; height: 10px; border-radius: 50%; background: #e0353f; box-shadow: 0 0 0 4px rgba(224,53,63,.2); }
+.k-btn.off .k-dot { background: #9aa3a6; box-shadow: none; }
+.k-edge { height: 18px; background: linear-gradient(#e6c48f, #d2a46a 30%, #a5713c 31%, #7e5126); box-shadow: 0 6px 8px rgba(70,45,15,.22); }
+
+.k-main { padding-block: 0 40px; }
+.k-card { position: relative; z-index: 2; display: block; margin: -46px 4px 0; padding: 24px 16px 4px; border-radius: 12px; background: #fffdf8;
+  box-shadow: 0 2px 0 #e4dac6, 0 4px 0 #fffdf8, 0 5px 0 #d9cfbd, 0 7px 0 #fffdf8, 0 8px 0 #d1c6b2, 0 18px 22px -8px rgba(40,25,10,.35); }
+.k-card::before, .k-card::after { content: ""; position: absolute; top: -10px; width: 10px; height: 22px; border-radius: 6px;
+  background: linear-gradient(90deg, #5a5f66, #d7dbe0 45%, #6e737a); box-shadow: 0 2px 2px rgba(0,0,0,.35); }
+.k-card::before { right: 26%; } .k-card::after { left: 26%; }
+.k-lab { display: block; font: 700 13px var(--title); letter-spacing: .04em; color: var(--course); }
+.k-now { margin: 2px 0 12px; font: 700 19px/1.35 var(--title); text-wrap: pretty; }
+.k-now a { text-decoration-color: color-mix(in srgb, var(--course) 45%, transparent); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.k-now small { display: block; margin-top: 2px; font: 700 14px var(--body); color: var(--muted); letter-spacing: 0; }
+.k-now small.late { color: #c8342e; }
+.k-note { margin: -4px 0 14px; font-size: 15px; color: var(--muted); }
+.k-hold { margin: 0 0 14px; } .k-hold b { font-family: var(--hand); font-size: 26px; font-weight: 400; color: var(--course); display: block; line-height: 1.2; } .k-hold p { margin: 0; }
+.k-due { display: grid; grid-template-columns: 58px minmax(0,1fr); gap: 12px; align-items: center; padding: 12px 0; border-top: 1px solid #eee5d4; }
+.k-mini { display: grid; text-align: center; border-radius: 8px; overflow: hidden; background: #fff; text-decoration: none; color: var(--fg);
+  box-shadow: 0 1px 0 rgba(0,0,0,.08), 0 4px 8px -4px rgba(40,25,10,.3), inset 0 0 0 1px #ece3d2; }
+.k-mini .m { background: #c8342e; color: #fff; font: 700 12px/20px var(--title); }
+.k-mini .d { font: 400 28px/36px var(--display); }
+.k-due b { display: block; font: 700 16px/1.3 var(--body); }
+.k-due p { margin: 1px 0 0; font-size: 14px; color: var(--muted); }
+.k-tag { display: inline-block; margin-inline-end: 6px; padding: 0 7px; border-radius: 4px; font: 700 12px/20px var(--title); vertical-align: 1px; }
+.k-tag.open { background: #e6f1ef; color: #0b5b52; } .k-tag.must { background: #fbe3e1; color: #a5241f; } .k-tag.soft { background: #f3ead6; color: #6b5420; }
+.k-left2 { font: 700 13px var(--title); color: #c8342e; white-space: nowrap; }
+.k-add { font-weight: 700; font-size: 14px; color: #8a4a12; }
+
+.k-main > section, .k-main > details { margin-top: 34px; }
+.k-main h2 { margin: 0 0 12px; }
+.k-books { display: flex; align-items: flex-end; gap: 7px; padding: 0 8px; min-height: 196px; }
+.k-book { position: relative; flex: 0 1 66px; min-width: 50px; height: var(--h, 180px); border-radius: 4px 4px 2px 2px; text-decoration: none; color: #fff; display: grid; justify-items: center;
+  align-content: space-between; padding: 14px 0 10px; rotate: var(--r, 0deg); transform-origin: bottom; transition: translate .15s;
+  background: linear-gradient(90deg, rgba(0,0,0,.25), rgba(255,255,255,.12) 18%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 80%, rgba(0,0,0,.22)), var(--b);
+  box-shadow: 0 1px 0 rgba(0,0,0,.2), 0 8px 10px -6px rgba(40,25,10,.5); }
+.k-book:hover { translate: 0 -6px; }
+.k-book::before, .k-book::after { content: ""; position: absolute; left: 0; right: 0; height: 3px; background: rgba(255,240,200,.55); }
+.k-book::before { top: 34px; } .k-book::after { bottom: 50px; }
+.k-book .who { writing-mode: vertical-rl; font: 700 32px/1 "Karantina", var(--title); margin-top: 14px; }
+.k-book .rng { width: calc(100% - 8px); padding: 3px 2px; border-radius: 2px; background: #fff9ec; color: var(--fg); font: 700 11px/1.15 var(--title); text-align: center; }
+.k-book .ribbon { position: absolute; top: -2px; left: 10px; width: 11px; height: 30px; background: #e3b445; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%); }
+.k-plank { height: 16px; margin: 0 -2px; border-radius: 3px; background: linear-gradient(#e6c48f, #d2a46a 35%, #a5713c 36%, #7e5126); box-shadow: 0 6px 8px rgba(70,45,15,.22); }
+.k-hint { font-size: 14px; color: var(--muted); margin: 10px 2px 0; }
+
+.k-ruler { position: relative; display: grid; grid-template-columns: repeat(var(--n), 1fr); height: 46px; border-radius: 5px; margin-top: 18px;
+  background: repeating-linear-gradient(90deg, rgba(255,255,255,.06) 0 2px, rgba(60,35,10,.05) 2px 5px), linear-gradient(#f2dcac, #d9b67a);
+  box-shadow: inset 0 -3px 0 rgba(120,80,30,.25), 0 6px 8px -4px rgba(70,45,15,.45); }
+.k-ruler > * { border: 0; font: inherit; cursor: default;  position: relative; display: grid; place-items: end center; padding-bottom: 6px; font: 700 13px var(--title); color: #6b4a1a;
+  background: repeating-linear-gradient(90deg, #7a5626 0 1px, transparent 1px 25%) top / 100% 9px no-repeat; border-inline-start: 1.5px solid #7a5626; }
+.k-ruler > :first-child { border-inline-start: 0; }
+.k-ruler > .done { color: rgba(107,74,26,.45); }
+.k-ruler > .now { color: #fff; background-color: var(--course); border-radius: 3px; }
+.k-ruler > .now::after { content: ""; position: absolute; top: -13px; left: 50%; margin-left: -7px; border: 7px solid transparent; border-top-color: var(--course); }
+.k-step { display: block; margin-top: 12px; font: 700 18px var(--title); }
+.k-step-note { margin: 2px 0 10px; font-size: 15px; color: var(--muted); }
+.k-path .fold { margin-top: 6px; }
+
+.k-drawer { border-radius: 10px; background: #f4ecdd; box-shadow: inset 0 6px 10px -6px rgba(40,25,10,.35); }
+.k-drawer > summary { list-style: none; cursor: pointer; display: grid; justify-items: center; gap: 10px; padding: 16px 16px 18px; border-radius: 10px;
+  background: repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 2px, rgba(60,35,10,.05) 2px 6px), linear-gradient(#c99a62, #a8743f);
+  box-shadow: inset 0 0 0 5px #8f5d2e, inset 0 0 0 7px rgba(50,28,8,.25), 0 8px 12px -6px rgba(70,45,15,.5); }
+.k-drawer > summary::-webkit-details-marker { display: none; }
+.k-drawer[open] > summary { border-radius: 10px 10px 0 0; }
+.k-label { padding: 4px 16px; border-radius: 3px; background: #fff9ec; font: 700 15px var(--title); color: #4a3510; box-shadow: 0 0 0 3px #d6ac52, 0 0 0 4px #8a6420, inset 0 1px 2px rgba(0,0,0,.15); }
+.k-pull { width: 92px; height: 14px; border-radius: 8px; background: linear-gradient(#f7e2a6, #c99a3e 60%, #8a6420); box-shadow: 0 3px 3px rgba(0,0,0,.35); }
+.k-in { padding: 4px 0 6px; }
+.k-row { display: grid; grid-template-columns: 74px minmax(0,1fr); gap: 10px; align-items: center; min-height: 46px; padding: 8px 16px; border-bottom: 1px solid #e4d8c2; font-size: 16px; }
+.k-row > span:first-child { font: 700 13px var(--title); color: var(--muted); }
+.k-row .mail-acts a, .k-row .mail-acts button { font-weight: 700; font-size: 15px; color: var(--course); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
+.k-row #mail { direction: ltr; unicode-bidi: isolate; user-select: all; overflow-wrap: anywhere; font-weight: 700; }
+.k-row small { display: block; font-size: 14px; color: var(--muted); }
+.k-row .links a { display: block; font-weight: 700; color: var(--course); }
+.k-q { padding: 10px 16px; border-bottom: 1px solid #e4d8c2; }
+.k-q b { display: block; font-size: 16px; } .k-q p { margin: 2px 0 0; font-size: 15px; color: var(--muted); }
+.k-q .grade { margin-top: 8px; }
+.k-ruler > button { cursor: pointer; }
+.k-tasks .task { padding-inline: 10px; }
+.k-tasks { margin: 6px -6px 8px; }
+.k-card .undo { margin-bottom: 8px; }
 </style>
 </head>
 <body>
@@ -516,7 +623,7 @@ footer { color: var(--muted); font-size: 15px; }
 <div id="views"></div>
 <div id="overlay"></div>
 
-<script id="data" type="application/json">{"updated": "2026-11-27", "tasks": {"items": [{"id": "labor-courts", "course": "labor", "text": "להאזנה, בלי הגשה: שני סרטונים חדשים על מערכת בתי המשפט, חלק א׳ וחלק ב׳.", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3300789"}, {"id": "ob-swot", "course": "ob", "text": "המטלה שהמרצה הביא בכיתה, על מודל SWOT."}, {"id": "ai-3", "course": "ai", "due": "2026-11-25", "text": "מטלה 3 - עבודה עם מקורות", "how": "קובץ אחד עם חמישה רכיבים, והמאמר המלא בקובץ נפרד", "video": {"label": "הוידאו של המטלה", "url": "https://lemida.biu.ac.il/course/section.php?id=1806134"}, "file": {"label": "קובץ הסבר", "url": "files/ai-task3.pdf"}, "submit": "https://lemida.biu.ac.il/mod/assign/view.php?id=3307102"}, {"id": "ai-4", "course": "ai", "due": "2026-11-29", "text": "מטלה 4 - סוכן ביבליוגרפי", "status": "ההגשה נסגרת בחצות, בין 28 ל-29 בנובמבר", "how": "קובץ PDF אחד: הסוכן והרשימה שהוא החזיר", "video": {"label": "הוידאו של המטלה", "url": "https://lemida.biu.ac.il/course/section.php?id=1806132"}, "file": {"label": "קובץ הסבר", "url": "files/ai-task4.pdf"}, "submit": "https://lemida.biu.ac.il/mod/assign/view.php?id=3311306"}, {"id": "ketubah-u2", "course": "ketubah", "text": "לקרוא את יחידה 2, ומשימה בסוף היחידה."}, {"id": "change-intro", "course": "change", "text": "אפשר להתחיל את העבודה: הקדמה, מבוא וסקירה תאורטית.", "url": "https://lemida.biu.ac.il/mod/resource/view.php?id=3169337"}, {"id": "decisions-q2", "course": "decisions", "text": "2 שאלות אמריקאיות בטבלה המשותפת, עד סוף הסמסטר.", "url": "https://lemida.biu.ac.il/mod/url/view.php?id=3224670"}, {"id": "lomda-harassment", "course": null, "text": "שתי לומדות חובה: הטרדה מינית (מספיק גרסה אחת, לא צריך גם באנגלית) ומשמעת, אתיקה וטוהר בחינות. שתיהן ברשימת הקורסים שלך בלמדה."}, {"id": "ai-5", "course": "ai", "text": "מטלה 5 - סקיל ראיון עצמי", "how": "שני קבצים: SKILL.md ותמליל הראיון", "video": {"label": "הוידאו של המטלה", "url": "https://lemida.biu.ac.il/course/section.php?id=1806131"}, "file": {"label": "קובץ הסבר", "url": "files/ai-task5.pdf"}, "due": "2026-12-06", "submit": "https://lemida.biu.ac.il/mod/assign/view.php?id=3320057"}]}, "courses": [{"id": "micro", "mode": "זום", "name": "מבוא לכלכלה מיקרו", "short": "כלכלה מיקרו", "color": "#c2410c", "lecturer": "ד\"ר איתי דבוש", "kind": "זום חי, ההקלטה עולה קבוע", "when": "שישי, 7:30 עד 10:00", "schedule": {"day": 5, "start": "07:30", "end": "10:00"}, "zoom": "https://hdq-colman-ac.zoom.us/j/81158469320", "lemida": [{"label": "הקלטות בלמדה", "url": "https://lemida.biu.ac.il/course/view.php?id=115928"}], "email": "psifas.ad@gmail.com", "emailNote": "המרצה ביקש לכתוב לכאן ולא למייל של האוניברסיטה.", "summariesFolder": "https://drive.google.com/drive/folders/1Cp_PdDlJ9iYTUwwR9J2Qw0dontT8SOoP", "lessons": [{"n": 1, "date": "2026-10-16", "topic": "מבוא לכלכלה", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1sKEzZSmccrikWXJqvkbkIaj7E_oV2lpj/view"}]}, {"n": 2, "date": "2026-10-23", "topic": "עלויות אלטרנטיביות", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1ch6QB1gyXeedBHxioQ8WxBkM_rnd5mzH/view"}]}, {"n": 3, "date": "2026-10-30", "topic": "עקומת התמורה", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/11Loo9th1BEejKEGJ4a2Uqwyr3lKBFut9/view"}, {"label": "הסיכום של שלי", "url": "https://drive.google.com/file/d/132YCTX7XftYFwpwNB-jStdZ4Boz9v6V_/view"}, {"label": "הסיכום של שי, שיעורים 1 עד 3", "url": "https://drive.google.com/file/d/1MdfwGr1DaM_xCQ0Gv__nY8PHHJwa9v8q/view"}]}, {"n": 4, "date": "2026-11-06", "topic": "", "summaries": [{"label": "הסיכום של שירי, שיעורים 1 עד 4", "url": "https://drive.google.com/file/d/1OxvPk-1J1E6KXCUMN6Sqfp8u8KcjySW9/view"}]}, {"n": 5, "date": "2026-11-13", "topic": "שיעור תרגול", "practice": true}, {"n": 6, "date": "2026-11-20", "topic": "תחרות משוכללת וביקוש", "summaries": [{"label": "הסיכום של ניקול, שיעורים 1 עד 4, 6", "url": "https://drive.google.com/file/d/1GK3xlBfii0PlYv3LK1fvwrnBn1G5D33b/view"}]}, {"n": 7, "date": "2026-11-27", "topic": "עקומות ביקוש מיוחדות"}], "faq": [{"q": "איך נראה המבחן?", "a": "לפי הסיכומים המבחן אמריקאי. אין צורך לשרטט במבחן, אבל כדאי לדעת לשרטט."}], "readers": [{"name": "שירי", "url": "s/micro-shiri.html", "range": "סיכום מלא", "updated": "2026-11-27"}, {"name": "שי", "url": "s/micro-shay.html", "range": "שיעורים 1 עד 3", "updated": "2026-10-30"}, {"name": "שלי", "url": "s/micro-shelly.html", "range": "שיעור 3", "updated": "2026-10-30"}, {"name": "ניקול", "url": "s/micro-nicole.html", "range": "סיכום מלא", "updated": "2026-11-27"}, {"name": "נטלי", "url": "s/micro-natali.html", "range": "שיעור 6", "updated": "2026-11-20"}], "extras": [{"label": "חוברת התרגילים", "url": "files/micro-workbook.pdf"}, {"label": "דף עזר, יתרון מוחלט ויחסי (של ניקול)", "url": "files/micro-nicole-comparative-advantage.pdf"}, {"label": "דף נוסחאות", "url": "https://drive.google.com/file/d/1dkrr43KPa-3ETPWxKYMpY2UUQ8FzBe1w/view"}, {"label": "תרגול נוסף, בכל הנושאים", "url": "files/econ-extra-all-topics.pdf"}, {"label": "תרגול נוסף, שווי משקל", "url": "files/econ-extra-equilibrium.pdf"}, {"label": "תרגול נוסף, עקומת תמורה", "url": "files/econ-extra-ppf.pdf"}, {"label": "מחשבון עקומת תמורה (של ישי)", "url": "tools/micro-curve.html", "tool": true}, {"label": "ביקוש ותחרות משוכללת (של ישי)", "url": "tools/micro-demand.html", "tool": true}], "whenLabel": "שיעור ותרגול יחד, שישי, 7:30 עד 10:00", "extrasTitle": "חומרי תרגול"}, {"id": "change", "mode": "זום", "name": "ניהול שינויים בארגונים", "short": "ניהול שינויים", "color": "#0b6a7a", "lecturer": "ד\"ר דודי שלום", "kind": "זום חי", "when": "שישי, 10:15 עד 13:25", "schedule": {"day": 5, "start": "10:15", "end": "13:25"}, "number": "93-232-03", "zoom": "https://biu-ac-il.zoom.us/j/6828735503", "lemida": [{"label": "הקורס בלמדה", "url": "https://lemida.biu.ac.il/course/view.php?id=119581"}], "email": "on-ds@zahav.net.il", "emailNote": "לכתוב בנושא המייל: ינשופים. לא לענות למייל של הלמדה.", "summariesFolder": "https://drive.google.com/drive/folders/1nN_YLtolCzjafDRdspB2Npp4nkH55Zvl", "deadlines": [{"date": "2026-11-06", "title": "טופס הצעה לעבודה", "note": "אחרי שהמרצה אישר את הנושא במייל.", "soft": true, "source": "הודעות בקבוצה"}, {"date": "2027-01-11", "title": "אפשר לשלוח את העבודה להערות", "note": "פעם אחת, החל מהתאריך הזה.", "source": "סיכומי שיעור 1"}, {"date": "2027-01-24", "title": "הגשת העבודה הסופית", "note": "בלי הגשה בזמן אי אפשר לגשת למבחן.", "source": "סיכומי שיעור 1"}, {"date": "2027-02-03", "title": "מבחן, מועד א'", "source": "סיכומי שיעור 1"}, {"date": "2027-03-07", "title": "מבחן, מועד ב'", "source": "סיכומי שיעור 1"}], "lessons": [{"n": 1, "date": "2026-10-16", "topic": "פתיחת הקורס והסבר על התרגיל, תר\"ש גדעון, מהות השינוי הארגוני", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1Z1Pmblvzhs31szr4-fvpADa8SeDASdvP/view"}, {"label": "הסיכום של ניקול", "url": "https://drive.google.com/file/d/1Y4qgQwWiudbLYVftI-n66LdKYdA41uQq/view"}]}, {"n": 2, "date": "2026-10-23", "topic": "סוגי שינויים ארגוניים, סיבות לכישלון שינויים, ניהול ומינהל", "summaries": [{"label": "הסיכום של ניקול", "url": "https://drive.google.com/file/d/1S7vi65-um4x_AUG5xbpmUA8ZQSOMdymM/view"}]}, {"n": 3, "date": "2026-10-30", "topic": "משתנים עיקריים בשינוי, חקר ארגונים, הסביבה החיצונית והפנימית", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1SqPkdr6oeNgvaEpTlxNR5lpcYC5T7mRB/view"}]}, {"n": 4, "date": "2026-11-06", "topic": "", "summaries": [{"label": "הסיכום של שירי, שיעורים 1 עד 4", "url": "https://drive.google.com/file/d/1cYw-rKt3Hxf927garHAlGkRt47fI2011/view"}]}, {"n": 5, "date": "2026-11-13", "topic": "ניתוח SWOT, עיתוי לשינוי ארגוני ומשבר, שלבי השינוי של קורט לוין", "summaries": [{"label": "הסיכום של ניקול, שיעורים 1 עד 5", "url": "https://drive.google.com/file/d/1-QxzuaIzriDbCNwK0vZhIMMqAc4IBq2c/view"}]}, {"n": 6, "date": "2026-11-20", "topic": "המודל של קוטר, אבחון ארגוני, 7S והסריג הניהולי"}], "path": [{"title": "שולחים למרצה את הנושא", "note": "במייל רגיל, לפני מילוי הטופס."}, {"title": "ממלאים את טופס ההצעה", "note": "הטופס בלמדה, אחרי שהנושא אושר.", "date": "2026-11-06", "soft": true}, {"title": "כותבים פרק אחרי פרק", "note": "תוך כדי שהנושאים נלמדים בשיעורים."}, {"title": "שולחים להערות המרצה", "note": "אפשר פעם אחת.", "date": "2027-01-11"}, {"title": "הגשה סופית", "note": "PDF, יחד עם שרשור המיילים.", "date": "2027-01-24"}, {"title": "מבחן, מועד א'", "date": "2027-02-03"}, {"title": "מבחן, מועד ב'", "date": "2027-03-07"}], "faq": [{"q": "איך מורכב הציון?", "a": "ציון עובר במבחן: 60.", "grade": [{"k": "מבחן", "v": 70}, {"k": "עבודה", "v": 30}]}, {"q": "מה נכנס למבחן?", "a": "מה שנלמד בשיעורים, וקובץ \"שקפים במיקוד למבחן\" בלמדה. המבחן סגור, 33 שאלות אמריקאיות."}, {"q": "יש בדיקת נוכחות?", "a": "כן, הנוכחות חובה עם מצלמה פתוחה. הבדיקה אקראית."}, {"q": "איך צריכה להיראות העבודה?", "a": "בזוגות, 11 עמודים, קובץ PDF, גופן David 12, רווח 1.5."}], "readers": [{"name": "שירי", "url": "s/change-shiri.html", "range": "שיעורים 1 עד 4, 6", "updated": "2026-11-20"}, {"name": "ניקול", "url": "s/change-nicole.html", "range": "סיכום מלא", "updated": "2026-11-27"}, {"name": "שי", "url": "s/change-shay.html", "range": "שיעורים 1 עד 4", "updated": "2026-11-06"}]}, {"id": "ob", "mode": "פרונטלי", "name": "התנהגות ארגונית", "short": "התנהגות ארגונית", "color": "#2f7d3b", "lecturer": "ד\"ר דביר קוה", "kind": "פרונטלי, זום למילואימניקים", "when": "רביעי, 17:00 עד 18:30", "schedule": {"day": 3, "start": "17:00", "end": "18:30"}, "zoom": "https://lemida.biu.ac.il/mod/zoom/view.php?id=3262113", "lemida": [{"label": "הקורס בלמדה", "url": "https://lemida.biu.ac.il/course/view.php?id=115898"}], "email": "Dvirkaveh@gmail.com", "summariesFolder": "https://drive.google.com/drive/folders/13uzt4C9rV-SVc6Sv1LoOk9b07qISRoi7", "deadlines": [{"date": "2027-01-19", "title": "מבחן, יום ג' ב-16:00", "note": "מרחוק, חומר פתוח, 30 שאלות אמריקאיות.", "source": "סיכומי שיעור 1"}], "lessons": [{"n": 1, "date": "2026-10-14", "topic": "פתיחה, ראיה מערכתית, תחומי הפסיכולוגיה הארגונית", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1YRbM5bEozIHhSqsStiVXABzjPSpbfTm2/view"}, {"label": "הסיכום של ניקול", "url": "https://drive.google.com/file/d/1QJhUmXqlz7aqfHBjTI_WsdmYTWaddd2m/view"}]}, {"n": 2, "date": "2026-10-21", "topic": "מונחים ממדעי הטבע, מדע ניוטוניאני ופוסט ניוטוניאני", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1mOszEK1EfyRtRq5eBLvNzFQyeCIUHW7D/view"}, {"label": "הסיכום של שלי", "url": "https://drive.google.com/file/d/1G1cvp33X7O55uv3TumLhFGCDSFu6B4qr/view"}]}, {"n": 3, "date": "2026-10-28", "topic": "מהנדסה: תורת המערכות הכללית", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1wPOtIiqxKwe6GmYo9hlTm-ooOAv5h0fj/view"}, {"label": "הסיכום של שלי", "url": "https://drive.google.com/file/d/12lAVPlOC4Fj2lNXfd0sDqBj9dEY9Usdh/view"}]}, {"n": 4, "date": "2026-11-04", "topic": "בירוקרטיה", "summaries": [{"label": "הסיכום של ניקול", "url": "https://drive.google.com/file/d/1JA05wy6S2vN5OxxtXlbmLXOzBLlBeqzt/view"}, {"label": "הסיכום של שלי", "url": "https://drive.google.com/file/d/1FKsdkMAaab9t9llGRJ1s8MHghe8eqezc/view"}, {"label": "הסיכום של שירי, שיעורים 1 עד 4", "url": "https://drive.google.com/file/d/1oeCBfZ3lbO4HuFVfhPx621-qaY7uKzLP/view"}]}, {"n": 5, "date": "2026-11-11", "topic": "שיטות ניהול ישנות מול חדשות, ניהול מדעי"}, {"n": 6, "date": "2026-11-18", "topic": "למידה ארגונית", "summaries": [{"label": "הסיכום של ניקול, סיכום מלא", "url": "https://drive.google.com/file/d/1yaGBwBrf0bfmaiWV6DuTjNEKqhxidHZ_/view"}]}, {"n": 7, "date": "2026-11-25", "topic": "אסטרטגיה עסקית, שאלות תקופתיות לארגון"}], "faq": [{"q": "איך מורכב הציון?", "a": "מבחן מרחוק בחומר פתוח, 30 שאלות אמריקאיות, ועבודה קבוצתית בכיתה.", "grade": [{"k": "מבחן", "v": 90}, {"k": "עבודה", "v": 10}]}, {"q": "איפה הזום למילואימניקים?", "a": "בלוח השנה של הקורס בלמדה, 17:00 עד 18:30."}], "readers": [{"name": "שירי", "url": "s/ob-shiri.html", "range": "שיעורים 1 עד 5, 7", "updated": "2026-11-25"}, {"name": "ניקול", "url": "s/ob-nicole.html", "range": "סיכום מלא", "updated": "2026-11-25"}, {"name": "שלי", "url": "s/ob-shelly.html", "range": "שיעורים 2 עד 4", "updated": "2026-11-04"}]}, {"id": "decisions", "mode": "פרונטלי", "name": "קבלת החלטות", "short": "קבלת החלטות", "color": "#6d4aa3", "lecturer": "ד\"ר דניאלה שנקר", "kind": "פרונטלי", "when": "רביעי, 18:45 עד 20:15", "lemida": [{"label": "הקלטות בלמדה", "url": "https://lemida.biu.ac.il/course/view.php?id=121978"}, {"label": "טבלת המטלה", "url": "https://docs.google.com/document/d/1yKcgyMN0oHUnxSXsUo8JDkIhYWvSYZspOUJmhcGJKKs/edit"}], "email": "Daniella.schonker@beitberl.ac.il", "summariesFolder": "https://drive.google.com/drive/folders/1nznPFUvsD54qt6VURROA4baZAEqPoGkc", "nextNote": "מטלת ביניים: 2 שאלות אמריקאיות בטבלה המשותפת, עד סוף הסמסטר.", "deadlines": [{"date": "2027-01-31", "title": "מבחן", "note": "התאריך תלוי בקבוצה. כדאי לוודא בלמדה.", "soft": true, "source": "מפת הקורסים"}], "lessons": [{"n": 1, "date": "2026-10-21", "topic": "קבלת החלטות מול חשיבת מכונה", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1lUc7yp-odr2gh6Az37wW1JD2nOXpXQRl/view"}]}, {"n": 2, "date": "2026-10-28", "topic": "טכניקות התחמקות מקבלת החלטות", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1MAu-LnCXx3z_Wp_IkvTf071cMFbfyGk5/view"}, {"label": "הסיכום של שי", "url": "https://drive.google.com/file/d/1RJcl8SPteoLwuPNuzc8zTaLTn4hGJBzX/view"}]}, {"n": 3, "date": "2026-11-04", "topic": "מודלים התנהגותיים לקבלת החלטות", "summaries": [{"label": "הסיכום של ניקול", "url": "https://drive.google.com/file/d/1ZjNJ5kAeV4sgsxjmeVQT5m0Ytzw3afUN/view"}, {"label": "הסיכום של שירי, שיעורים 1 עד 3", "url": "https://drive.google.com/file/d/1e7hFf7j1_6AFvQTkAlsQh8HwabaPwcUy/view"}]}, {"n": 4, "date": "2026-11-11", "topic": "המשך מודלים התנהגותיים, עיקרון פארטו", "summaries": [{"label": "הסיכום של ניקול, שיעורים 1 עד 4", "url": "https://drive.google.com/file/d/1UyR-9S7VYFTqvYhH0Vyj6cdLOP_c5cO1/view"}]}, {"n": 5, "date": "2026-11-18", "topic": "רמת הפרט: רגש, אמוציה ואינטואיציה"}, {"n": 6, "date": "2026-11-25", "topic": "רגש והחלטות, הביולוגיה של החלטות"}], "faq": [{"q": "איך מורכב הציון?", "a": "בחינה אמריקאית ומטלת ביניים.", "grade": [{"k": "מבחן", "v": 80}, {"k": "מטלה", "v": 20}]}, {"q": "מה צריך לעשות במטלה?", "a": "שתי שאלות אמריקאיות עם ארבע תשובות לכל שאלה: אחת מהחומר בכיתה ואחת מפריטי הסילבוס. אסור שתחזור שאלה שכבר נכתבה."}, {"q": "יש זום?", "a": "השיעור בכיתה. הזום מיועד למי שלא נמצא פיזית."}], "readers": [{"name": "שירי", "url": "s/decisions-shiri.html", "range": "סיכום מלא", "updated": "2026-11-25"}, {"name": "שי", "url": "s/decisions-shay.html", "range": "שיעור 2", "updated": "2026-10-28"}, {"name": "ניקול", "url": "s/decisions-nicole.html", "range": "סיכום מלא", "updated": "2026-11-27"}]}, {"id": "ai", "mode": "מתוקשב", "name": "בינה מלאכותית ואוריינות אקדמית", "short": "בינה מלאכותית", "color": "#a3267f", "lecturer": "יניב פוקס", "kind": "מתוקשב", "lemida": [{"label": "הקורס בלמדה", "url": "https://lemida.biu.ac.il/course/view.php?id=117940"}], "deadlines": [{"date": "2026-11-10", "title": "מטלה 2", "note": "הגשה בלמדה עד 23:59.", "source": "לוח השנה בלמדה"}], "faq": [{"q": "איך מורכב הציון?", "a": "אין מבחן. הפרויקט הוא בניית אפליקציה.", "grade": [{"k": "מטלות", "v": 40}, {"k": "פרויקט", "v": 60}]}], "digest": {"label": "הסיכום של שירי, כל השיעורים עד 6/11", "url": "https://drive.google.com/file/d/1otbhPIxz4ZeR58B83V1GboXz2kLK4mb6/view"}, "summariesFolder": "https://drive.google.com/drive/folders/1Py_8hUmBfoKRT6q01JzouXPKNCQBrX2d", "layout": "rail", "taAsk": true, "rail": {"current": 5, "items": [{"n": 1, "past": true}, {"n": 2, "past": true}, {"n": 3, "id": "ai-3"}, {"n": 4, "id": "ai-4"}, {"n": 5, "id": "ai-5"}, {"n": 6}, {"n": 7}, {"n": 8}]}}, {"id": "labor", "mode": "מתוקשב", "name": "דיני ויחסי עבודה", "short": "דיני עבודה", "color": "#7d6608", "lecturer": "אייל ברגר", "kind": "מתוקשב", "lemida": [{"label": "הקורס בלמדה", "url": "https://lemida.biu.ac.il/course/view.php?id=115873"}], "email": "eyalberger@gmail.com", "units": [{"title": "פתיחת הקורס", "items": [{"title": "פתיחת הקורס המתוקשב", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3238223"}]}, {"title": "מבוא למשפט העבודה", "items": [{"title": "מבוא לדיני העבודה", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3280851"}], "materials": [{"label": "מצגת", "url": "https://lemida.biu.ac.il/mod/resource/view.php?id=3280872"}]}, {"title": "האמת במשפט", "items": [{"title": "האמת במשפט, חלק א", "note": "הפער בין האמת העובדתית לאמת המשפטית, ולמה בבית הדין לא מספיק להיות צודק.", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3299637"}, {"title": "האמת במשפט, חלק 2", "note": "המשך הנושא. אחריו התרגול העצמי על פסק הדין.", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3297883"}, {"title": "אמת לשעתה ואמת היסטורית", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3300719"}], "materials": [{"label": "מצגת חלק א", "url": "https://lemida.biu.ac.il/mod/resource/view.php?id=3296486"}, {"label": "סיכומון", "url": "https://lemida.biu.ac.il/mod/resource/view.php?id=3296491"}, {"label": "מצגת חלק 2", "url": "https://lemida.biu.ac.il/mod/resource/view.php?id=3297887"}, {"label": "תרגול עצמי", "url": "https://lemida.biu.ac.il/mod/resource/view.php?id=3297884"}]}, {"title": "מערכת בתי המשפט, בתי הדין וחיפוש פסקי דין", "items": [{"title": "מערכת בתי המשפט, חלק א", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3300789"}, {"title": "מערכת בתי המשפט, חלק ב", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3300794"}], "materials": [{"label": "מצגת", "url": "https://lemida.biu.ac.il/mod/resource/view.php?id=3300829"}]}], "faq": [{"q": "איך מורכב הציון?", "a": "מבחן ומטלת חובה באמצע הקורס. המועד בלמדה.", "grade": [{"k": "מבחן", "v": 90}, {"k": "מטלה", "v": 10}]}, {"q": "התרגולים העצמיים חובה?", "a": "לא חובה, אבל המרצה ממליץ מאוד כי זה עוזר לקראת המבחן. אין להם תאריך."}], "summariesFolder": "https://drive.google.com/drive/folders/1ICxn5z6JjqPb9hrUO7ZJ0sERLSIPSVzW", "readers": [{"name": "שירי", "url": "s/labor-shiri.html", "range": "שיעורים 1 עד 2", "updated": "2026-11-06"}, {"name": "ניקול", "url": "s/labor-nicole.html", "range": "שיעורים 1 עד 4", "updated": "2026-11-24"}]}, {"id": "ketubah", "mode": "מתוקשב", "name": "הרי זו כתובתך: קידושין ונישואין בתולדות עם ישראל", "short": "הרי זו כתובתך", "pathTitle": "יחידות הקורס", "color": "#2563a8", "lecturer": "ד\"ר חגית עמרני", "kind": "מתוקשב, 2 זומים", "number": "04-542", "email": "Hagit.amrani@biu.ac.il", "emailNote": "קבלה בתיאום מראש.", "nextNote": "7 יחידות לימוד שנפתחות לאורך הסמסטר. בכל יחידה מאמרים, מצגת, סיכום וסרטונים, ויש להשתתף בפורום שלה.", "path": [{"title": "יחידה 1: מבוא, הסברים לנישואים", "note": "לוח פתקים על המושג \"נישואים\"."}, {"title": "יחידה 2: הנישואים בעם ישראל, הלכה ומנהג", "note": "פורום לדיון: נישואים אזרחיים בישראל, בעד ונגד."}, {"title": "יחידה 3: מהות הכתובה וחשיבותה", "note": "לוח פתקים על המושג \"כתובה\"."}, {"title": "יחידה 4: תרומתן של הכתובות לחקר תולדות עם ישראל", "note": "לוח פתקים: כתובות כמקור היסטורי."}, {"title": "יחידה 5: חקר הפוליגמיה ומעמד האישה ביהדות", "note": "פורום לדיון: פוליגמיה ברשות החוק."}, {"title": "יחידה 6: תולדות הנדוניה, עסקות ותשלומי נישואים", "note": "ענן מילים: \"צאן ברזל\"."}, {"title": "יחידה 7: הכתובה בהשתלשלותה ההיסטורית", "note": "לוח פתקים: מנהגי נישואים."}], "faq": [{"q": "איך מורכב הציון?", "a": "מבחן אמריקאי בתומקס בסוף הקורס 70%, מטלת ביניים או בוחן בלמדה 20%, תרומה לדיון 10%."}, {"q": "מה חובה בקורס?", "a": "ללמוד את 7 היחידות, להשתתף בפורומים של כל יחידה, ולהשתתף ב-2 מפגשי זום."}, {"q": "מתי הזומים?", "a": "המועד יימסר מראש."}], "readers": [{"name": "דברת", "url": "s/ketubah-dovrat.html", "range": "יחידות 1 עד 3", "updated": "2026-11-26"}]}, {"id": "writing-eliav", "mode": "מתוקשב", "name": "כתיבה אקדמית, אליאב טאוב", "short": "כתיבה עם אליאב", "color": "#8a5a2b", "lecturer": "אליאב טאוב", "kind": "מתוקשב, 3 מפגשי זום", "number": "879300403", "email": "Eliav.Taub@biu.ac.il", "nextNote": "אין עדיין סילבוס. המפגשים יתקיימו בין הסמסטרים, בימי ראשון ב-20:00.", "deadlines": [{"date": "2027-01-24", "title": "מפגש זום, 20:00", "source": "הודעת המרצה בלמדה, 21/10"}, {"date": "2027-01-31", "title": "מפגש זום, 20:00", "source": "הודעת המרצה בלמדה, 21/10"}, {"date": "2027-02-14", "title": "מפגש זום, 20:00", "source": "הודעת המרצה בלמדה, 21/10"}], "startsAt": "2027-01-18"}], "pdfPages": {"files/ai-task3.pdf": 1, "files/ai-task4.pdf": 1, "files/ai-task5.pdf": 1, "files/econ-extra-all-topics.pdf": 5, "files/econ-extra-equilibrium.pdf": 2, "files/econ-extra-ppf.pdf": 2, "files/micro-nicole-comparative-advantage.pdf": 2, "files/micro-workbook.pdf": 7}}</script>
+<script id="data" type="application/json">{"updated": "2026-11-27", "breaks": [{"from": "2026-12-04", "to": "2026-12-07", "label": "חנוכה"}], "termEnd": "2027-01-17", "tasks": {"items": [{"id": "labor-courts", "course": "labor", "text": "להאזנה, בלי הגשה: שני סרטונים חדשים על מערכת בתי המשפט, חלק א׳ וחלק ב׳.", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3300789"}, {"id": "ob-swot", "course": "ob", "text": "המטלה שהמרצה הביא בכיתה, על מודל SWOT."}, {"id": "ai-3", "course": "ai", "due": "2026-11-25", "text": "מטלה 3 - עבודה עם מקורות", "how": "קובץ אחד עם חמישה רכיבים, והמאמר המלא בקובץ נפרד", "video": {"label": "הוידאו של המטלה", "url": "https://lemida.biu.ac.il/course/section.php?id=1806134"}, "file": {"label": "קובץ הסבר", "url": "files/ai-task3.pdf"}, "submit": "https://lemida.biu.ac.il/mod/assign/view.php?id=3307102"}, {"id": "ai-4", "course": "ai", "due": "2026-11-29", "text": "מטלה 4 - סוכן ביבליוגרפי", "status": "ההגשה נסגרת בחצות, בין 28 ל-29 בנובמבר", "how": "קובץ PDF אחד: הסוכן והרשימה שהוא החזיר", "video": {"label": "הוידאו של המטלה", "url": "https://lemida.biu.ac.il/course/section.php?id=1806132"}, "file": {"label": "קובץ הסבר", "url": "files/ai-task4.pdf"}, "submit": "https://lemida.biu.ac.il/mod/assign/view.php?id=3311306"}, {"id": "ketubah-u2", "course": "ketubah", "text": "לקרוא את יחידה 2, ומשימה בסוף היחידה."}, {"id": "change-intro", "course": "change", "text": "אפשר להתחיל את העבודה: הקדמה, מבוא וסקירה תאורטית.", "url": "https://lemida.biu.ac.il/mod/resource/view.php?id=3169337"}, {"id": "decisions-q2", "course": "decisions", "text": "2 שאלות אמריקאיות בטבלה המשותפת, עד סוף הסמסטר.", "url": "https://lemida.biu.ac.il/mod/url/view.php?id=3224670"}, {"id": "lomda-harassment", "course": null, "text": "שתי לומדות חובה: הטרדה מינית (מספיק גרסה אחת, לא צריך גם באנגלית) ומשמעת, אתיקה וטוהר בחינות. שתיהן ברשימת הקורסים שלך בלמדה."}, {"id": "ai-5", "course": "ai", "text": "מטלה 5 - סקיל ראיון עצמי", "how": "שני קבצים: SKILL.md ותמליל הראיון", "video": {"label": "הוידאו של המטלה", "url": "https://lemida.biu.ac.il/course/section.php?id=1806131"}, "file": {"label": "קובץ הסבר", "url": "files/ai-task5.pdf"}, "due": "2026-12-06", "submit": "https://lemida.biu.ac.il/mod/assign/view.php?id=3320057"}]}, "courses": [{"id": "micro", "mode": "זום", "name": "מבוא לכלכלה מיקרו", "short": "כלכלה מיקרו", "color": "#c2410c", "lecturer": "ד\"ר איתי דבוש", "kind": "זום חי, ההקלטה עולה קבוע", "when": "שישי, 7:30 עד 10:00", "schedule": {"day": 5, "start": "07:30", "end": "10:00"}, "zoom": "https://hdq-colman-ac.zoom.us/j/81158469320", "lemida": [{"label": "הקלטות בלמדה", "url": "https://lemida.biu.ac.il/course/view.php?id=115928"}], "email": "psifas.ad@gmail.com", "emailNote": "המרצה ביקש לכתוב לכאן ולא למייל של האוניברסיטה.", "summariesFolder": "https://drive.google.com/drive/folders/1Cp_PdDlJ9iYTUwwR9J2Qw0dontT8SOoP", "lessons": [{"n": 1, "date": "2026-10-16", "topic": "מבוא לכלכלה", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1sKEzZSmccrikWXJqvkbkIaj7E_oV2lpj/view"}]}, {"n": 2, "date": "2026-10-23", "topic": "עלויות אלטרנטיביות", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1ch6QB1gyXeedBHxioQ8WxBkM_rnd5mzH/view"}]}, {"n": 3, "date": "2026-10-30", "topic": "עקומת התמורה", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/11Loo9th1BEejKEGJ4a2Uqwyr3lKBFut9/view"}, {"label": "הסיכום של שלי", "url": "https://drive.google.com/file/d/132YCTX7XftYFwpwNB-jStdZ4Boz9v6V_/view"}, {"label": "הסיכום של שי, שיעורים 1 עד 3", "url": "https://drive.google.com/file/d/1MdfwGr1DaM_xCQ0Gv__nY8PHHJwa9v8q/view"}]}, {"n": 4, "date": "2026-11-06", "topic": "", "summaries": [{"label": "הסיכום של שירי, שיעורים 1 עד 4", "url": "https://drive.google.com/file/d/1OxvPk-1J1E6KXCUMN6Sqfp8u8KcjySW9/view"}]}, {"n": 5, "date": "2026-11-13", "topic": "שיעור תרגול", "practice": true}, {"n": 6, "date": "2026-11-20", "topic": "תחרות משוכללת וביקוש", "summaries": [{"label": "הסיכום של ניקול, שיעורים 1 עד 4, 6", "url": "https://drive.google.com/file/d/1GK3xlBfii0PlYv3LK1fvwrnBn1G5D33b/view"}]}, {"n": 7, "date": "2026-11-27", "topic": "עקומות ביקוש מיוחדות"}], "faq": [{"q": "איך נראה המבחן?", "a": "לפי הסיכומים המבחן אמריקאי. אין צורך לשרטט במבחן, אבל כדאי לדעת לשרטט."}], "readers": [{"name": "שירי", "url": "s/micro-shiri.html", "range": "סיכום מלא", "updated": "2026-11-27"}, {"name": "שי", "url": "s/micro-shay.html", "range": "שיעורים 1 עד 3", "updated": "2026-10-30"}, {"name": "שלי", "url": "s/micro-shelly.html", "range": "שיעור 3", "updated": "2026-10-30"}, {"name": "ניקול", "url": "s/micro-nicole.html", "range": "סיכום מלא", "updated": "2026-11-27"}, {"name": "נטלי", "url": "s/micro-natali.html", "range": "שיעור 6", "updated": "2026-11-20"}], "extras": [{"label": "חוברת התרגילים", "url": "files/micro-workbook.pdf"}, {"label": "דף עזר, יתרון מוחלט ויחסי (של ניקול)", "url": "files/micro-nicole-comparative-advantage.pdf"}, {"label": "דף נוסחאות", "url": "https://drive.google.com/file/d/1dkrr43KPa-3ETPWxKYMpY2UUQ8FzBe1w/view"}, {"label": "תרגול נוסף, בכל הנושאים", "url": "files/econ-extra-all-topics.pdf"}, {"label": "תרגול נוסף, שווי משקל", "url": "files/econ-extra-equilibrium.pdf"}, {"label": "תרגול נוסף, עקומת תמורה", "url": "files/econ-extra-ppf.pdf"}, {"label": "מחשבון עקומת תמורה (של ישי)", "url": "tools/micro-curve.html", "tool": true}, {"label": "ביקוש ותחרות משוכללת (של ישי)", "url": "tools/micro-demand.html", "tool": true}], "whenLabel": "שיעור ותרגול יחד, שישי, 7:30 עד 10:00", "extrasTitle": "חומרי תרגול", "cancelled": [{"date": "2026-12-11", "why": "בוטל"}]}, {"id": "change", "mode": "זום", "name": "ניהול שינויים בארגונים", "short": "ניהול שינויים", "color": "#0b6a7a", "lecturer": "ד\"ר דודי שלום", "kind": "זום חי", "when": "שישי, 10:15 עד 13:25", "schedule": {"day": 5, "start": "10:15", "end": "13:25"}, "number": "93-232-03", "zoom": "https://biu-ac-il.zoom.us/j/6828735503", "lemida": [{"label": "הקורס בלמדה", "url": "https://lemida.biu.ac.il/course/view.php?id=119581"}], "email": "on-ds@zahav.net.il", "emailNote": "לכתוב בנושא המייל: ינשופים. לא לענות למייל של הלמדה.", "summariesFolder": "https://drive.google.com/drive/folders/1nN_YLtolCzjafDRdspB2Npp4nkH55Zvl", "deadlines": [{"date": "2026-11-06", "title": "טופס הצעה לעבודה", "note": "אחרי שהמרצה אישר את הנושא במייל.", "soft": true, "source": "הודעות בקבוצה"}, {"date": "2027-01-11", "title": "אפשר לשלוח את העבודה להערות", "note": "פעם אחת, החל מהתאריך הזה.", "source": "סיכומי שיעור 1", "tag": "נפתח"}, {"date": "2027-01-24", "title": "הגשת העבודה הסופית", "note": "בלי הגשה בזמן אי אפשר לגשת למבחן.", "source": "סיכומי שיעור 1", "tag": "חובה"}, {"date": "2027-02-03", "title": "מבחן, מועד א'", "source": "סיכומי שיעור 1"}, {"date": "2027-03-07", "title": "מבחן, מועד ב'", "source": "סיכומי שיעור 1"}], "lessons": [{"n": 1, "date": "2026-10-16", "topic": "פתיחת הקורס והסבר על התרגיל, תר\"ש גדעון, מהות השינוי הארגוני", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1Z1Pmblvzhs31szr4-fvpADa8SeDASdvP/view"}, {"label": "הסיכום של ניקול", "url": "https://drive.google.com/file/d/1Y4qgQwWiudbLYVftI-n66LdKYdA41uQq/view"}]}, {"n": 2, "date": "2026-10-23", "topic": "סוגי שינויים ארגוניים, סיבות לכישלון שינויים, ניהול ומינהל", "summaries": [{"label": "הסיכום של ניקול", "url": "https://drive.google.com/file/d/1S7vi65-um4x_AUG5xbpmUA8ZQSOMdymM/view"}]}, {"n": 3, "date": "2026-10-30", "topic": "משתנים עיקריים בשינוי, חקר ארגונים, הסביבה החיצונית והפנימית", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1SqPkdr6oeNgvaEpTlxNR5lpcYC5T7mRB/view"}]}, {"n": 4, "date": "2026-11-06", "topic": "", "summaries": [{"label": "הסיכום של שירי, שיעורים 1 עד 4", "url": "https://drive.google.com/file/d/1cYw-rKt3Hxf927garHAlGkRt47fI2011/view"}]}, {"n": 5, "date": "2026-11-13", "topic": "ניתוח SWOT, עיתוי לשינוי ארגוני ומשבר, שלבי השינוי של קורט לוין", "summaries": [{"label": "הסיכום של ניקול, שיעורים 1 עד 5", "url": "https://drive.google.com/file/d/1-QxzuaIzriDbCNwK0vZhIMMqAc4IBq2c/view"}]}, {"n": 6, "date": "2026-11-20", "topic": "המודל של קוטר, אבחון ארגוני, 7S והסריג הניהולי"}], "path": [{"title": "שולחים למרצה את הנושא", "note": "במייל רגיל, לפני מילוי הטופס."}, {"title": "ממלאים את טופס ההצעה", "note": "הטופס בלמדה, אחרי שהנושא אושר.", "date": "2026-11-06", "soft": true}, {"title": "כותבים פרק אחרי פרק", "note": "תוך כדי שהנושאים נלמדים בשיעורים."}, {"title": "שולחים להערות המרצה", "note": "אפשר פעם אחת.", "date": "2027-01-11"}, {"title": "הגשה סופית", "note": "PDF, יחד עם שרשור המיילים.", "date": "2027-01-24"}, {"title": "מבחן, מועד א'", "date": "2027-02-03"}, {"title": "מבחן, מועד ב'", "date": "2027-03-07"}], "faq": [{"q": "איך מורכב הציון?", "a": "ציון עובר במבחן: 60.", "grade": [{"k": "מבחן", "v": 70}, {"k": "עבודה", "v": 30}]}, {"q": "מה נכנס למבחן?", "a": "מה שנלמד בשיעורים, וקובץ \"שקפים במיקוד למבחן\" בלמדה. המבחן סגור, 33 שאלות אמריקאיות."}, {"q": "יש בדיקת נוכחות?", "a": "כן, הנוכחות חובה עם מצלמה פתוחה. הבדיקה אקראית."}, {"q": "איך צריכה להיראות העבודה?", "a": "בזוגות, 11 עמודים, קובץ PDF, גופן David 12, רווח 1.5."}], "readers": [{"name": "שירי", "url": "s/change-shiri.html", "range": "שיעורים 1 עד 4, 6", "updated": "2026-11-20"}, {"name": "ניקול", "url": "s/change-nicole.html", "range": "סיכום מלא", "updated": "2026-11-27"}, {"name": "שי", "url": "s/change-shay.html", "range": "שיעורים 1 עד 4", "updated": "2026-11-06"}], "cancelled": [{"date": "2026-12-11", "why": "בוטל"}]}, {"id": "ob", "mode": "פרונטלי", "name": "התנהגות ארגונית", "short": "התנהגות ארגונית", "color": "#2f7d3b", "lecturer": "ד\"ר דביר קוה", "kind": "פרונטלי, זום למילואימניקים", "when": "רביעי, 17:00 עד 18:30", "schedule": {"day": 3, "start": "17:00", "end": "18:30"}, "zoom": "https://lemida.biu.ac.il/mod/zoom/view.php?id=3262113", "lemida": [{"label": "הקורס בלמדה", "url": "https://lemida.biu.ac.il/course/view.php?id=115898"}], "email": "Dvirkaveh@gmail.com", "summariesFolder": "https://drive.google.com/drive/folders/13uzt4C9rV-SVc6Sv1LoOk9b07qISRoi7", "deadlines": [{"date": "2027-01-19", "title": "מבחן, יום ג' ב-16:00", "note": "מרחוק, חומר פתוח, 30 שאלות אמריקאיות.", "source": "סיכומי שיעור 1"}], "lessons": [{"n": 1, "date": "2026-10-14", "topic": "פתיחה, ראיה מערכתית, תחומי הפסיכולוגיה הארגונית", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1YRbM5bEozIHhSqsStiVXABzjPSpbfTm2/view"}, {"label": "הסיכום של ניקול", "url": "https://drive.google.com/file/d/1QJhUmXqlz7aqfHBjTI_WsdmYTWaddd2m/view"}]}, {"n": 2, "date": "2026-10-21", "topic": "מונחים ממדעי הטבע, מדע ניוטוניאני ופוסט ניוטוניאני", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1mOszEK1EfyRtRq5eBLvNzFQyeCIUHW7D/view"}, {"label": "הסיכום של שלי", "url": "https://drive.google.com/file/d/1G1cvp33X7O55uv3TumLhFGCDSFu6B4qr/view"}]}, {"n": 3, "date": "2026-10-28", "topic": "מהנדסה: תורת המערכות הכללית", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1wPOtIiqxKwe6GmYo9hlTm-ooOAv5h0fj/view"}, {"label": "הסיכום של שלי", "url": "https://drive.google.com/file/d/12lAVPlOC4Fj2lNXfd0sDqBj9dEY9Usdh/view"}]}, {"n": 4, "date": "2026-11-04", "topic": "בירוקרטיה", "summaries": [{"label": "הסיכום של ניקול", "url": "https://drive.google.com/file/d/1JA05wy6S2vN5OxxtXlbmLXOzBLlBeqzt/view"}, {"label": "הסיכום של שלי", "url": "https://drive.google.com/file/d/1FKsdkMAaab9t9llGRJ1s8MHghe8eqezc/view"}, {"label": "הסיכום של שירי, שיעורים 1 עד 4", "url": "https://drive.google.com/file/d/1oeCBfZ3lbO4HuFVfhPx621-qaY7uKzLP/view"}]}, {"n": 5, "date": "2026-11-11", "topic": "שיטות ניהול ישנות מול חדשות, ניהול מדעי"}, {"n": 6, "date": "2026-11-18", "topic": "למידה ארגונית", "summaries": [{"label": "הסיכום של ניקול, סיכום מלא", "url": "https://drive.google.com/file/d/1yaGBwBrf0bfmaiWV6DuTjNEKqhxidHZ_/view"}]}, {"n": 7, "date": "2026-11-25", "topic": "אסטרטגיה עסקית, שאלות תקופתיות לארגון"}], "faq": [{"q": "איך מורכב הציון?", "a": "מבחן מרחוק בחומר פתוח, 30 שאלות אמריקאיות, ועבודה קבוצתית בכיתה.", "grade": [{"k": "מבחן", "v": 90}, {"k": "עבודה", "v": 10}]}, {"q": "איפה הזום למילואימניקים?", "a": "בלוח השנה של הקורס בלמדה, 17:00 עד 18:30."}], "readers": [{"name": "שירי", "url": "s/ob-shiri.html", "range": "שיעורים 1 עד 5, 7", "updated": "2026-11-25"}, {"name": "ניקול", "url": "s/ob-nicole.html", "range": "סיכום מלא", "updated": "2026-11-25"}, {"name": "שלי", "url": "s/ob-shelly.html", "range": "שיעורים 2 עד 4", "updated": "2026-11-04"}]}, {"id": "decisions", "mode": "פרונטלי", "name": "קבלת החלטות", "short": "קבלת החלטות", "color": "#6d4aa3", "lecturer": "ד\"ר דניאלה שנקר", "kind": "פרונטלי", "when": "רביעי, 18:45 עד 20:15", "lemida": [{"label": "הקלטות בלמדה", "url": "https://lemida.biu.ac.il/course/view.php?id=121978"}, {"label": "טבלת המטלה", "url": "https://docs.google.com/document/d/1yKcgyMN0oHUnxSXsUo8JDkIhYWvSYZspOUJmhcGJKKs/edit"}], "email": "Daniella.schonker@beitberl.ac.il", "summariesFolder": "https://drive.google.com/drive/folders/1nznPFUvsD54qt6VURROA4baZAEqPoGkc", "nextNote": "מטלת ביניים: 2 שאלות אמריקאיות בטבלה המשותפת, עד סוף הסמסטר.", "deadlines": [{"date": "2027-01-31", "title": "מבחן", "note": "התאריך תלוי בקבוצה. כדאי לוודא בלמדה.", "soft": true, "source": "מפת הקורסים"}], "lessons": [{"n": 1, "date": "2026-10-21", "topic": "קבלת החלטות מול חשיבת מכונה", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1lUc7yp-odr2gh6Az37wW1JD2nOXpXQRl/view"}]}, {"n": 2, "date": "2026-10-28", "topic": "טכניקות התחמקות מקבלת החלטות", "summaries": [{"label": "הסיכום של שירי", "url": "https://drive.google.com/file/d/1MAu-LnCXx3z_Wp_IkvTf071cMFbfyGk5/view"}, {"label": "הסיכום של שי", "url": "https://drive.google.com/file/d/1RJcl8SPteoLwuPNuzc8zTaLTn4hGJBzX/view"}]}, {"n": 3, "date": "2026-11-04", "topic": "מודלים התנהגותיים לקבלת החלטות", "summaries": [{"label": "הסיכום של ניקול", "url": "https://drive.google.com/file/d/1ZjNJ5kAeV4sgsxjmeVQT5m0Ytzw3afUN/view"}, {"label": "הסיכום של שירי, שיעורים 1 עד 3", "url": "https://drive.google.com/file/d/1e7hFf7j1_6AFvQTkAlsQh8HwabaPwcUy/view"}]}, {"n": 4, "date": "2026-11-11", "topic": "המשך מודלים התנהגותיים, עיקרון פארטו", "summaries": [{"label": "הסיכום של ניקול, שיעורים 1 עד 4", "url": "https://drive.google.com/file/d/1UyR-9S7VYFTqvYhH0Vyj6cdLOP_c5cO1/view"}]}, {"n": 5, "date": "2026-11-18", "topic": "רמת הפרט: רגש, אמוציה ואינטואיציה"}, {"n": 6, "date": "2026-11-25", "topic": "רגש והחלטות, הביולוגיה של החלטות"}], "faq": [{"q": "איך מורכב הציון?", "a": "בחינה אמריקאית ומטלת ביניים.", "grade": [{"k": "מבחן", "v": 80}, {"k": "מטלה", "v": 20}]}, {"q": "מה צריך לעשות במטלה?", "a": "שתי שאלות אמריקאיות עם ארבע תשובות לכל שאלה: אחת מהחומר בכיתה ואחת מפריטי הסילבוס. אסור שתחזור שאלה שכבר נכתבה."}, {"q": "יש זום?", "a": "השיעור בכיתה. הזום מיועד למי שלא נמצא פיזית."}], "readers": [{"name": "שירי", "url": "s/decisions-shiri.html", "range": "סיכום מלא", "updated": "2026-11-25"}, {"name": "שי", "url": "s/decisions-shay.html", "range": "שיעור 2", "updated": "2026-10-28"}, {"name": "ניקול", "url": "s/decisions-nicole.html", "range": "סיכום מלא", "updated": "2026-11-27"}]}, {"id": "ai", "mode": "מתוקשב", "name": "בינה מלאכותית ואוריינות אקדמית", "short": "בינה מלאכותית", "color": "#a3267f", "lecturer": "יניב פוקס", "kind": "מתוקשב", "lemida": [{"label": "הקורס בלמדה", "url": "https://lemida.biu.ac.il/course/view.php?id=117940"}], "deadlines": [{"date": "2026-11-10", "title": "מטלה 2", "note": "הגשה בלמדה עד 23:59.", "source": "לוח השנה בלמדה"}], "faq": [{"q": "איך מורכב הציון?", "a": "אין מבחן. הפרויקט הוא בניית אפליקציה.", "grade": [{"k": "מטלות", "v": 40}, {"k": "פרויקט", "v": 60}]}], "digest": {"label": "הסיכום של שירי, כל השיעורים עד 6/11", "url": "https://drive.google.com/file/d/1otbhPIxz4ZeR58B83V1GboXz2kLK4mb6/view"}, "summariesFolder": "https://drive.google.com/drive/folders/1Py_8hUmBfoKRT6q01JzouXPKNCQBrX2d", "layout": "rail", "taAsk": true, "rail": {"current": 5, "items": [{"n": 1, "past": true}, {"n": 2, "past": true}, {"n": 3, "id": "ai-3"}, {"n": 4, "id": "ai-4"}, {"n": 5, "id": "ai-5"}, {"n": 6}, {"n": 7}, {"n": 8}]}}, {"id": "labor", "mode": "מתוקשב", "name": "דיני ויחסי עבודה", "short": "דיני עבודה", "color": "#7d6608", "lecturer": "אייל ברגר", "kind": "מתוקשב", "lemida": [{"label": "הקורס בלמדה", "url": "https://lemida.biu.ac.il/course/view.php?id=115873"}], "email": "eyalberger@gmail.com", "units": [{"title": "פתיחת הקורס", "items": [{"title": "פתיחת הקורס המתוקשב", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3238223"}]}, {"title": "מבוא למשפט העבודה", "items": [{"title": "מבוא לדיני העבודה", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3280851"}], "materials": [{"label": "מצגת", "url": "https://lemida.biu.ac.il/mod/resource/view.php?id=3280872"}]}, {"title": "האמת במשפט", "items": [{"title": "האמת במשפט, חלק א", "note": "הפער בין האמת העובדתית לאמת המשפטית, ולמה בבית הדין לא מספיק להיות צודק.", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3299637"}, {"title": "האמת במשפט, חלק 2", "note": "המשך הנושא. אחריו התרגול העצמי על פסק הדין.", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3297883"}, {"title": "אמת לשעתה ואמת היסטורית", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3300719"}], "materials": [{"label": "מצגת חלק א", "url": "https://lemida.biu.ac.il/mod/resource/view.php?id=3296486"}, {"label": "סיכומון", "url": "https://lemida.biu.ac.il/mod/resource/view.php?id=3296491"}, {"label": "מצגת חלק 2", "url": "https://lemida.biu.ac.il/mod/resource/view.php?id=3297887"}, {"label": "תרגול עצמי", "url": "https://lemida.biu.ac.il/mod/resource/view.php?id=3297884"}]}, {"title": "מערכת בתי המשפט, בתי הדין וחיפוש פסקי דין", "items": [{"title": "מערכת בתי המשפט, חלק א", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3300789"}, {"title": "מערכת בתי המשפט, חלק ב", "url": "https://lemida.biu.ac.il/mod/hvp/view.php?id=3300794"}], "materials": [{"label": "מצגת", "url": "https://lemida.biu.ac.il/mod/resource/view.php?id=3300829"}]}], "faq": [{"q": "איך מורכב הציון?", "a": "מבחן ומטלת חובה באמצע הקורס. המועד בלמדה.", "grade": [{"k": "מבחן", "v": 90}, {"k": "מטלה", "v": 10}]}, {"q": "התרגולים העצמיים חובה?", "a": "לא חובה, אבל המרצה ממליץ מאוד כי זה עוזר לקראת המבחן. אין להם תאריך."}], "summariesFolder": "https://drive.google.com/drive/folders/1ICxn5z6JjqPb9hrUO7ZJ0sERLSIPSVzW", "readers": [{"name": "שירי", "url": "s/labor-shiri.html", "range": "שיעורים 1 עד 2", "updated": "2026-11-06"}, {"name": "ניקול", "url": "s/labor-nicole.html", "range": "שיעורים 1 עד 4", "updated": "2026-11-24"}]}, {"id": "ketubah", "mode": "מתוקשב", "name": "הרי זו כתובתך: קידושין ונישואין בתולדות עם ישראל", "short": "הרי זו כתובתך", "pathTitle": "יחידות הקורס", "color": "#2563a8", "lecturer": "ד\"ר חגית עמרני", "kind": "מתוקשב, 2 זומים", "number": "04-542", "email": "Hagit.amrani@biu.ac.il", "emailNote": "קבלה בתיאום מראש.", "nextNote": "7 יחידות לימוד שנפתחות לאורך הסמסטר. בכל יחידה מאמרים, מצגת, סיכום וסרטונים, ויש להשתתף בפורום שלה.", "path": [{"title": "יחידה 1: מבוא, הסברים לנישואים", "note": "לוח פתקים על המושג \"נישואים\"."}, {"title": "יחידה 2: הנישואים בעם ישראל, הלכה ומנהג", "note": "פורום לדיון: נישואים אזרחיים בישראל, בעד ונגד."}, {"title": "יחידה 3: מהות הכתובה וחשיבותה", "note": "לוח פתקים על המושג \"כתובה\"."}, {"title": "יחידה 4: תרומתן של הכתובות לחקר תולדות עם ישראל", "note": "לוח פתקים: כתובות כמקור היסטורי."}, {"title": "יחידה 5: חקר הפוליגמיה ומעמד האישה ביהדות", "note": "פורום לדיון: פוליגמיה ברשות החוק."}, {"title": "יחידה 6: תולדות הנדוניה, עסקות ותשלומי נישואים", "note": "ענן מילים: \"צאן ברזל\"."}, {"title": "יחידה 7: הכתובה בהשתלשלותה ההיסטורית", "note": "לוח פתקים: מנהגי נישואים."}], "faq": [{"q": "איך מורכב הציון?", "a": "מבחן אמריקאי בתומקס בסוף הקורס 70%, מטלת ביניים או בוחן בלמדה 20%, תרומה לדיון 10%."}, {"q": "מה חובה בקורס?", "a": "ללמוד את 7 היחידות, להשתתף בפורומים של כל יחידה, ולהשתתף ב-2 מפגשי זום."}, {"q": "מתי הזומים?", "a": "המועד יימסר מראש."}], "readers": [{"name": "דברת", "url": "s/ketubah-dovrat.html", "range": "יחידות 1 עד 3", "updated": "2026-11-26"}]}, {"id": "writing-eliav", "mode": "מתוקשב", "name": "כתיבה אקדמית, אליאב טאוב", "short": "כתיבה עם אליאב", "color": "#8a5a2b", "lecturer": "אליאב טאוב", "kind": "מתוקשב, 3 מפגשי זום", "number": "879300403", "email": "Eliav.Taub@biu.ac.il", "nextNote": "אין עדיין סילבוס. המפגשים יתקיימו בין הסמסטרים, בימי ראשון ב-20:00.", "deadlines": [{"date": "2027-01-24", "title": "מפגש זום, 20:00", "source": "הודעת המרצה בלמדה, 21/10"}, {"date": "2027-01-31", "title": "מפגש זום, 20:00", "source": "הודעת המרצה בלמדה, 21/10"}, {"date": "2027-02-14", "title": "מפגש זום, 20:00", "source": "הודעת המרצה בלמדה, 21/10"}], "startsAt": "2027-01-18"}], "pdfPages": {"files/ai-task3.pdf": 1, "files/ai-task4.pdf": 1, "files/ai-task5.pdf": 1, "files/econ-extra-all-topics.pdf": 5, "files/econ-extra-equilibrium.pdf": 2, "files/econ-extra-ppf.pdf": 2, "files/micro-nicole-comparative-advantage.pdf": 2, "files/micro-workbook.pdf": 7}}</script>
 <script>
 const data = JSON.parse(document.getElementById('data').textContent);
 const app = document.getElementById('app');
@@ -687,78 +794,125 @@ function lessonRow(course, l) {
   </article>`;
 }
 
+const pad2 = n => String(n).padStart(2, '0');
+const isoOf = dt => dt.getFullYear() + '-' + pad2(dt.getMonth() + 1) + '-' + pad2(dt.getDate());
+const MONTHS = ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'];
+const WEEK = ['ראשון', 'שני', 'שלישי', 'רביעי', 'חמישי', 'שישי', 'שבת'];
+const hoursOf = c => {
+  if (c.schedule) return { start: c.schedule.start, end: c.schedule.end };
+  const m = (c.when || '').match(/(\d{1,2}:\d{2}) עד (\d{1,2}:\d{2})/);
+  return m ? { start: m[1], end: m[2] } : null;
+};
+// The next real class: the course's weekday, skipping the university's breaks (data.breaks) and classes the lecturer
+// cancelled (course.cancelled), and never past the last day of the semester. Without a known weekday there is no next class.
+function nextClass(c) {
+  if (c.hold) return null;
+  const dayN = c.schedule ? c.schedule.day : WEEK.findIndex(d => (c.when || '').startsWith(d));
+  if (dayN < 0) return null;
+  const h = hoursOf(c), now = new Date(), skipped = [];
+  for (let i = 0; i < 120; i++) {
+    const d = noon(); d.setDate(d.getDate() + i);
+    if (d.getDay() !== dayN) continue;
+    const iso = isoOf(d);
+    if (c.startsAt && iso < c.startsAt) continue;
+    if (data.termEnd && iso > data.termEnd) return null;
+    if (i === 0 && h) { const [hh, mm] = h.end.split(':').map(Number); if (now.getHours() * 60 + now.getMinutes() > hh * 60 + mm) continue; }
+    const br = (data.breaks || []).find(b => iso >= b.from && iso <= b.to);
+    const cx = (c.cancelled || []).find(x => x.date === iso);
+    if (br || cx) { skipped.push(short(iso) + ' (' + (br ? br.label : (cx.why || 'בוטל')) + ')'); continue; }
+    return { date: iso, h, skipped };
+  }
+  return null;
+}
+// The lower half of the desk: the next class and the ways in. Redrawn every minute, so Zoom lights up when class starts.
+function lessonInner(c) {
+  const m = c.zoom ? liveState(c) : null;
+  const h = hoursOf(c);
+  const acts = [
+    c.zoom ? `<a class="k-btn${m === null ? ' off' : ''}" href="${esc(c.zoom)}" target="_blank" rel="noopener"><span class="k-dot"></span>כניסה לזום</a>` : '',
+    ...(c.lemida || []).slice(0, 1).map(l => `<a class="k-btn ghost" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`),
+    c.summariesFolder && !c.readers ? `<a class="k-btn ghost" href="${esc(c.summariesFolder)}" target="_blank" rel="noopener">כל הסיכומים</a>` : '',
+    c.workbook ? `<a class="k-btn ghost" href="${esc(c.workbook.url)}" target="_blank" rel="noopener">${esc(c.workbook.label || 'חוברת תרגילים')}</a>` : ''
+  ].join('');
+  const box = acts ? `<div class="k-acts">${acts}</div>` : '';
+  if (m !== null) return `<small>${m > 0 ? 'השיעור מתחיל עוד ' + m + ' דקות' : 'השיעור מתקיים עכשיו'}</small><div class="k-when"><b>היום</b>${h ? `<span>${h.start} עד ${h.end}</span>` : ''}</div>${box}`;
+  if (c.startsAt && daysFrom(c.startsAt) > 0 && !c.schedule && !hoursOf(c))
+    return `<small>הקורס מתחיל</small><div class="k-when"><b>${WEEK[day(c.startsAt).getDay()]} ${short(c.startsAt)}</b></div><p class="k-left">${leftText(daysFrom(c.startsAt))}</p>${box}`;
+  const nx = nextClass(c);
+  if (nx) return `<small>השיעור הבא</small><div class="k-when"><b>${WEEK[day(nx.date).getDay()]} ${short(nx.date)}</b>${nx.h ? `<span>${nx.h.start} עד ${nx.h.end}</span>` : ''}</div>
+    <p class="k-left">${leftText(daysFrom(nx.date))}${nx.skipped.length ? ' · אין שיעור ב-' + esc(nx.skipped.join(' וב-')) : ''}</p>${box}`;
+  return box;
+}
+const deskObj = c => {
+  const o = OBJ[c.id];
+  return o ? `<span class="k-thing" aria-hidden="true"><svg viewBox="0 0 100 100">${o.svg}</svg><span class="lab" style="color:${o.ink};text-shadow:${o.shadow};transform:translate(${o.fx}%, ${o.fy}%) rotate(${o.rot}deg) scale(${o.fs})"><small>${esc(o.small)}</small><b>${esc(o.big)}</b></span></span>` : '';
+};
+const BOOKS = ['#8c2f39', '#c8912e', '#3d5a40', '#2f4f7a', '#6b3f6e'];
+const spineRange = r => (r || '').replace(/^(שיעורים|שיעור|יחידות|יחידה)\s+/, '');
+function dueRow(c, d) {
+  const tag = d.tag ? `<span class="k-tag ${d.tag === 'חובה' ? 'must' : 'open'}">${esc(d.tag)}</span>` : d.soft ? '<span class="k-tag soft">גמיש</span>' : '';
+  const cal = esc(calendarUrl(c, d));
+  return `<div class="k-due"><a class="k-mini" href="${cal}" target="_blank" rel="noopener" aria-label="הוספה ליומן"><span class="m">${MONTHS[day(d.date).getMonth()]}</span><span class="d">${day(d.date).getDate()}</span></a>
+    <div><b>${tag}${esc(d.title)}</b>${d.note ? `<p>${esc(d.note)}</p>` : ''}<p><span class="k-left2">${esc(leftText(daysFrom(d.date)))}</span> · <a class="k-add" href="${cal}" target="_blank" rel="noopener">הוספה ליומן</a></p></div></div>`;
+}
+
 function courseView(c) {
   const lessons = c.lessons || [];
   const past = lessons.filter(l => daysFrom(l.date) < 0).reverse();
   const [latest, ...older] = past;
-  const upcoming = c.hold ? [] : (c.deadlines || []).filter(d => daysFrom(d.date) >= 0 && !covered(c, d));
-  const shown = c.path ? upcoming.slice(0, 1) : upcoming;
-  const nextLesson = lessons.find(l => daysFrom(l.date) >= 0);
-  const rows = [
-    ...(nextLesson ? [soonRow(c, { date: nextLesson.date, title: 'השיעור הבא, ' + weekday(nextLesson.date), note: (c.when || '').split(', ')[1], noCal: true })] : []),
-    ...shown.map(d => soonRow(c, d))
-  ].join('');
-  const note = c.hold ? '' : c.nextNote;
+  const due = c.hold ? [] : (c.deadlines || []).filter(d => daysFrom(d.date) >= 0 && !covered(c, d)).slice(0, 2);
   // A task that is itself a recording in the list below is not repeated on the course page
   const recUrls = (c.units || []).flatMap(u => (u.items || []).map(r => r.url));
-  const mine = weekTasks().filter(t => t.course === c.id && !recUrls.includes(t.url))
-    .map(t => `<div class="task-here"><small${late(t.due) ? ' class="late"' : ''}>השבוע${t.due ? ' · עד ' + short(t.due) + ', ' + leftText(daysFrom(t.due)) : ''}</small><p>${t.url ? `<a class="task-link" href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.text)}</a>` : esc(t.text)}</p></div>`).join('');
+  const tasks = weekTasks().filter(t => t.course === c.id && !recUrls.includes(t.url));
+  const now = tasks.map(t => `<p class="k-now">${t.url ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.text)}</a>` : esc(t.text)}${t.due ? `<small${late(t.due) ? ' class="late"' : ''}>עד ${short(t.due)} · ${leftText(daysFrom(t.due))}</small>` : ''}</p>`).join('');
+  // The course note, unless it only repeats a task shown above it
+  const note = !c.hold && c.nextNote && !tasks.some(t => c.nextNote.includes(t.text.replace(/\.$/, ''))) ? c.nextNote : '';
+  const card = (c.hold ? `<div class="k-hold"><b>בהמתנה</b><p>${esc(c.hold)}</p></div>` : '')
+    + (now || note ? `<small class="k-lab">${now ? 'מה עושים עכשיו' : 'חשוב לדעת'}</small>${now || ''}${note ? (now ? `<p class="k-note">${esc(note)}</p>` : `<p class="k-now">${esc(note)}</p>`) : ''}` : '')
+    + (due.length ? `<small class="k-lab">${due.length > 1 ? 'המועדים הקרובים' : 'המועד הקרוב'}</small>${due.map(d => dueRow(c, d)).join('')}` : '');
+  const full = c.readers && c.readers.some(r => r.range === 'סיכום מלא');
+  const grade = (c.faq || []).find(f => f.grade);
   return `
-  <header class="band"><div class="wrap">
-    <span class="band-icon">${icon(c.id)}</span>
-    <h1>${esc(c.name)}</h1>
-    <p class="sub">${esc(c.lecturer)}${c.when ? '' : ' · ' + esc(c.kind)}</p>
-    ${c.when ? `<p class="sub hours"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>${esc(c.whenLabel || c.when)}</p>` : ''}
-    <div id="live">${liveBanner(c)}</div>
-    <div class="actions">
-      ${c.zoom && !liveBanner(c) ? `<a class="btn" href="${esc(c.zoom)}" target="_blank" rel="noopener">כניסה לזום</a>` : ''}
-      ${(c.lemida || []).slice(0, 1).map(l => `<a class="btn${c.zoom ? ' ghost' : ''}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}
-      ${c.summariesFolder && !c.readers ? `<a class="btn ghost" href="${esc(c.summariesFolder)}" target="_blank" rel="noopener">כל הסיכומים</a>` : ''}
-      ${c.workbook ? `<a class="btn ghost" href="${esc(c.workbook.url)}" target="_blank" rel="noopener">${esc(c.workbook.label || 'חוברת תרגילים')}</a>` : ''}
-    </div>
-    ${c.readers ? `<div class="readers" aria-label="סיכומים">${c.readers.map(r => `<a class="reader" href="${esc(r.url)}" aria-label="הסיכום של ${esc(r.name)}"><small>הסיכום של</small><b>${esc(r.name)}</b>${r.range ? `<span>${esc(r.range)}</span>` : ''}</a>`).join('')}</div>` : ''}
-    ${(c.lessons || []).filter(l => l.practice && daysFrom(l.date) < 0).map(l => `<p class="practice-note">שיעור ${l.n} (${short(l.date)}) היה תרגול, ולכן אין לו סיכום.</p>`).join('')}
-  </div></header>
-  <main class="wrap">
-    <div class="cols course-cols">
-      <div class="col">
-        ${c.hold ? `<div class="hold"><b>בהמתנה</b><p>${esc(c.hold)}</p></div>` : ''}
-        ${rows || note || mine ? `<section>
-          <h2>מה הדבר הבא</h2>
-          <div class="list">${mine}${rows}${note ?`<p class="note">${esc(note)}</p>` : ''}</div>
-        </section>` : ''}
-        ${(c.extras || []).length ? `<section>
-          <h2>${esc(c.extrasTitle || 'תרגול נוסף')}</h2>
-          <div class="sheet">${c.extras.map(f => `<a class="file-row" href="${esc(f.url)}" target="_blank" rel="noopener">${f.tool ? '<span class="tool-ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 7.5h7M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>' : '<span class="pdf-ico sm" aria-hidden="true"><b>PDF</b></span>'}<span>${esc(f.label)}</span></a>`).join('')}</div>
-        </section>` : ''}
-        ${c.units ? `<section>
-          <h2>הקלטות</h2>
-          <p class="note">לחיצה על שם ההקלטה פותחת אותה בלמדה, וצריך להיות מחובר/ת ללמדה. העיגול מסמן מה כבר למדת, והסימון נשמר במכשיר הזה.</p>
-          <div class="list" id="units"></div>
-        </section>` : ''}
-        ${(latest || c.digest) && !c.readers ? `<section>
-          <h2>סיכומים</h2>
-          ${c.digest ? `<div class="sheet"><article class="lesson"><div class="links"><a class="chip" href="${esc(c.digest.url)}" target="_blank" rel="noopener">${esc(c.digest.label.replace('הסיכום של ', 'סיכום '))}</a></div></article></div>` : ''}
-          ${latest ? `<div class="sheet">${lessonRow(c, latest)}</div>` : ''}
-          ${older.length ? `<details class="fold sheet older" style="margin-top:0"><summary>שיעורים קודמים (${older.length})</summary>${older.map(l => lessonRow(c, l)).join('')}</details>` : ''}
-        </section>` : ''}
-        ${c.path && !c.hold ? `<details class="fold path">
-          <summary>${esc(c.pathTitle || 'המסלול של העבודה')}</summary>
-          <div class="path-inner"><p class="path-count" id="path-count"></p><ol class="steps" id="steps"></ol></div>
-        </details>` : ''}
-      </div>
-      <div class="col">
-        ${(c.lemida || []).length > 1 ? `<section><h2>קישורים נוספים</h2><div class="sheet extra">${c.lemida.slice(1).map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div></section>` : ''}
-        ${c.email ? `<section><h2>מייל המרצה</h2><div class="sheet mail">
-          <div class="mail-row"><b id="mail">${esc(c.email)}</b><span class="mail-acts"><a class="gmail" id="gmail" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(c.email)}">שליחה ב-Gmail</a><button class="copy" id="copy" type="button">העתקה</button></span></div>
-          ${c.emailNote ? `<small>${esc(c.emailNote)}</small>` : ''}
-        </div></section>` : ''}
-        ${(c.faq || []).length === 1 && !c.faq[0].grade ? `<section><h2>${esc(c.faq[0].q)}</h2><p class="note">${esc(c.faq[0].a)}</p></section>` : (c.faq || []).length ? `<section>
-          <h2>שאלות נפוצות</h2>
-          <div class="faq">${c.faq.map(f => `<details class="fold sheet"><summary>${esc(f.q)}</summary><div class="a"><p>${esc(f.a)}</p>${f.grade ? `<div class="grade" style="--a:${f.grade[0].v}fr;--b:${f.grade[1].v}fr"><span class="g1">${esc(f.grade[0].k)} ${f.grade[0].v}%</span><span class="g2">${esc(f.grade[1].k)} ${f.grade[1].v}%</span></div>` : ''}</div></details>`).join('')}</div>
-        </section>` : ''}
-      </div>
-    </div>
+  <header class="k-desk${card ? ' has-card' : ''}"><div class="k-wrap">
+    <div class="k-hero"><div><h1>${esc(c.name)}</h1><p>${esc([c.lecturer, c.kind].filter(Boolean).join(' · '))}</p></div>${deskObj(c)}</div>
+    ${(c.zoom && liveState(c) !== null) || lessonInner(c) ? `<div class="k-lesson" id="live">${lessonInner(c)}</div>` : ''}
+  </div><div class="k-edge"></div></header>
+  <main class="k-wrap k-main">
+    ${card ? `<section class="k-card">${card}</section>` : ''}
+    ${c.readers ? `<section><h2>הסיכומים</h2>
+      <div class="k-books">${c.readers.map((r, i) => `<a class="k-book" href="${esc(r.url)}" aria-label="הסיכום של ${esc(r.name)}${r.range ? ', ' + esc(r.range) : ''}" style="--b:${BOOKS[i % BOOKS.length]};--h:${r.range === 'סיכום מלא' ? 184 : 172 - (i % 3) * 8}px">${r.range === 'סיכום מלא' ? '<span class="ribbon"></span>' : ''}<span class="who">${esc(r.name)}</span>${r.range ? `<span class="rng">${esc(r.range)}</span>` : ''}</a>`).join('')}</div>
+      <div class="k-plank"></div>
+      ${full ? '<p class="k-hint">הסרט הצהוב מסמן סיכום מלא.</p>' : ''}
+      ${lessons.filter(l => l.practice && daysFrom(l.date) < 0).map(l => `<p class="k-hint">שיעור ${l.n} (${short(l.date)}) היה תרגול, ולכן אין לו סיכום.</p>`).join('')}
+    </section>` : ''}
+    ${(latest || c.digest) && !c.readers ? `<section>
+      <h2>סיכומים</h2>
+      ${c.digest ? `<div class="sheet"><article class="lesson"><div class="links"><a class="chip" href="${esc(c.digest.url)}" target="_blank" rel="noopener">${esc(c.digest.label.replace('הסיכום של ', 'סיכום '))}</a></div></article></div>` : ''}
+      ${latest ? `<div class="sheet">${lessonRow(c, latest)}</div>` : ''}
+      ${older.length ? `<details class="fold sheet older" style="margin-top:0"><summary>שיעורים קודמים (${older.length})</summary>${older.map(l => lessonRow(c, l)).join('')}</details>` : ''}
+    </section>` : ''}
+    ${c.path && !c.hold ? `<section class="k-path"><h2>${esc(c.pathTitle || 'המסלול של העבודה')}</h2>
+      <div id="k-ruler"></div>
+      <details class="fold sheet"><summary>כל השלבים, וסימון מה עשיתי</summary><div class="path-inner"><p class="path-count" id="path-count"></p><ol class="steps" id="steps"></ol></div></details>
+    </section>` : ''}
+    ${c.units ? `<section>
+      <h2>הקלטות</h2>
+      <p class="note">לחיצה על שם ההקלטה פותחת אותה בלמדה, וצריך להיות מחובר/ת ללמדה. העיגול מסמן מה כבר למדת, והסימון נשמר במכשיר הזה.</p>
+      <div class="list" id="units"></div>
+    </section>` : ''}
+    ${(c.extras || []).length ? `<section>
+      <h2>${esc(c.extrasTitle || 'תרגול נוסף')}</h2>
+      <div class="sheet">${c.extras.map(f => `<a class="file-row" href="${esc(f.url)}" target="_blank" rel="noopener">${f.tool ? '<span class="tool-ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 7.5h7M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>' : '<span class="pdf-ico sm" aria-hidden="true"><b>PDF</b></span>'}<span>${esc(f.label)}</span></a>`).join('')}</div>
+    </section>` : ''}
+    <details class="k-drawer" open><summary><span class="k-label">פרטי הקורס${c.number ? ' · ' + esc(c.number) : ''}</span><span class="k-pull"></span></summary>
+      <div class="k-in">
+        ${c.lecturer ? `<div class="k-row"><span>מרצה</span><span>${esc(c.lecturer)}</span></div>` : ''}
+        ${c.when ? `<div class="k-row"><span>שעות</span><span>${esc(c.whenLabel || c.when)}</span></div>` : ''}
+        ${c.email ? `<div class="k-row"><span>מייל</span><span><b id="mail">${esc(c.email)}</b><span class="mail-acts" style="display:flex;gap:16px"><a id="gmail" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(c.email)}">שליחה ב-Gmail</a><button id="copy" type="button">העתקה</button></span>${c.emailNote ? `<small>${esc(c.emailNote)}</small>` : ''}</span></div>` : ''}
+        ${(c.lemida || []).length > 1 ? `<div class="k-row"><span>קישורים</span><span class="links">${c.lemida.slice(1).map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</span></div>` : ''}
+        ${grade ? `<div class="k-row"><span>ציון</span><div class="grade" style="--a:${grade.grade[0].v}fr;--b:${grade.grade[1].v}fr;margin:0"><span class="g1">${esc(grade.grade[0].k)} ${grade.grade[0].v}%</span><span class="g2">${esc(grade.grade[1].k)} ${grade.grade[1].v}%</span></div></div>` : ''}
+        ${(c.faq || []).map(f => `<div class="k-q"><b>${esc(f.q)}</b><p>${esc(f.a)}</p></div>`).join('')}
+      </div></details>
     ${footer()}
   </main>`;
 }
@@ -812,7 +966,7 @@ const lemidaLogo = (size = 26) => `<img src="lemida.png" width="${size}" height=
 function railView(c) {
   const R = c.rail || { items: [] };
   const done = store.get('done-tasks', []);
-  // Tasks by due date. "Now" on the rail is the first task not marked handed in whose date has not passed
+  // Tasks by due date. "Now" is the first task not marked handed in whose date has not passed
   const week = weekTasks().filter(t => t.course === c.id).sort((a, b) => (a.due || '9').localeCompare(b.due || '9'));
   const open = week.filter(t => !done.includes(t.id));
   const hidden = week.length - open.length;
@@ -820,33 +974,45 @@ function railView(c) {
   const nowNode = nowTask && R.items.find(i => i.id === nowTask.id);
   const node = i => {
     const ticked = i.id && done.includes(i.id);
-    const cls = nowNode === i ? 'now' : (i.past || ticked) ? 'done' : i.id ? 'open' : '';
-    // A node with a task on the page scrolls to it (a button, since every #link here is a page of the site)
+    const cls = nowNode === i ? 'now' : (i.past || ticked) ? 'done' : '';
     return i.id && open.some(t => t.id === i.id)
-      ? `<button class="n ${cls}" type="button" data-goto="task-${esc(i.id)}" aria-label="מטלה ${i.n}"><i>${i.n}</i></button>`
-      : `<div class="n ${cls}"><i>${i.n}</i></div>`;
+      ? `<button class="${cls}" type="button" data-goto="task-${esc(i.id)}" aria-label="מטלה ${i.n}">${i.n}</button>`
+      : `<span class="${cls}">${i.n}</span>`;
   };
-  const grade = ((c.faq || []).find(f => f.grade) || {});
-  const g = grade.grade;
+  const grade = (c.faq || []).find(f => f.grade);
   const lem = (c.lemida || [])[0];
+  const m = nowTask && nowTask.text.match(/^(מטלה\s*\d+)\s*[-–]\s*(.+)$/);
+  const head = nowTask
+    ? `<small>המטלה הבאה</small><div class="k-when"><b>${esc(m ? m[1] : nowTask.text)}</b>${nowTask.due ? `<span>עד ${short(nowTask.due)}</span>` : ''}</div>
+       <p class="k-left">${[m && m[2], nowTask.due && leftText(daysFrom(nowTask.due)), nowTask.status].filter(Boolean).map(esc).join(' · ')}</p>`
+    : `<small>המטלות</small><div class="k-when"><b>הכל הוגש</b></div>`;
+  const acts = [
+    nowTask && nowTask.submit ? `<a class="k-btn" href="${esc(nowTask.submit)}" target="_blank" rel="noopener">${lemidaLogo(18)}להגשה בלמדה</a>` : '',
+    lem ? `<a class="k-btn ghost" href="${esc(lem.url)}" target="_blank" rel="noopener">${esc(lem.label)}</a>` : ''
+  ].join('');
   return `
-  <header class="rail-top"><div class="wrap">
-    <h1>${esc(c.name)}</h1>
-    <div class="rail-meta"><p class="sub">${esc(c.lecturer)} · ${esc(c.kind || '')} · ${R.items.length} מטלות</p>
-    ${lem ? `<a class="lemida-chip" href="${esc(lem.url)}" target="_blank" rel="noopener">${lemidaLogo(22)}${esc(lem.label)}</a>` : ''}</div>
-    <div class="rail">${R.items.map(node).join('')}</div>
-    <div class="rail-cap"><span>מטלה 1</span><span>${nowNode ? 'עכשיו: מטלה ' + nowNode.n : ''}</span><span>מטלה ${R.items.length}</span></div>
-  </div></header>
-  <main class="wrap">
-    <section>
-      <h2>מה להגיש</h2>
-      ${open.length ? `<div class="sheet tasks">${open.map(t => taskRow(t, true)).join('')}</div>` : '<p class="note">הכל הוגש. כל הכבוד.</p>'}
+  <header class="k-desk has-card"><div class="k-wrap">
+    <div class="k-hero"><div><h1>${esc(c.name)}</h1><p>${esc([c.lecturer, c.kind, R.items.length ? R.items.length + ' מטלות' : ''].filter(Boolean).join(' · '))}</p></div>${deskObj(c)}</div>
+    <div class="k-lesson">${head}${acts ? `<div class="k-acts">${acts}</div>` : ''}</div>
+  </div><div class="k-edge"></div></header>
+  <main class="k-wrap k-main">
+    <section class="k-card"><small class="k-lab">מה להגיש</small>
+      ${open.length ? `<div class="tasks k-tasks">${open.map(t => taskRow(t, true)).join('')}</div>` : '<p class="k-now">הכל הוגש. כל הכבוד.</p>'}
       ${hidden ? `<button class="undo" type="button" id="undo-tasks">סימנת ${hidden} כהוגשו · להחזיר</button>` : ''}
     </section>
-    ${c.digest ? `<section><h2>סיכומים</h2><div class="readers light"><a class="reader" href="${esc(c.digest.url)}" aria-label="הסיכום של שירי"><small>הסיכום של</small><b>שירי</b><span>${esc(c.digest.label.replace('הסיכום של שירי, ', ''))}</span></a></div></section>` : ''}
-    ${g ? `<section><h2>איך מורכב הציון</h2>
-      <div class="grade-big"><span style="flex:${g[0].v};background:color-mix(in srgb, var(--course) 70%, #000)">${esc(g[0].k)} ${g[0].v}%</span><span style="flex:${g[1].v};background:var(--course)">${esc(g[1].k)} ${g[1].v}%</span></div>
-      <p class="note">${esc(grade.a)}</p></section>` : ''}
+    ${R.items.length ? `<section class="k-path"><h2>המטלות של הקורס</h2>
+      <div class="k-ruler" style="--n:${R.items.length}">${R.items.map(node).join('')}</div>
+      <p class="k-step-note" style="margin-top:10px">${nowNode ? 'עכשיו: מטלה ' + nowNode.n + ' מתוך ' + R.items.length + '. לחיצה על מספר מובילה למטלה.' : ''}</p>
+    </section>` : ''}
+    ${c.digest ? `<section><h2>הסיכומים</h2>
+      <div class="k-books"><a class="k-book" href="${esc(c.digest.url)}" aria-label="${esc(c.digest.label)}" style="--b:${BOOKS[0]};--h:176px"><span class="who">שירי</span><span class="rng">${esc(c.digest.label.replace(/^הסיכום של שירי,?\s*/, '') || 'סיכום')}</span></a></div>
+      <div class="k-plank"></div></section>` : ''}
+    <details class="k-drawer" open><summary><span class="k-label">פרטי הקורס${c.number ? ' · ' + esc(c.number) : ''}</span><span class="k-pull"></span></summary>
+      <div class="k-in">
+        ${c.lecturer ? `<div class="k-row"><span>מרצה</span><span>${esc(c.lecturer)}</span></div>` : ''}
+        ${grade ? `<div class="k-row"><span>ציון</span><div class="grade" style="--a:${grade.grade[0].v}fr;--b:${grade.grade[1].v}fr;margin:0"><span class="g1">${esc(grade.grade[0].k)} ${grade.grade[0].v}%</span><span class="g2">${esc(grade.grade[1].k)} ${grade.grade[1].v}%</span></div></div>` : ''}
+        ${(c.faq || []).map(f => `<div class="k-q"><b>${esc(f.q)}</b><p>${esc(f.a)}</p></div>`).join('')}
+      </div></details>
     ${footer()}
   </main>`;
 }
@@ -893,16 +1059,18 @@ const tileSpans = n => n === 1 ? [6] : Array.from({ length: n }, (_, i) => n % 2
 // The nearest meeting of the student's own courses, read from the "when" line ("שישי, 7:30 עד 10:00").
 // A meeting under way counts as now. Courses with no fixed time (online) are skipped.
 const dayIdx = { 'ראשון': 0, 'שני': 1, 'שלישי': 2, 'רביעי': 3, 'חמישי': 4, 'שישי': 5, 'שבת': 6 };
+// nextClass() already skips breaks, cancelled classes and the end of the semester
 function nextMeeting(list) {
-  const now = new Date(), cur = now.getDay() * 1440 + now.getHours() * 60 + now.getMinutes();
+  const now = new Date(), cur = now.getHours() * 60 + now.getMinutes();
+  const toMin = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; };
   let best = null;
   for (const c of list) {
-    const m = (c.when || '').match(/^(\S+),\s*(\d{1,2}):(\d{2})\s*עד\s*(\d{1,2}):(\d{2})/);
-    if (!m || !(m[1] in dayIdx)) continue;
-    const s = dayIdx[m[1]] * 1440 + +m[2] * 60 + +m[3], e = dayIdx[m[1]] * 1440 + +m[4] * 60 + +m[5];
-    const live = cur >= s && cur < e;
-    const wait = live ? 0 : (s - cur + 10080) % 10080;
-    if (!best || wait < best.wait) best = { c, live, wait, dayName: m[1], start: `${+m[2]}:${m[3]}`, end: `${+m[4]}:${m[5]}`, ahead: Math.floor((cur % 1440 + wait) / 1440) };
+    const nc = nextClass(c);
+    if (!nc || !nc.h) continue;
+    const s = toMin(nc.h.start), e = toMin(nc.h.end), ahead = daysFrom(nc.date);
+    const live = ahead === 0 && cur >= s && cur < e;
+    const wait = live ? 0 : ahead * 1440 + s - cur;
+    if (!best || wait < best.wait) best = { c, live, wait, ahead, date: nc.date, dayName: WEEK[day(nc.date).getDay()], start: nc.h.start.replace(/^0/, ''), end: nc.h.end.replace(/^0/, '') };
   }
   return best;
 }
@@ -918,7 +1086,7 @@ function greeting() {
 }
 function nextLine(n) {
   if (!n) return '';
-  const when = n.live ? `עכשיו, עד ${n.end}` : `${n.ahead === 0 ? 'היום' : n.ahead === 1 ? 'מחר' : `ביום ${n.dayName}${n.ahead === 7 ? ' הבא' : ''}`} ${n.start}`;
+  const when = n.live ? `עכשיו, עד ${n.end}` : `${n.ahead === 0 ? 'היום' : n.ahead === 1 ? 'מחר' : n.ahead < 7 ? `ביום ${n.dayName}` : `ביום ${n.dayName} ${short(n.date)}`} ${n.start}`;
   return `<a class="next-up" href="#${n.c.id}" style="--c:${n.c.color}"><i aria-hidden="true"></i><span>${n.live ? '' : 'הבא: '}<b>${esc(n.c.short)}</b> · ${when}</span></a>`;
 }
 
@@ -1005,7 +1173,8 @@ function renderSteps(c) {
   if (!list) return;
   const key = 'steps:' + c.id;
   const done = store.get(key, []);
-  const nextIndex = c.path.findIndex((s, i) => !done.includes(i) && (!s.date || daysFrom(s.date) >= 0));
+  const lastPast = c.path.reduce((m, s, i) => s.date && daysFrom(s.date) < 0 ? i : m, -1);
+  const nextIndex = c.path.findIndex((s, i) => i > lastPast && !done.includes(i));
   list.innerHTML = c.path.map((s, i) => {
     const isDone = done.includes(i);
     return `<li class="step${isDone ? ' done' : ''}${i === nextIndex ? ' next-step' : ''}">
@@ -1014,6 +1183,12 @@ function renderSteps(c) {
       ${s.date ? `<a class="step-date" href="${esc(calendarUrl(c, s))}" target="_blank" rel="noopener" aria-label="הוספה ליומן"><strong>${short(s.date)}</strong><span>${s.soft ? 'גמיש' : leftText(daysFrom(s.date))}</span><u>${calIcon(14)}ליומן</u></a>` : '<span></span>'}
     </li>`;
   }).join('');
+  const ruler = document.getElementById('k-ruler');
+  if (ruler) {
+    const cur = nextIndex < 0 ? c.path.length : nextIndex, s = c.path[cur];
+    ruler.innerHTML = `<div class="k-ruler" style="--n:${c.path.length}">${c.path.map((_, i) => `<span class="${i === cur ? 'now' : done.includes(i) || i < cur ? 'done' : ''}">${i + 1}</span>`).join('')}</div>`
+      + (s ? `<b class="k-step">שלב ${cur + 1}: ${esc(s.title)}</b><p class="k-step-note">${[s.note, s.date ? short(s.date) + ', ' + (s.soft ? 'גמיש' : leftText(daysFrom(s.date))) : ''].filter(Boolean).map(esc).join(' · ')}</p>` : '<b class="k-step">סימנת את כל השלבים</b>');
+  }
   document.getElementById('path-count').textContent = done.length ? 'סימנת ' + done.length + ' מתוך ' + c.path.length : 'לוחצים על מספר כשמסיימים שלב';
   list.onclick = e => {
     const b = e.target.closest('.tick');
@@ -1117,7 +1292,7 @@ function render() {
   document.querySelector('meta[name="theme-color"]').setAttribute('content', course ? color : '#f6f1e7');
   document.title = course ? course.name : 'הקורסים של ינשופים';
   app.innerHTML = `
-  <div class="bar${course && course.layout !== 'rail' ? ' tinted' : ''}"><div class="wrap">
+  <div class="bar${course ? ' tinted' : ''}"><div class="wrap">
     <button class="menu-btn" id="menu" type="button" aria-label="תפריט הקורסים" aria-expanded="false">
       <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
     </button>
@@ -1252,7 +1427,7 @@ addEventListener('hashchange', () => { closeMenu(); render(); });
 setInterval(() => {
   const c = byId((location.hash || '').slice(1));
   const slot = document.getElementById('live');
-  if (c && slot) slot.innerHTML = liveBanner(c);
+  if (c && slot) slot.innerHTML = slot.classList.contains('k-lesson') ? lessonInner(c) : liveBanner(c);
 }, 60000);
 render();
 </script>

@@ -20,13 +20,16 @@
   --sheet: 0 1px 0 rgba(90,70,40,.08), 0 10px 22px -16px rgba(90,70,40,.35);
 }
 * { box-sizing: border-box; }
-html { background: var(--bg); -webkit-text-size-adjust: 100%; scroll-padding-top: 118px; }
+html { background: var(--bg); -webkit-text-size-adjust: 100%; scroll-padding-top: 128px; }
 body { margin: 0; color: var(--fg); font-family: "Assistant", Arial, sans-serif; font-size: 17px; line-height: 1.55; }
 a { color: inherit; }
 .wrap { max-width: 860px; margin-inline: auto; padding-inline: 16px; }
 
 /* top: who wrote it + lesson rail */
-.top { position: sticky; top: 0; z-index: 10; background: var(--course); color: #fff; padding-top: env(safe-area-inset-top, 0px); box-shadow: 0 6px 16px -12px rgba(0,0,0,.5); }
+/* the same felt desk and wooden edge as the course page */
+.top { position: sticky; top: 0; z-index: 10; color: #fff; padding-top: env(safe-area-inset-top, 0px);
+  background: radial-gradient(120% 80% at 80% 0%, rgba(255,255,255,.14), rgba(255,255,255,0) 60%), repeating-radial-gradient(circle at 30% 40%, rgba(0,0,0,.035) 0 1px, rgba(0,0,0,0) 1px 3px), var(--course); }
+.top::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 10px; background: linear-gradient(#e6c48f, #d2a46a 30%, #a5713c 31%, #7e5126); box-shadow: 0 5px 7px rgba(70,45,15,.22); }
 .head { display: flex; align-items: center; gap: 10px; min-height: 56px; }
 .back { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; text-decoration: none; font-size: 22px; flex: none; }
 .back:hover { background: rgba(255,255,255,.14); }
