@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-28T15:17+02:00",
+ "updated": "2026-11-28T23:05+02:00",
  "failures": 0,
  "totals": {
   "people": 223,
-  "visits": 707,
-  "returning": 184,
-  "from-homescreen": 163,
-  "scrolled": 341,
-  "act-task-done": 211
+  "visits": 717,
+  "returning": 188,
+  "from-homescreen": 165,
+  "scrolled": 348,
+  "act-task-done": 215
  },
  "days": [
   {
@@ -162,9 +162,9 @@
   },
   {
    "date": "2026-11-28",
-   "visits": 5,
-   "devices": 5,
-   "returning": 3
+   "visits": 16,
+   "devices": 10,
+   "returning": 8
   }
  ],
  "acts": {
@@ -172,39 +172,39 @@
   "folder": 23,
   "recording": 13,
   "zoom": 17,
-  "lemida": 59,
+  "lemida": 60,
   "calendar": 10,
-  "gmail": 3,
+  "gmail": 4,
   "copy-mail": 8,
   "install": 7,
-  "other": 23
+  "other": 24
  },
  "stay": {
-  "0-10s": 300,
-  "10-30s": 171,
-  "30-60s": 89,
-  "1-2m": 46,
-  "2-5m": 45,
-  "5-10m": 4,
+  "0-10s": 305,
+  "10-30s": 174,
+  "30-60s": 91,
+  "1-2m": 47,
+  "2-5m": 47,
+  "5-10m": 5,
   "10m-plus": 3
  },
  "clicks": {
-  "0": 295,
-  "1": 120,
-  "2-3": 160,
+  "0": 305,
+  "1": 122,
+  "2-3": 161,
   "4-6": 40,
-  "7-plus": 42
+  "7-plus": 43
  },
  "os": {
-  "ios": 324,
-  "android": 77,
-  "desktop": 261
+  "ios": 327,
+  "android": 81,
+  "desktop": 264
  },
  "courses": [
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 112,
+   "opens": 113,
    "summaries": 25,
    "recordings": 0,
    "zoom": 5
@@ -212,7 +212,7 @@
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 79,
+   "opens": 80,
    "summaries": 13,
    "recordings": 0,
    "zoom": 5
@@ -220,7 +220,7 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 104,
+   "opens": 105,
    "summaries": 43,
    "recordings": 0,
    "zoom": 0
@@ -228,7 +228,7 @@
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 125,
+   "opens": 127,
    "summaries": 19,
    "recordings": 0,
    "zoom": 0
@@ -244,7 +244,7 @@
   {
    "id": "labor",
    "name": "דיני עבודה",
-   "opens": 69,
+   "opens": 73,
    "summaries": 4,
    "recordings": 13,
    "zoom": 0
@@ -252,7 +252,7 @@
   {
    "id": "ketubah",
    "name": "הרי זו כתובתך",
-   "opens": 64,
+   "opens": 65,
    "summaries": 0,
    "recordings": 0,
    "zoom": 0
@@ -260,7 +260,7 @@
   {
    "id": "writing-eliav",
    "name": "כתיבה עם אליאב",
-   "opens": 25,
+   "opens": 26,
    "summaries": 0,
    "recordings": 0,
    "zoom": 0
@@ -799,33 +799,33 @@
    "date": "2026-11-28",
    "totals": {
     "people": 223,
-    "visits": 707,
-    "returning": 184,
-    "from-homescreen": 163,
-    "scrolled": 341,
-    "act-task-done": 211
+    "visits": 717,
+    "returning": 188,
+    "from-homescreen": 165,
+    "scrolled": 348,
+    "act-task-done": 215
    },
    "acts": {
     "summary": 108,
     "folder": 23,
     "recording": 13,
     "zoom": 17,
-    "lemida": 59,
+    "lemida": 60,
     "calendar": 10,
-    "gmail": 3,
+    "gmail": 4,
     "copy-mail": 8,
     "install": 7,
-    "other": 23
+    "other": 24
    },
    "opens": {
-    "micro": 112,
-    "change": 79,
-    "ob": 104,
-    "decisions": 125,
+    "micro": 113,
+    "change": 80,
+    "ob": 105,
+    "decisions": 127,
     "ai": 78,
-    "labor": 69,
-    "ketubah": 64,
-    "writing-eliav": 25
+    "labor": 73,
+    "ketubah": 65,
+    "writing-eliav": 26
    }
   }
  ]
