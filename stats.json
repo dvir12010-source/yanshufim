@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-30T04:02+02:00",
+ "updated": "2026-11-30T13:54+02:00",
  "failures": 0,
  "totals": {
-  "people": 227,
-  "visits": 749,
-  "returning": 202,
-  "from-homescreen": 173,
-  "scrolled": 363,
-  "act-task-done": 225
+  "people": 229,
+  "visits": 760,
+  "returning": 207,
+  "from-homescreen": 176,
+  "scrolled": 368,
+  "act-task-done": 231
  },
  "days": [
   {
@@ -174,17 +174,17 @@
   },
   {
    "date": "2026-11-30",
-   "visits": 3,
-   "devices": 2,
-   "returning": 2
+   "visits": 14,
+   "devices": 9,
+   "returning": 7
   }
  ],
  "acts": {
-  "summary": 109,
+  "summary": 110,
   "folder": 23,
   "recording": 17,
   "zoom": 17,
-  "lemida": 60,
+  "lemida": 61,
   "calendar": 10,
   "gmail": 4,
   "copy-mail": 8,
@@ -192,25 +192,25 @@
   "other": 24
  },
  "stay": {
-  "0-10s": 317,
-  "10-30s": 177,
-  "30-60s": 99,
+  "0-10s": 324,
+  "10-30s": 179,
+  "30-60s": 100,
   "1-2m": 50,
   "2-5m": 51,
   "5-10m": 6,
   "10m-plus": 3
  },
  "clicks": {
-  "0": 324,
-  "1": 124,
-  "2-3": 163,
-  "4-6": 45,
+  "0": 331,
+  "1": 125,
+  "2-3": 164,
+  "4-6": 46,
   "7-plus": 45
  },
  "os": {
-  "ios": 337,
-  "android": 91,
-  "desktop": 275
+  "ios": 343,
+  "android": 92,
+  "desktop": 279
  },
  "courses": [
   {
@@ -224,7 +224,7 @@
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 84,
+   "opens": 85,
    "summaries": 13,
    "recordings": 0,
    "zoom": 5
@@ -240,7 +240,7 @@
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 131,
+   "opens": 132,
    "summaries": 19,
    "recordings": 0,
    "zoom": 0
@@ -256,8 +256,8 @@
   {
    "id": "labor",
    "name": "דיני עבודה",
-   "opens": 79,
-   "summaries": 4,
+   "opens": 80,
+   "summaries": 5,
    "recordings": 17,
    "zoom": 0
   },
@@ -876,19 +876,19 @@
   {
    "date": "2026-11-30",
    "totals": {
-    "people": 227,
-    "visits": 749,
-    "returning": 202,
-    "from-homescreen": 173,
-    "scrolled": 363,
-    "act-task-done": 225
+    "people": 229,
+    "visits": 760,
+    "returning": 207,
+    "from-homescreen": 176,
+    "scrolled": 368,
+    "act-task-done": 231
    },
    "acts": {
-    "summary": 109,
+    "summary": 110,
     "folder": 23,
     "recording": 17,
     "zoom": 17,
-    "lemida": 60,
+    "lemida": 61,
     "calendar": 10,
     "gmail": 4,
     "copy-mail": 8,
@@ -897,11 +897,11 @@
    },
    "opens": {
     "micro": 118,
-    "change": 84,
+    "change": 85,
     "ob": 110,
-    "decisions": 131,
+    "decisions": 132,
     "ai": 83,
-    "labor": 79,
+    "labor": 80,
     "ketubah": 68,
     "writing-eliav": 28
    }
