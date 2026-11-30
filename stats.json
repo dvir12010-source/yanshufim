@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T21:26+02:00",
+ "updated": "2026-11-30T04:02+02:00",
  "failures": 0,
  "totals": {
   "people": 227,
-  "visits": 746,
-  "returning": 200,
-  "from-homescreen": 171,
-  "scrolled": 361,
+  "visits": 749,
+  "returning": 202,
+  "from-homescreen": 173,
+  "scrolled": 363,
   "act-task-done": 225
  },
  "days": [
@@ -171,6 +171,12 @@
    "visits": 18,
    "devices": 15,
    "returning": 12
+  },
+  {
+   "date": "2026-11-30",
+   "visits": 3,
+   "devices": 2,
+   "returning": 2
   }
  ],
  "acts": {
@@ -186,23 +192,23 @@
   "other": 24
  },
  "stay": {
-  "0-10s": 316,
+  "0-10s": 317,
   "10-30s": 177,
-  "30-60s": 98,
+  "30-60s": 99,
   "1-2m": 50,
   "2-5m": 51,
   "5-10m": 6,
   "10m-plus": 3
  },
  "clicks": {
-  "0": 323,
+  "0": 324,
   "1": 124,
   "2-3": 163,
-  "4-6": 44,
+  "4-6": 45,
   "7-plus": 45
  },
  "os": {
-  "ios": 334,
+  "ios": 337,
   "android": 91,
   "desktop": 275
  },
@@ -226,7 +232,7 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 109,
+   "opens": 110,
    "summaries": 43,
    "recordings": 0,
    "zoom": 0
@@ -234,7 +240,7 @@
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 130,
+   "opens": 131,
    "summaries": 19,
    "recordings": 0,
    "zoom": 0
@@ -861,6 +867,39 @@
     "change": 84,
     "ob": 109,
     "decisions": 130,
+    "ai": 83,
+    "labor": 79,
+    "ketubah": 68,
+    "writing-eliav": 28
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "totals": {
+    "people": 227,
+    "visits": 749,
+    "returning": 202,
+    "from-homescreen": 173,
+    "scrolled": 363,
+    "act-task-done": 225
+   },
+   "acts": {
+    "summary": 109,
+    "folder": 23,
+    "recording": 17,
+    "zoom": 17,
+    "lemida": 60,
+    "calendar": 10,
+    "gmail": 4,
+    "copy-mail": 8,
+    "install": 7,
+    "other": 24
+   },
+   "opens": {
+    "micro": 118,
+    "change": 84,
+    "ob": 110,
+    "decisions": 131,
     "ai": 83,
     "labor": 79,
     "ketubah": 68,
