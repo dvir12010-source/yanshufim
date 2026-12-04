@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03T21:44+02:00",
+ "updated": "2026-12-04T12:22+02:00",
  "failures": 0,
  "totals": {
-  "people": 244,
-  "visits": 853,
-  "returning": 238,
-  "from-homescreen": 204,
-  "scrolled": 435,
+  "people": 245,
+  "visits": 859,
+  "returning": 240,
+  "from-homescreen": 205,
+  "scrolled": 440,
   "act-task-done": 242
  },
  "days": [
@@ -192,16 +192,22 @@
   },
   {
    "date": "2026-12-03",
-   "visits": 27,
+   "visits": 30,
    "devices": 13,
    "returning": 10
+  },
+  {
+   "date": "2026-12-04",
+   "visits": 3,
+   "devices": 3,
+   "returning": 2
   }
  ],
  "acts": {
   "summary": 164,
   "folder": 23,
   "recording": 17,
-  "zoom": 17,
+  "zoom": 18,
   "lemida": 69,
   "calendar": 12,
   "gmail": 4,
@@ -210,25 +216,25 @@
   "other": 26
  },
  "stay": {
-  "0-10s": 364,
+  "0-10s": 368,
   "10-30s": 195,
   "30-60s": 114,
-  "1-2m": 59,
+  "1-2m": 60,
   "2-5m": 55,
   "5-10m": 7,
   "10m-plus": 5
  },
  "clicks": {
-  "0": 376,
-  "1": 134,
+  "0": 380,
+  "1": 135,
   "2-3": 181,
   "4-6": 51,
   "7-plus": 55
  },
  "os": {
-  "ios": 407,
+  "ios": 412,
   "android": 100,
-  "desktop": 300
+  "desktop": 301
  },
  "courses": [
   {
@@ -242,7 +248,7 @@
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 107,
+   "opens": 112,
    "summaries": 20,
    "recordings": 0,
    "zoom": 5
@@ -1015,6 +1021,39 @@
    "opens": {
     "micro": 136,
     "change": 107,
+    "ob": 124,
+    "decisions": 140,
+    "ai": 89,
+    "labor": 92,
+    "ketubah": 74,
+    "writing-eliav": 28
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "totals": {
+    "people": 245,
+    "visits": 859,
+    "returning": 240,
+    "from-homescreen": 205,
+    "scrolled": 440,
+    "act-task-done": 242
+   },
+   "acts": {
+    "summary": 164,
+    "folder": 23,
+    "recording": 17,
+    "zoom": 18,
+    "lemida": 69,
+    "calendar": 12,
+    "gmail": 4,
+    "copy-mail": 8,
+    "install": 12,
+    "other": 26
+   },
+   "opens": {
+    "micro": 136,
+    "change": 112,
     "ob": 124,
     "decisions": 140,
     "ai": 89,
