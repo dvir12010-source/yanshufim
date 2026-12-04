@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-04T12:22+02:00",
+ "updated": "2026-12-04T21:18+02:00",
  "failures": 0,
  "totals": {
   "people": 245,
-  "visits": 859,
-  "returning": 240,
+  "visits": 864,
+  "returning": 242,
   "from-homescreen": 205,
-  "scrolled": 440,
-  "act-task-done": 242
+  "scrolled": 444,
+  "act-task-done": 244
  },
  "days": [
   {
@@ -198,13 +198,13 @@
   },
   {
    "date": "2026-12-04",
-   "visits": 3,
-   "devices": 3,
-   "returning": 2
+   "visits": 8,
+   "devices": 5,
+   "returning": 4
   }
  ],
  "acts": {
-  "summary": 164,
+  "summary": 169,
   "folder": 23,
   "recording": 17,
   "zoom": 18,
@@ -216,8 +216,8 @@
   "other": 26
  },
  "stay": {
-  "0-10s": 368,
-  "10-30s": 195,
+  "0-10s": 369,
+  "10-30s": 199,
   "30-60s": 114,
   "1-2m": 60,
   "2-5m": 55,
@@ -225,30 +225,30 @@
   "10m-plus": 5
  },
  "clicks": {
-  "0": 380,
-  "1": 135,
-  "2-3": 181,
+  "0": 382,
+  "1": 137,
+  "2-3": 182,
   "4-6": 51,
   "7-plus": 55
  },
  "os": {
   "ios": 412,
   "android": 100,
-  "desktop": 301
+  "desktop": 306
  },
  "courses": [
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 136,
-   "summaries": 40,
+   "opens": 140,
+   "summaries": 45,
    "recordings": 0,
    "zoom": 5
   },
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 112,
+   "opens": 114,
    "summaries": 20,
    "recordings": 0,
    "zoom": 5
@@ -256,7 +256,7 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 124,
+   "opens": 125,
    "summaries": 54,
    "recordings": 0,
    "zoom": 0
@@ -280,7 +280,7 @@
   {
    "id": "labor",
    "name": "דיני עבודה",
-   "opens": 92,
+   "opens": 93,
    "summaries": 17,
    "recordings": 17,
    "zoom": 0
@@ -296,7 +296,7 @@
   {
    "id": "writing-eliav",
    "name": "כתיבה עם אליאב",
-   "opens": 28,
+   "opens": 29,
    "summaries": 0,
    "recordings": 0,
    "zoom": 0
@@ -1033,14 +1033,14 @@
    "date": "2026-12-04",
    "totals": {
     "people": 245,
-    "visits": 859,
-    "returning": 240,
+    "visits": 864,
+    "returning": 242,
     "from-homescreen": 205,
-    "scrolled": 440,
-    "act-task-done": 242
+    "scrolled": 444,
+    "act-task-done": 244
    },
    "acts": {
-    "summary": 164,
+    "summary": 169,
     "folder": 23,
     "recording": 17,
     "zoom": 18,
@@ -1052,14 +1052,14 @@
     "other": 26
    },
    "opens": {
-    "micro": 136,
-    "change": 112,
-    "ob": 124,
+    "micro": 140,
+    "change": 114,
+    "ob": 125,
     "decisions": 140,
     "ai": 89,
-    "labor": 92,
+    "labor": 93,
     "ketubah": 74,
-    "writing-eliav": 28
+    "writing-eliav": 29
    }
   }
  ]
