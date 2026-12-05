@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T03:56+02:00",
+ "updated": "2026-12-05T12:55+02:00",
  "failures": 0,
  "totals": {
-  "people": 245,
-  "visits": 864,
+  "people": 247,
+  "visits": 866,
   "returning": 242,
   "from-homescreen": 205,
   "scrolled": 444,
-  "act-task-done": 244
+  "act-task-done": 245
  },
  "days": [
   {
@@ -204,8 +204,8 @@
   },
   {
    "date": "2026-12-05",
-   "visits": 0,
-   "devices": 0,
+   "visits": 2,
+   "devices": 2,
    "returning": 0
   }
  ],
@@ -222,7 +222,7 @@
   "other": 26
  },
  "stay": {
-  "0-10s": 369,
+  "0-10s": 371,
   "10-30s": 199,
   "30-60s": 114,
   "1-2m": 60,
@@ -231,7 +231,7 @@
   "10m-plus": 5
  },
  "clicks": {
-  "0": 382,
+  "0": 384,
   "1": 137,
   "2-3": 182,
   "4-6": 51,
@@ -240,7 +240,7 @@
  "os": {
   "ios": 412,
   "android": 100,
-  "desktop": 306
+  "desktop": 308
  },
  "courses": [
   {
@@ -1071,12 +1071,12 @@
   {
    "date": "2026-12-05",
    "totals": {
-    "people": 245,
-    "visits": 864,
+    "people": 247,
+    "visits": 866,
     "returning": 242,
     "from-homescreen": 205,
     "scrolled": 444,
-    "act-task-done": 244
+    "act-task-done": 245
    },
    "acts": {
     "summary": 169,
