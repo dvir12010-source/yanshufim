@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T21:25+02:00",
+ "updated": "2026-12-06T03:47+02:00",
  "failures": 0,
  "totals": {
-  "people": 249,
-  "visits": 883,
+  "people": 250,
+  "visits": 884,
   "returning": 245,
   "from-homescreen": 205,
-  "scrolled": 460,
-  "act-task-done": 253
+  "scrolled": 461,
+  "act-task-done": 257
  },
  "days": [
   {
@@ -204,9 +204,15 @@
   },
   {
    "date": "2026-12-05",
-   "visits": 19,
-   "devices": 7,
+   "visits": 20,
+   "devices": 8,
    "returning": 3
+  },
+  {
+   "date": "2026-12-06",
+   "visits": 0,
+   "devices": 0,
+   "returning": 0
   }
  ],
  "acts": {
@@ -224,7 +230,7 @@
  "stay": {
   "0-10s": 380,
   "10-30s": 200,
-  "30-60s": 118,
+  "30-60s": 119,
   "1-2m": 60,
   "2-5m": 55,
   "5-10m": 7,
@@ -234,11 +240,11 @@
   "0": 395,
   "1": 137,
   "2-3": 184,
-  "4-6": 53,
+  "4-6": 54,
   "7-plus": 55
  },
  "os": {
-  "ios": 427,
+  "ios": 428,
   "android": 100,
   "desktop": 310
  },
@@ -1077,6 +1083,39 @@
     "from-homescreen": 205,
     "scrolled": 460,
     "act-task-done": 253
+   },
+   "acts": {
+    "summary": 172,
+    "folder": 23,
+    "recording": 17,
+    "zoom": 18,
+    "lemida": 71,
+    "calendar": 12,
+    "gmail": 4,
+    "copy-mail": 8,
+    "install": 12,
+    "other": 26
+   },
+   "opens": {
+    "micro": 140,
+    "change": 126,
+    "ob": 126,
+    "decisions": 141,
+    "ai": 89,
+    "labor": 96,
+    "ketubah": 75,
+    "writing-eliav": 29
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "totals": {
+    "people": 250,
+    "visits": 884,
+    "returning": 245,
+    "from-homescreen": 205,
+    "scrolled": 461,
+    "act-task-done": 257
    },
    "acts": {
     "summary": 172,
