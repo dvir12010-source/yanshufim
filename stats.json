@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T12:36+02:00",
+ "updated": "2026-12-06T21:23+02:00",
  "failures": 0,
  "totals": {
   "people": 252,
-  "visits": 887,
-  "returning": 246,
-  "from-homescreen": 205,
-  "scrolled": 462,
+  "visits": 890,
+  "returning": 248,
+  "from-homescreen": 206,
+  "scrolled": 465,
   "act-task-done": 260
  },
  "days": [
@@ -210,13 +210,13 @@
   },
   {
    "date": "2026-12-06",
-   "visits": 3,
-   "devices": 3,
-   "returning": 1
+   "visits": 6,
+   "devices": 5,
+   "returning": 3
   }
  ],
  "acts": {
-  "summary": 172,
+  "summary": 179,
   "folder": 23,
   "recording": 17,
   "zoom": 18,
@@ -229,30 +229,30 @@
  },
  "stay": {
   "0-10s": 382,
-  "10-30s": 200,
-  "30-60s": 120,
+  "10-30s": 201,
+  "30-60s": 122,
   "1-2m": 60,
   "2-5m": 55,
   "5-10m": 7,
   "10m-plus": 6
  },
  "clicks": {
-  "0": 396,
-  "1": 137,
+  "0": 397,
+  "1": 138,
   "2-3": 184,
   "4-6": 55,
-  "7-plus": 55
+  "7-plus": 56
  },
  "os": {
-  "ios": 430,
+  "ios": 431,
   "android": 100,
-  "desktop": 311
+  "desktop": 313
  },
  "courses": [
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 141,
+   "opens": 142,
    "summaries": 45,
    "recordings": 0,
    "zoom": 5
@@ -260,15 +260,15 @@
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 126,
-   "summaries": 20,
+   "opens": 127,
+   "summaries": 24,
    "recordings": 0,
    "zoom": 5
   },
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 126,
+   "opens": 127,
    "summaries": 55,
    "recordings": 0,
    "zoom": 0
@@ -276,8 +276,8 @@
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 141,
-   "summaries": 27,
+   "opens": 142,
+   "summaries": 30,
    "recordings": 0,
    "zoom": 0
   },
@@ -292,7 +292,7 @@
   {
    "id": "labor",
    "name": "דיני עבודה",
-   "opens": 96,
+   "opens": 97,
    "summaries": 18,
    "recordings": 17,
    "zoom": 0
@@ -300,7 +300,7 @@
   {
    "id": "ketubah",
    "name": "הרי זו כתובתך",
-   "opens": 75,
+   "opens": 76,
    "summaries": 1,
    "recordings": 0,
    "zoom": 0
@@ -1111,14 +1111,14 @@
    "date": "2026-12-06",
    "totals": {
     "people": 252,
-    "visits": 887,
-    "returning": 246,
-    "from-homescreen": 205,
-    "scrolled": 462,
+    "visits": 890,
+    "returning": 248,
+    "from-homescreen": 206,
+    "scrolled": 465,
     "act-task-done": 260
    },
    "acts": {
-    "summary": 172,
+    "summary": 179,
     "folder": 23,
     "recording": 17,
     "zoom": 18,
@@ -1130,13 +1130,13 @@
     "other": 26
    },
    "opens": {
-    "micro": 141,
-    "change": 126,
-    "ob": 126,
-    "decisions": 141,
+    "micro": 142,
+    "change": 127,
+    "ob": 127,
+    "decisions": 142,
     "ai": 89,
-    "labor": 96,
-    "ketubah": 75,
+    "labor": 97,
+    "ketubah": 76,
     "writing-eliav": 29
    }
   }
