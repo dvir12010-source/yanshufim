@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-07T03:56+02:00",
+ "updated": "2026-12-07T13:47+02:00",
  "failures": 0,
  "totals": {
-  "people": 253,
-  "visits": 891,
-  "returning": 248,
-  "from-homescreen": 207,
-  "scrolled": 466,
-  "act-task-done": 260
+  "people": 255,
+  "visits": 900,
+  "returning": 254,
+  "from-homescreen": 209,
+  "scrolled": 471,
+  "act-task-done": 263
  },
  "days": [
   {
@@ -216,13 +216,13 @@
   },
   {
    "date": "2026-12-07",
-   "visits": 0,
-   "devices": 0,
-   "returning": 0
+   "visits": 9,
+   "devices": 8,
+   "returning": 6
   }
  ],
  "acts": {
-  "summary": 179,
+  "summary": 180,
   "folder": 23,
   "recording": 17,
   "zoom": 18,
@@ -234,8 +234,8 @@
   "other": 26
  },
  "stay": {
-  "0-10s": 383,
-  "10-30s": 201,
+  "0-10s": 386,
+  "10-30s": 205,
   "30-60s": 122,
   "1-2m": 60,
   "2-5m": 55,
@@ -243,16 +243,16 @@
   "10m-plus": 6
  },
  "clicks": {
-  "0": 397,
-  "1": 139,
-  "2-3": 184,
+  "0": 401,
+  "1": 140,
+  "2-3": 186,
   "4-6": 55,
   "7-plus": 56
  },
  "os": {
-  "ios": 431,
-  "android": 101,
-  "desktop": 313
+  "ios": 433,
+  "android": 102,
+  "desktop": 319
  },
  "courses": [
   {
@@ -298,8 +298,8 @@
   {
    "id": "labor",
    "name": "דיני עבודה",
-   "opens": 97,
-   "summaries": 18,
+   "opens": 98,
+   "summaries": 19,
    "recordings": 17,
    "zoom": 0
   },
@@ -1149,15 +1149,15 @@
   {
    "date": "2026-12-07",
    "totals": {
-    "people": 253,
-    "visits": 891,
-    "returning": 248,
-    "from-homescreen": 207,
-    "scrolled": 466,
-    "act-task-done": 260
+    "people": 255,
+    "visits": 900,
+    "returning": 254,
+    "from-homescreen": 209,
+    "scrolled": 471,
+    "act-task-done": 263
    },
    "acts": {
-    "summary": 179,
+    "summary": 180,
     "folder": 23,
     "recording": 17,
     "zoom": 18,
@@ -1174,7 +1174,7 @@
     "ob": 127,
     "decisions": 142,
     "ai": 89,
-    "labor": 97,
+    "labor": 98,
     "ketubah": 76,
     "writing-eliav": 29
    }
