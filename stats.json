@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T13:47+02:00",
+ "updated": "2026-12-08T04:21+02:00",
  "failures": 0,
  "totals": {
   "people": 255,
-  "visits": 900,
-  "returning": 254,
-  "from-homescreen": 209,
-  "scrolled": 471,
+  "visits": 903,
+  "returning": 257,
+  "from-homescreen": 210,
+  "scrolled": 474,
   "act-task-done": 263
  },
  "days": [
@@ -216,9 +216,15 @@
   },
   {
    "date": "2026-12-07",
-   "visits": 9,
-   "devices": 8,
-   "returning": 6
+   "visits": 11,
+   "devices": 10,
+   "returning": 8
+  },
+  {
+   "date": "2026-12-08",
+   "visits": 1,
+   "devices": 1,
+   "returning": 1
   }
  ],
  "acts": {
@@ -231,12 +237,12 @@
   "gmail": 4,
   "copy-mail": 8,
   "install": 12,
-  "other": 26
+  "other": 27
  },
  "stay": {
   "0-10s": 386,
-  "10-30s": 205,
-  "30-60s": 122,
+  "10-30s": 206,
+  "30-60s": 123,
   "1-2m": 60,
   "2-5m": 55,
   "5-10m": 7,
@@ -244,21 +250,21 @@
  },
  "clicks": {
   "0": 401,
-  "1": 140,
-  "2-3": 186,
+  "1": 141,
+  "2-3": 187,
   "4-6": 55,
   "7-plus": 56
  },
  "os": {
-  "ios": 433,
+  "ios": 435,
   "android": 102,
-  "desktop": 319
+  "desktop": 320
  },
  "courses": [
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 142,
+   "opens": 145,
    "summaries": 45,
    "recordings": 0,
    "zoom": 5
@@ -274,7 +280,7 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 127,
+   "opens": 128,
    "summaries": 55,
    "recordings": 0,
    "zoom": 0
@@ -282,7 +288,7 @@
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 142,
+   "opens": 143,
    "summaries": 30,
    "recordings": 0,
    "zoom": 0
@@ -1173,6 +1179,39 @@
     "change": 127,
     "ob": 127,
     "decisions": 142,
+    "ai": 89,
+    "labor": 98,
+    "ketubah": 76,
+    "writing-eliav": 29
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "totals": {
+    "people": 255,
+    "visits": 903,
+    "returning": 257,
+    "from-homescreen": 210,
+    "scrolled": 474,
+    "act-task-done": 263
+   },
+   "acts": {
+    "summary": 180,
+    "folder": 23,
+    "recording": 17,
+    "zoom": 18,
+    "lemida": 71,
+    "calendar": 12,
+    "gmail": 4,
+    "copy-mail": 8,
+    "install": 12,
+    "other": 27
+   },
+   "opens": {
+    "micro": 145,
+    "change": 127,
+    "ob": 128,
+    "decisions": 143,
     "ai": 89,
     "labor": 98,
     "ketubah": 76,
