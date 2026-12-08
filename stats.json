@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-08T04:21+02:00",
+ "updated": "2026-12-08T15:29+02:00",
  "failures": 0,
  "totals": {
   "people": 255,
-  "visits": 903,
-  "returning": 257,
-  "from-homescreen": 210,
-  "scrolled": 474,
-  "act-task-done": 263
+  "visits": 906,
+  "returning": 259,
+  "from-homescreen": 213,
+  "scrolled": 476,
+  "act-task-done": 264
  },
  "days": [
   {
@@ -222,17 +222,17 @@
   },
   {
    "date": "2026-12-08",
-   "visits": 1,
-   "devices": 1,
-   "returning": 1
+   "visits": 4,
+   "devices": 3,
+   "returning": 3
   }
  ],
  "acts": {
-  "summary": 180,
+  "summary": 182,
   "folder": 23,
   "recording": 17,
   "zoom": 18,
-  "lemida": 71,
+  "lemida": 72,
   "calendar": 12,
   "gmail": 4,
   "copy-mail": 8,
@@ -240,23 +240,23 @@
   "other": 27
  },
  "stay": {
-  "0-10s": 386,
-  "10-30s": 206,
-  "30-60s": 123,
+  "0-10s": 387,
+  "10-30s": 207,
+  "30-60s": 124,
   "1-2m": 60,
   "2-5m": 55,
   "5-10m": 7,
   "10m-plus": 6
  },
  "clicks": {
-  "0": 401,
+  "0": 402,
   "1": 141,
   "2-3": 187,
-  "4-6": 55,
+  "4-6": 57,
   "7-plus": 56
  },
  "os": {
-  "ios": 435,
+  "ios": 438,
   "android": 102,
   "desktop": 320
  },
@@ -272,7 +272,7 @@
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 127,
+   "opens": 128,
    "summaries": 24,
    "recordings": 0,
    "zoom": 5
@@ -280,23 +280,23 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 128,
-   "summaries": 55,
+   "opens": 129,
+   "summaries": 56,
    "recordings": 0,
    "zoom": 0
   },
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 143,
-   "summaries": 30,
+   "opens": 144,
+   "summaries": 31,
    "recordings": 0,
    "zoom": 0
   },
   {
    "id": "ai",
    "name": "בינה מלאכותית",
-   "opens": 89,
+   "opens": 91,
    "summaries": 6,
    "recordings": 0,
    "zoom": 0
@@ -304,7 +304,7 @@
   {
    "id": "labor",
    "name": "דיני עבודה",
-   "opens": 98,
+   "opens": 99,
    "summaries": 19,
    "recordings": 17,
    "zoom": 0
@@ -1189,18 +1189,18 @@
    "date": "2026-12-08",
    "totals": {
     "people": 255,
-    "visits": 903,
-    "returning": 257,
-    "from-homescreen": 210,
-    "scrolled": 474,
-    "act-task-done": 263
+    "visits": 906,
+    "returning": 259,
+    "from-homescreen": 213,
+    "scrolled": 476,
+    "act-task-done": 264
    },
    "acts": {
-    "summary": 180,
+    "summary": 182,
     "folder": 23,
     "recording": 17,
     "zoom": 18,
-    "lemida": 71,
+    "lemida": 72,
     "calendar": 12,
     "gmail": 4,
     "copy-mail": 8,
@@ -1209,11 +1209,11 @@
    },
    "opens": {
     "micro": 145,
-    "change": 127,
-    "ob": 128,
-    "decisions": 143,
-    "ai": 89,
-    "labor": 98,
+    "change": 128,
+    "ob": 129,
+    "decisions": 144,
+    "ai": 91,
+    "labor": 99,
     "ketubah": 76,
     "writing-eliav": 29
    }
