@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-10T06:19+02:00",
+ "updated": "2026-12-10T21:55+02:00",
  "failures": 0,
  "totals": {
-  "people": 256,
-  "visits": 920,
-  "returning": 268,
-  "from-homescreen": 221,
-  "scrolled": 485,
-  "act-task-done": 279
+  "people": 258,
+  "visits": 933,
+  "returning": 273,
+  "from-homescreen": 228,
+  "scrolled": 494,
+  "act-task-done": 280
  },
  "days": [
   {
@@ -234,17 +234,17 @@
   },
   {
    "date": "2026-12-10",
-   "visits": 0,
-   "devices": 0,
-   "returning": 0
+   "visits": 14,
+   "devices": 8,
+   "returning": 6
   }
  ],
  "acts": {
-  "summary": 192,
+  "summary": 200,
   "folder": 23,
   "recording": 18,
   "zoom": 18,
-  "lemida": 75,
+  "lemida": 76,
   "calendar": 16,
   "gmail": 5,
   "copy-mail": 8,
@@ -252,48 +252,48 @@
   "other": 28
  },
  "stay": {
-  "0-10s": 391,
-  "10-30s": 209,
+  "0-10s": 393,
+  "10-30s": 214,
   "30-60s": 126,
-  "1-2m": 63,
+  "1-2m": 68,
   "2-5m": 56,
   "5-10m": 7,
   "10m-plus": 6
  },
  "clicks": {
-  "0": 406,
-  "1": 142,
-  "2-3": 190,
+  "0": 409,
+  "1": 144,
+  "2-3": 197,
   "4-6": 59,
   "7-plus": 58
  },
  "os": {
-  "ios": 446,
-  "android": 104,
-  "desktop": 324
+  "ios": 455,
+  "android": 107,
+  "desktop": 325
  },
  "courses": [
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 150,
-   "summaries": 49,
+   "opens": 155,
+   "summaries": 53,
    "recordings": 0,
    "zoom": 5
   },
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 130,
-   "summaries": 24,
+   "opens": 131,
+   "summaries": 25,
    "recordings": 0,
    "zoom": 5
   },
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 132,
-   "summaries": 57,
+   "opens": 134,
+   "summaries": 60,
    "recordings": 0,
    "zoom": 0
   },
@@ -1266,19 +1266,19 @@
   {
    "date": "2026-12-10",
    "totals": {
-    "people": 256,
-    "visits": 920,
-    "returning": 268,
-    "from-homescreen": 221,
-    "scrolled": 485,
-    "act-task-done": 279
+    "people": 258,
+    "visits": 933,
+    "returning": 273,
+    "from-homescreen": 228,
+    "scrolled": 494,
+    "act-task-done": 280
    },
    "acts": {
-    "summary": 192,
+    "summary": 200,
     "folder": 23,
     "recording": 18,
     "zoom": 18,
-    "lemida": 75,
+    "lemida": 76,
     "calendar": 16,
     "gmail": 5,
     "copy-mail": 8,
@@ -1286,9 +1286,9 @@
     "other": 28
    },
    "opens": {
-    "micro": 150,
-    "change": 130,
-    "ob": 132,
+    "micro": 155,
+    "change": 131,
+    "ob": 134,
     "decisions": 147,
     "ai": 94,
     "labor": 103,
