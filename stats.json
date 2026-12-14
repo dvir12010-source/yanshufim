@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T03:09+02:00",
+ "updated": "2026-12-14T17:52+02:00",
  "failures": 0,
  "totals": {
-  "people": 269,
-  "visits": 975,
-  "returning": 299,
-  "from-homescreen": 240,
-  "scrolled": 519,
+  "people": 270,
+  "visits": 982,
+  "returning": 302,
+  "from-homescreen": 241,
+  "scrolled": 525,
   "act-task-done": 304
  },
  "days": [
@@ -258,17 +258,17 @@
   },
   {
    "date": "2026-12-14",
-   "visits": 0,
-   "devices": 0,
-   "returning": 0
+   "visits": 7,
+   "devices": 4,
+   "returning": 3
   }
  ],
  "acts": {
-  "summary": 223,
+  "summary": 226,
   "folder": 23,
   "recording": 18,
   "zoom": 19,
-  "lemida": 76,
+  "lemida": 78,
   "calendar": 16,
   "gmail": 5,
   "copy-mail": 8,
@@ -276,39 +276,39 @@
   "other": 28
  },
  "stay": {
-  "0-10s": 409,
+  "0-10s": 410,
   "10-30s": 224,
   "30-60s": 134,
-  "1-2m": 71,
+  "1-2m": 73,
   "2-5m": 58,
-  "5-10m": 8,
+  "5-10m": 9,
   "10m-plus": 8
  },
  "clicks": {
-  "0": 431,
+  "0": 432,
   "1": 150,
-  "2-3": 204,
-  "4-6": 62,
+  "2-3": 206,
+  "4-6": 63,
   "7-plus": 62
  },
  "os": {
-  "ios": 480,
+  "ios": 486,
   "android": 110,
-  "desktop": 339
+  "desktop": 340
  },
  "courses": [
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 166,
-   "summaries": 62,
+   "opens": 168,
+   "summaries": 64,
    "recordings": 0,
    "zoom": 5
   },
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 139,
+   "opens": 140,
    "summaries": 29,
    "recordings": 0,
    "zoom": 5
@@ -1422,19 +1422,19 @@
   {
    "date": "2026-12-14",
    "totals": {
-    "people": 269,
-    "visits": 975,
-    "returning": 299,
-    "from-homescreen": 240,
-    "scrolled": 519,
+    "people": 270,
+    "visits": 982,
+    "returning": 302,
+    "from-homescreen": 241,
+    "scrolled": 525,
     "act-task-done": 304
    },
    "acts": {
-    "summary": 223,
+    "summary": 226,
     "folder": 23,
     "recording": 18,
     "zoom": 19,
-    "lemida": 76,
+    "lemida": 78,
     "calendar": 16,
     "gmail": 5,
     "copy-mail": 8,
@@ -1442,8 +1442,8 @@
     "other": 28
    },
    "opens": {
-    "micro": 166,
-    "change": 139,
+    "micro": 168,
+    "change": 140,
     "ob": 138,
     "decisions": 149,
     "ai": 95,
