@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T17:52+02:00",
+ "updated": "2026-12-15T14:51+02:00",
  "failures": 0,
  "totals": {
-  "people": 270,
-  "visits": 982,
-  "returning": 302,
-  "from-homescreen": 241,
-  "scrolled": 525,
+  "people": 271,
+  "visits": 993,
+  "returning": 309,
+  "from-homescreen": 244,
+  "scrolled": 532,
   "act-task-done": 304
  },
  "days": [
@@ -258,57 +258,63 @@
   },
   {
    "date": "2026-12-14",
-   "visits": 7,
-   "devices": 4,
-   "returning": 3
+   "visits": 13,
+   "devices": 7,
+   "returning": 6
+  },
+  {
+   "date": "2026-12-15",
+   "visits": 5,
+   "devices": 5,
+   "returning": 4
   }
  ],
  "acts": {
-  "summary": 226,
+  "summary": 228,
   "folder": 23,
   "recording": 18,
   "zoom": 19,
   "lemida": 78,
   "calendar": 16,
-  "gmail": 5,
+  "gmail": 6,
   "copy-mail": 8,
   "install": 13,
   "other": 28
  },
  "stay": {
-  "0-10s": 410,
-  "10-30s": 224,
-  "30-60s": 134,
-  "1-2m": 73,
-  "2-5m": 58,
+  "0-10s": 411,
+  "10-30s": 228,
+  "30-60s": 136,
+  "1-2m": 74,
+  "2-5m": 59,
   "5-10m": 9,
   "10m-plus": 8
  },
  "clicks": {
-  "0": 432,
-  "1": 150,
-  "2-3": 206,
+  "0": 433,
+  "1": 154,
+  "2-3": 209,
   "4-6": 63,
-  "7-plus": 62
+  "7-plus": 63
  },
  "os": {
-  "ios": 486,
+  "ios": 489,
   "android": 110,
-  "desktop": 340
+  "desktop": 348
  },
  "courses": [
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 168,
-   "summaries": 64,
+   "opens": 175,
+   "summaries": 66,
    "recordings": 0,
    "zoom": 5
   },
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 140,
+   "opens": 141,
    "summaries": 29,
    "recordings": 0,
    "zoom": 5
@@ -316,7 +322,7 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 138,
+   "opens": 140,
    "summaries": 64,
    "recordings": 0,
    "zoom": 0
@@ -324,7 +330,7 @@
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 149,
+   "opens": 150,
    "summaries": 32,
    "recordings": 0,
    "zoom": 0
@@ -332,7 +338,7 @@
   {
    "id": "ai",
    "name": "בינה מלאכותית",
-   "opens": 95,
+   "opens": 96,
    "summaries": 7,
    "recordings": 0,
    "zoom": 0
@@ -1447,6 +1453,39 @@
     "ob": 138,
     "decisions": 149,
     "ai": 95,
+    "labor": 106,
+    "ketubah": 85,
+    "writing-eliav": 32
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "totals": {
+    "people": 271,
+    "visits": 993,
+    "returning": 309,
+    "from-homescreen": 244,
+    "scrolled": 532,
+    "act-task-done": 304
+   },
+   "acts": {
+    "summary": 228,
+    "folder": 23,
+    "recording": 18,
+    "zoom": 19,
+    "lemida": 78,
+    "calendar": 16,
+    "gmail": 6,
+    "copy-mail": 8,
+    "install": 13,
+    "other": 28
+   },
+   "opens": {
+    "micro": 175,
+    "change": 141,
+    "ob": 140,
+    "decisions": 150,
+    "ai": 96,
     "labor": 106,
     "ketubah": 85,
     "writing-eliav": 32
