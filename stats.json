@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T08:19+02:00",
+ "updated": "2026-12-17T15:31+02:00",
  "failures": 0,
  "totals": {
-  "people": 279,
-  "visits": 1023,
-  "returning": 318,
-  "from-homescreen": 258,
-  "scrolled": 551,
+  "people": 281,
+  "visits": 1029,
+  "returning": 322,
+  "from-homescreen": 259,
+  "scrolled": 553,
   "act-task-done": 324
  },
  "days": [
@@ -276,13 +276,13 @@
   },
   {
    "date": "2026-12-17",
-   "visits": 0,
-   "devices": 0,
-   "returning": 0
+   "visits": 6,
+   "devices": 6,
+   "returning": 4
   }
  ],
  "acts": {
-  "summary": 245,
+  "summary": 251,
   "folder": 23,
   "recording": 18,
   "zoom": 19,
@@ -294,25 +294,25 @@
   "other": 28
  },
  "stay": {
-  "0-10s": 417,
-  "10-30s": 235,
+  "0-10s": 420,
+  "10-30s": 236,
   "30-60s": 143,
   "1-2m": 79,
-  "2-5m": 62,
+  "2-5m": 63,
   "5-10m": 9,
   "10m-plus": 8
  },
  "clicks": {
-  "0": 439,
+  "0": 443,
   "1": 158,
-  "2-3": 223,
+  "2-3": 224,
   "4-6": 65,
   "7-plus": 66
  },
  "os": {
-  "ios": 509,
-  "android": 112,
-  "desktop": 357
+  "ios": 512,
+  "android": 113,
+  "desktop": 359
  },
  "courses": [
   {
@@ -334,16 +334,16 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 143,
-   "summaries": 64,
+   "opens": 144,
+   "summaries": 68,
    "recordings": 0,
    "zoom": 0
   },
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 156,
-   "summaries": 36,
+   "opens": 157,
+   "summaries": 37,
    "recordings": 0,
    "zoom": 0
   },
@@ -366,8 +366,8 @@
   {
    "id": "ketubah",
    "name": "הרי זו כתובתך",
-   "opens": 89,
-   "summaries": 2,
+   "opens": 90,
+   "summaries": 3,
    "recordings": 0,
    "zoom": 0
   },
@@ -1539,15 +1539,15 @@
   {
    "date": "2026-12-17",
    "totals": {
-    "people": 279,
-    "visits": 1023,
-    "returning": 318,
-    "from-homescreen": 258,
-    "scrolled": 551,
+    "people": 281,
+    "visits": 1029,
+    "returning": 322,
+    "from-homescreen": 259,
+    "scrolled": 553,
     "act-task-done": 324
    },
    "acts": {
-    "summary": 245,
+    "summary": 251,
     "folder": 23,
     "recording": 18,
     "zoom": 19,
@@ -1561,11 +1561,11 @@
    "opens": {
     "micro": 180,
     "change": 146,
-    "ob": 143,
-    "decisions": 156,
+    "ob": 144,
+    "decisions": 157,
     "ai": 98,
     "labor": 114,
-    "ketubah": 89,
+    "ketubah": 90,
     "writing-eliav": 33
    }
   }
