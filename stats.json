@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T18:23+02:00",
+ "updated": "2026-12-18T22:41+02:00",
  "failures": 0,
  "totals": {
   "people": 284,
-  "visits": 1055,
+  "visits": 1058,
   "returning": 337,
-  "from-homescreen": 276,
-  "scrolled": 575,
+  "from-homescreen": 279,
+  "scrolled": 578,
   "act-task-done": 338
  },
  "days": [
@@ -282,7 +282,7 @@
   },
   {
    "date": "2026-12-18",
-   "visits": 23,
+   "visits": 26,
    "devices": 15,
    "returning": 14
   }
@@ -316,7 +316,7 @@
   "7-plus": 72
  },
  "os": {
-  "ios": 527,
+  "ios": 530,
   "android": 115,
   "desktop": 368
  },
@@ -324,7 +324,7 @@
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 188,
+   "opens": 189,
    "summaries": 77,
    "recordings": 0,
    "zoom": 6
@@ -332,7 +332,7 @@
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 153,
+   "opens": 155,
    "summaries": 35,
    "recordings": 0,
    "zoom": 5
@@ -340,7 +340,7 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 151,
+   "opens": 153,
    "summaries": 69,
    "recordings": 0,
    "zoom": 0
@@ -348,7 +348,7 @@
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 159,
+   "opens": 160,
    "summaries": 37,
    "recordings": 0,
    "zoom": 0
@@ -364,7 +364,7 @@
   {
    "id": "labor",
    "name": "דיני עבודה",
-   "opens": 120,
+   "opens": 121,
    "summaries": 37,
    "recordings": 21,
    "zoom": 0
@@ -372,7 +372,7 @@
   {
    "id": "ketubah",
    "name": "הרי זו כתובתך",
-   "opens": 96,
+   "opens": 97,
    "summaries": 4,
    "recordings": 0,
    "zoom": 0
@@ -1579,10 +1579,10 @@
    "date": "2026-12-18",
    "totals": {
     "people": 284,
-    "visits": 1055,
+    "visits": 1058,
     "returning": 337,
-    "from-homescreen": 276,
-    "scrolled": 575,
+    "from-homescreen": 279,
+    "scrolled": 578,
     "act-task-done": 338
    },
    "acts": {
@@ -1598,13 +1598,13 @@
     "other": 29
    },
    "opens": {
-    "micro": 188,
-    "change": 153,
-    "ob": 151,
-    "decisions": 159,
+    "micro": 189,
+    "change": 155,
+    "ob": 153,
+    "decisions": 160,
     "ai": 103,
-    "labor": 120,
-    "ketubah": 96,
+    "labor": 121,
+    "ketubah": 97,
     "writing-eliav": 33
    }
   }
