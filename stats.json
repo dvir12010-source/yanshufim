@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T11:52+02:00",
+ "updated": "2026-12-18T18:23+02:00",
  "failures": 0,
  "totals": {
   "people": 284,
-  "visits": 1045,
-  "returning": 333,
-  "from-homescreen": 272,
-  "scrolled": 565,
-  "act-task-done": 332
+  "visits": 1055,
+  "returning": 337,
+  "from-homescreen": 276,
+  "scrolled": 575,
+  "act-task-done": 338
  },
  "days": [
   {
@@ -282,73 +282,73 @@
   },
   {
    "date": "2026-12-18",
-   "visits": 12,
-   "devices": 10,
-   "returning": 9
+   "visits": 23,
+   "devices": 15,
+   "returning": 14
   }
  ],
  "acts": {
-  "summary": 253,
+  "summary": 267,
   "folder": 23,
-  "recording": 18,
+  "recording": 21,
   "zoom": 23,
   "lemida": 80,
-  "calendar": 16,
+  "calendar": 17,
   "gmail": 6,
   "copy-mail": 8,
   "install": 13,
-  "other": 28
+  "other": 29
  },
  "stay": {
-  "0-10s": 426,
-  "10-30s": 241,
-  "30-60s": 146,
-  "1-2m": 80,
-  "2-5m": 64,
+  "0-10s": 430,
+  "10-30s": 243,
+  "30-60s": 148,
+  "1-2m": 83,
+  "2-5m": 65,
   "5-10m": 9,
   "10m-plus": 9
  },
  "clicks": {
-  "0": 446,
-  "1": 164,
-  "2-3": 228,
+  "0": 450,
+  "1": 168,
+  "2-3": 229,
   "4-6": 65,
-  "7-plus": 69
+  "7-plus": 72
  },
  "os": {
-  "ios": 523,
-  "android": 114,
-  "desktop": 363
+  "ios": 527,
+  "android": 115,
+  "desktop": 368
  },
  "courses": [
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 183,
-   "summaries": 73,
+   "opens": 188,
+   "summaries": 77,
    "recordings": 0,
    "zoom": 6
   },
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 149,
-   "summaries": 31,
+   "opens": 153,
+   "summaries": 35,
    "recordings": 0,
    "zoom": 5
   },
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 147,
-   "summaries": 68,
+   "opens": 151,
+   "summaries": 69,
    "recordings": 0,
    "zoom": 0
   },
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 158,
+   "opens": 159,
    "summaries": 37,
    "recordings": 0,
    "zoom": 0
@@ -356,7 +356,7 @@
   {
    "id": "ai",
    "name": "בינה מלאכותית",
-   "opens": 101,
+   "opens": 103,
    "summaries": 7,
    "recordings": 0,
    "zoom": 0
@@ -364,16 +364,16 @@
   {
    "id": "labor",
    "name": "דיני עבודה",
-   "opens": 117,
-   "summaries": 33,
-   "recordings": 18,
+   "opens": 120,
+   "summaries": 37,
+   "recordings": 21,
    "zoom": 0
   },
   {
    "id": "ketubah",
    "name": "הרי זו כתובתך",
-   "opens": 93,
-   "summaries": 3,
+   "opens": 96,
+   "summaries": 4,
    "recordings": 0,
    "zoom": 0
   },
@@ -1579,32 +1579,32 @@
    "date": "2026-12-18",
    "totals": {
     "people": 284,
-    "visits": 1045,
-    "returning": 333,
-    "from-homescreen": 272,
-    "scrolled": 565,
-    "act-task-done": 332
+    "visits": 1055,
+    "returning": 337,
+    "from-homescreen": 276,
+    "scrolled": 575,
+    "act-task-done": 338
    },
    "acts": {
-    "summary": 253,
+    "summary": 267,
     "folder": 23,
-    "recording": 18,
+    "recording": 21,
     "zoom": 23,
     "lemida": 80,
-    "calendar": 16,
+    "calendar": 17,
     "gmail": 6,
     "copy-mail": 8,
     "install": 13,
-    "other": 28
+    "other": 29
    },
    "opens": {
-    "micro": 183,
-    "change": 149,
-    "ob": 147,
-    "decisions": 158,
-    "ai": 101,
-    "labor": 117,
-    "ketubah": 93,
+    "micro": 188,
+    "change": 153,
+    "ob": 151,
+    "decisions": 159,
+    "ai": 103,
+    "labor": 120,
+    "ketubah": 96,
     "writing-eliav": 33
    }
   }
