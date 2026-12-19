@@ -1375,7 +1375,13 @@ function openMenu(route) {
       <a href="#install" data-install>הוספה למסך הבית</a>
     </nav>`;
   document.getElementById('scrim').onclick = closeMenu;
-  overlay.querySelectorAll('a').forEach(a => { a.onclick = closeMenu; });
+  // A course link replaces the back step the menu added, so back from the course goes to the page before it
+  overlay.querySelectorAll('a').forEach(a => { a.onclick = e => {
+    const go = a.hash && a.hash !== '#install' && a.hash !== location.hash && history.state && history.state.layer;
+    if (go) e.preventDefault();
+    closeMenu();
+    if (go) location.replace(a.href);
+  }; });
   document.getElementById('menu').setAttribute('aria-expanded', 'true');
 }
 
@@ -1592,7 +1598,7 @@ render();
     // The same summary asked for at another lesson: the open tab moves there instead of opening the page twice
     const bare = u => u.split('#')[0];
     let t = tabs.find(x => x.url === url || (/\/s\//.test(url) && bare(x.url) === bare(url)));
-    if (t && url.includes('#')) try { const w = t.frame.contentWindow; w.location.hash = ''; w.location.hash = url.split('#')[1]; } catch (_) {}
+    if (t && url.includes('#')) try { t.frame.contentWindow.location.replace('#' + url.split('#')[1]); } catch (_) {} // replace: a jump inside the tab adds no back step
     if (!t) {
       const pdf = /\.pdf$/i.test(new URL(url).pathname);
       const drawn = pdf && !desktop.matches;
@@ -1664,6 +1670,24 @@ render();
     if (!b) return;
     if (b.dataset.tab === 'home') goHome();
     else { active = tabs[+b.dataset.tab]; draw(); }
+  });
+
+  // Phone back button (Dvir, 13/12, as in LIMDU): while the menu, a help window or a file tab is open there is one
+  // extra history step, and back closes the top one, like its X, instead of leaving the site
+  const open_ = () => overlay.children.length > 0 || active !== null;
+  let backing = false;
+  function sync() {
+    const o = open_(), h = !!(history.state && history.state.layer);
+    if (o && !h) history.pushState({ layer: 1 }, '');
+    else if (!o && h && !backing) { backing = true; history.back(); }
+  }
+  new MutationObserver(sync).observe(overlay, { childList: true });
+  new MutationObserver(sync).observe(app, { attributes: true, attributeFilter: ['hidden'] });
+  addEventListener('popstate', () => {
+    if (backing) { backing = false; return sync(); }
+    if (overlay.children.length) closeMenu();
+    else if (active !== null) goHome();
+    setTimeout(sync, 0);
   });
 })();
 </script>
