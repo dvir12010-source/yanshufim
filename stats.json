@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:41+02:00",
+ "updated": "2026-12-19T02:43+02:00",
  "failures": 0,
  "totals": {
   "people": 284,
@@ -285,6 +285,12 @@
    "visits": 26,
    "devices": 15,
    "returning": 14
+  },
+  {
+   "date": "2026-12-19",
+   "visits": 0,
+   "devices": 0,
+   "returning": 0
   }
  ],
  "acts": {
@@ -1577,6 +1583,39 @@
   },
   {
    "date": "2026-12-18",
+   "totals": {
+    "people": 284,
+    "visits": 1058,
+    "returning": 337,
+    "from-homescreen": 279,
+    "scrolled": 578,
+    "act-task-done": 338
+   },
+   "acts": {
+    "summary": 267,
+    "folder": 23,
+    "recording": 21,
+    "zoom": 23,
+    "lemida": 80,
+    "calendar": 17,
+    "gmail": 6,
+    "copy-mail": 8,
+    "install": 13,
+    "other": 29
+   },
+   "opens": {
+    "micro": 189,
+    "change": 155,
+    "ob": 153,
+    "decisions": 160,
+    "ai": 103,
+    "labor": 121,
+    "ketubah": 97,
+    "writing-eliav": 33
+   }
+  },
+  {
+   "date": "2026-12-19",
    "totals": {
     "people": 284,
     "visits": 1058,
