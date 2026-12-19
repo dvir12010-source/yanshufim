@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T15:24+02:00",
+ "updated": "2026-12-19T20:37+02:00",
  "failures": 0,
  "totals": {
   "people": 284,
-  "visits": 1063,
-  "returning": 339,
-  "from-homescreen": 281,
+  "visits": 1064,
+  "returning": 340,
+  "from-homescreen": 282,
   "scrolled": 580,
   "act-task-done": 338
  },
@@ -288,9 +288,9 @@
   },
   {
    "date": "2026-12-19",
-   "visits": 5,
-   "devices": 2,
-   "returning": 2
+   "visits": 6,
+   "devices": 3,
+   "returning": 3
   }
  ],
  "acts": {
@@ -322,7 +322,7 @@
   "7-plus": 72
  },
  "os": {
-  "ios": 535,
+  "ios": 536,
   "android": 115,
   "desktop": 368
  },
@@ -1618,9 +1618,9 @@
    "date": "2026-12-19",
    "totals": {
     "people": 284,
-    "visits": 1063,
-    "returning": 339,
-    "from-homescreen": 281,
+    "visits": 1064,
+    "returning": 340,
+    "from-homescreen": 282,
     "scrolled": 580,
     "act-task-done": 338
    },
