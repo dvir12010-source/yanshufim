@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T08:31+02:00",
+ "updated": "2026-12-19T15:24+02:00",
  "failures": 0,
  "totals": {
   "people": 284,
-  "visits": 1058,
-  "returning": 337,
-  "from-homescreen": 279,
-  "scrolled": 578,
+  "visits": 1063,
+  "returning": 339,
+  "from-homescreen": 281,
+  "scrolled": 580,
   "act-task-done": 338
  },
  "days": [
@@ -288,13 +288,13 @@
   },
   {
    "date": "2026-12-19",
-   "visits": 0,
-   "devices": 0,
-   "returning": 0
+   "visits": 5,
+   "devices": 2,
+   "returning": 2
   }
  ],
  "acts": {
-  "summary": 267,
+  "summary": 273,
   "folder": 23,
   "recording": 21,
   "zoom": 23,
@@ -306,23 +306,23 @@
   "other": 29
  },
  "stay": {
-  "0-10s": 430,
-  "10-30s": 243,
+  "0-10s": 431,
+  "10-30s": 244,
   "30-60s": 148,
-  "1-2m": 83,
+  "1-2m": 84,
   "2-5m": 65,
   "5-10m": 9,
   "10m-plus": 9
  },
  "clicks": {
-  "0": 450,
-  "1": 168,
+  "0": 451,
+  "1": 169,
   "2-3": 229,
-  "4-6": 65,
+  "4-6": 66,
   "7-plus": 72
  },
  "os": {
-  "ios": 530,
+  "ios": 535,
   "android": 115,
   "desktop": 368
  },
@@ -338,7 +338,7 @@
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 155,
+   "opens": 156,
    "summaries": 35,
    "recordings": 0,
    "zoom": 5
@@ -346,16 +346,16 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 153,
-   "summaries": 69,
+   "opens": 155,
+   "summaries": 72,
    "recordings": 0,
    "zoom": 0
   },
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 160,
-   "summaries": 37,
+   "opens": 161,
+   "summaries": 38,
    "recordings": 0,
    "zoom": 0
   },
@@ -370,8 +370,8 @@
   {
    "id": "labor",
    "name": "דיני עבודה",
-   "opens": 121,
-   "summaries": 37,
+   "opens": 123,
+   "summaries": 39,
    "recordings": 21,
    "zoom": 0
   },
@@ -1618,14 +1618,14 @@
    "date": "2026-12-19",
    "totals": {
     "people": 284,
-    "visits": 1058,
-    "returning": 337,
-    "from-homescreen": 279,
-    "scrolled": 578,
+    "visits": 1063,
+    "returning": 339,
+    "from-homescreen": 281,
+    "scrolled": 580,
     "act-task-done": 338
    },
    "acts": {
-    "summary": 267,
+    "summary": 273,
     "folder": 23,
     "recording": 21,
     "zoom": 23,
@@ -1638,11 +1638,11 @@
    },
    "opens": {
     "micro": 189,
-    "change": 155,
-    "ob": 153,
-    "decisions": 160,
+    "change": 156,
+    "ob": 155,
+    "decisions": 161,
     "ai": 103,
-    "labor": 121,
+    "labor": 123,
     "ketubah": 97,
     "writing-eliav": 33
    }
