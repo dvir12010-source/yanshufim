@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:38+02:00",
+ "updated": "2026-12-21T00:35+02:00",
  "failures": 0,
  "totals": {
   "people": 285,
@@ -297,15 +297,21 @@
    "visits": 8,
    "devices": 5,
    "returning": 5
+  },
+  {
+   "date": "2026-12-21",
+   "visits": 0,
+   "devices": 0,
+   "returning": 0
   }
  ],
  "acts": {
-  "summary": 282,
+  "summary": 285,
   "folder": 23,
   "recording": 21,
   "zoom": 23,
   "lemida": 80,
-  "calendar": 17,
+  "calendar": 18,
   "gmail": 6,
   "copy-mail": 8,
   "install": 13,
@@ -336,8 +342,8 @@
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 191,
-   "summaries": 80,
+   "opens": 192,
+   "summaries": 82,
    "recordings": 0,
    "zoom": 6
   },
@@ -352,8 +358,8 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 158,
-   "summaries": 76,
+   "opens": 159,
+   "summaries": 77,
    "recordings": 0,
    "zoom": 0
   },
@@ -1679,6 +1685,39 @@
     "micro": 191,
     "change": 157,
     "ob": 158,
+    "decisions": 162,
+    "ai": 105,
+    "labor": 128,
+    "ketubah": 99,
+    "writing-eliav": 34
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "totals": {
+    "people": 285,
+    "visits": 1075,
+    "returning": 346,
+    "from-homescreen": 288,
+    "scrolled": 586,
+    "act-task-done": 340
+   },
+   "acts": {
+    "summary": 285,
+    "folder": 23,
+    "recording": 21,
+    "zoom": 23,
+    "lemida": 80,
+    "calendar": 18,
+    "gmail": 6,
+    "copy-mail": 8,
+    "install": 13,
+    "other": 29
+   },
+   "opens": {
+    "micro": 192,
+    "change": 157,
+    "ob": 159,
     "decisions": 162,
     "ai": 105,
     "labor": 128,
