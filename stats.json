@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T15:34+02:00",
+ "updated": "2026-12-20T20:38+02:00",
  "failures": 0,
  "totals": {
   "people": 285,
-  "visits": 1073,
-  "returning": 344,
-  "from-homescreen": 287,
-  "scrolled": 585,
-  "act-task-done": 339
+  "visits": 1075,
+  "returning": 346,
+  "from-homescreen": 288,
+  "scrolled": 586,
+  "act-task-done": 340
  },
  "days": [
   {
@@ -294,13 +294,13 @@
   },
   {
    "date": "2026-12-20",
-   "visits": 6,
-   "devices": 3,
-   "returning": 3
+   "visits": 8,
+   "devices": 5,
+   "returning": 5
   }
  ],
  "acts": {
-  "summary": 281,
+  "summary": 282,
   "folder": 23,
   "recording": 21,
   "zoom": 23,
@@ -313,7 +313,7 @@
  },
  "stay": {
   "0-10s": 431,
-  "10-30s": 245,
+  "10-30s": 247,
   "30-60s": 154,
   "1-2m": 85,
   "2-5m": 68,
@@ -322,15 +322,15 @@
  },
  "clicks": {
   "0": 452,
-  "1": 173,
-  "2-3": 233,
+  "1": 174,
+  "2-3": 234,
   "4-6": 66,
   "7-plus": 74
  },
  "os": {
-  "ios": 540,
+  "ios": 541,
   "android": 115,
-  "desktop": 373
+  "desktop": 374
  },
  "courses": [
   {
@@ -376,8 +376,8 @@
   {
    "id": "labor",
    "name": "דיני עבודה",
-   "opens": 127,
-   "summaries": 40,
+   "opens": 128,
+   "summaries": 41,
    "recordings": 21,
    "zoom": 0
   },
@@ -1657,14 +1657,14 @@
    "date": "2026-12-20",
    "totals": {
     "people": 285,
-    "visits": 1073,
-    "returning": 344,
-    "from-homescreen": 287,
-    "scrolled": 585,
-    "act-task-done": 339
+    "visits": 1075,
+    "returning": 346,
+    "from-homescreen": 288,
+    "scrolled": 586,
+    "act-task-done": 340
    },
    "acts": {
-    "summary": 281,
+    "summary": 282,
     "folder": 23,
     "recording": 21,
     "zoom": 23,
@@ -1681,7 +1681,7 @@
     "ob": 158,
     "decisions": 162,
     "ai": 105,
-    "labor": 127,
+    "labor": 128,
     "ketubah": 99,
     "writing-eliav": 34
    }
