@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22T11:13+02:00",
+ "updated": "2026-12-22T18:59+02:00",
  "failures": 0,
  "totals": {
   "people": 288,
-  "visits": 1093,
-  "returning": 353,
-  "from-homescreen": 300,
-  "scrolled": 598,
-  "act-task-done": 340
+  "visits": 1098,
+  "returning": 357,
+  "from-homescreen": 303,
+  "scrolled": 602,
+  "act-task-done": 347
  },
  "days": [
   {
@@ -306,13 +306,13 @@
   },
   {
    "date": "2026-12-22",
-   "visits": 2,
-   "devices": 1,
-   "returning": 1
+   "visits": 8,
+   "devices": 6,
+   "returning": 6
   }
  ],
  "acts": {
-  "summary": 306,
+  "summary": 311,
   "folder": 23,
   "recording": 21,
   "zoom": 23,
@@ -324,23 +324,23 @@
   "other": 31
  },
  "stay": {
-  "0-10s": 438,
+  "0-10s": 439,
   "10-30s": 254,
-  "30-60s": 156,
-  "1-2m": 86,
-  "2-5m": 68,
+  "30-60s": 158,
+  "1-2m": 87,
+  "2-5m": 69,
   "5-10m": 11,
   "10m-plus": 9
  },
  "clicks": {
-  "0": 457,
+  "0": 458,
   "1": 179,
-  "2-3": 240,
+  "2-3": 242,
   "4-6": 68,
-  "7-plus": 75
+  "7-plus": 77
  },
  "os": {
-  "ios": 554,
+  "ios": 559,
   "android": 115,
   "desktop": 379
  },
@@ -348,15 +348,15 @@
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 199,
-   "summaries": 92,
+   "opens": 200,
+   "summaries": 93,
    "recordings": 0,
    "zoom": 6
   },
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 162,
+   "opens": 163,
    "summaries": 39,
    "recordings": 0,
    "zoom": 5
@@ -364,23 +364,23 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 166,
-   "summaries": 84,
+   "opens": 168,
+   "summaries": 86,
    "recordings": 0,
    "zoom": 0
   },
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 162,
-   "summaries": 38,
+   "opens": 165,
+   "summaries": 40,
    "recordings": 0,
    "zoom": 0
   },
   {
    "id": "ai",
    "name": "בינה מלאכותית",
-   "opens": 105,
+   "opens": 106,
    "summaries": 7,
    "recordings": 0,
    "zoom": 0
@@ -388,7 +388,7 @@
   {
    "id": "labor",
    "name": "דיני עבודה",
-   "opens": 129,
+   "opens": 131,
    "summaries": 41,
    "recordings": 21,
    "zoom": 0
@@ -1735,14 +1735,14 @@
    "date": "2026-12-22",
    "totals": {
     "people": 288,
-    "visits": 1093,
-    "returning": 353,
-    "from-homescreen": 300,
-    "scrolled": 598,
-    "act-task-done": 340
+    "visits": 1098,
+    "returning": 357,
+    "from-homescreen": 303,
+    "scrolled": 602,
+    "act-task-done": 347
    },
    "acts": {
-    "summary": 306,
+    "summary": 311,
     "folder": 23,
     "recording": 21,
     "zoom": 23,
@@ -1754,12 +1754,12 @@
     "other": 31
    },
    "opens": {
-    "micro": 199,
-    "change": 162,
-    "ob": 166,
-    "decisions": 162,
-    "ai": 105,
-    "labor": 129,
+    "micro": 200,
+    "change": 163,
+    "ob": 168,
+    "decisions": 165,
+    "ai": 106,
+    "labor": 131,
     "ketubah": 99,
     "writing-eliav": 34
    }
