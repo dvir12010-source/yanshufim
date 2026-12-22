@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T03:39+02:00",
+ "updated": "2026-12-22T11:13+02:00",
  "failures": 0,
  "totals": {
   "people": 288,
-  "visits": 1091,
-  "returning": 352,
-  "from-homescreen": 298,
-  "scrolled": 596,
+  "visits": 1093,
+  "returning": 353,
+  "from-homescreen": 300,
+  "scrolled": 598,
   "act-task-done": 340
  },
  "days": [
@@ -306,13 +306,13 @@
   },
   {
    "date": "2026-12-22",
-   "visits": 0,
-   "devices": 0,
-   "returning": 0
+   "visits": 2,
+   "devices": 1,
+   "returning": 1
   }
  ],
  "acts": {
-  "summary": 305,
+  "summary": 306,
   "folder": 23,
   "recording": 21,
   "zoom": 23,
@@ -321,13 +321,13 @@
   "gmail": 6,
   "copy-mail": 8,
   "install": 14,
-  "other": 30
+  "other": 31
  },
  "stay": {
   "0-10s": 438,
   "10-30s": 254,
-  "30-60s": 155,
-  "1-2m": 85,
+  "30-60s": 156,
+  "1-2m": 86,
   "2-5m": 68,
   "5-10m": 11,
   "10m-plus": 9
@@ -335,12 +335,12 @@
  "clicks": {
   "0": 457,
   "1": 179,
-  "2-3": 239,
+  "2-3": 240,
   "4-6": 68,
-  "7-plus": 74
+  "7-plus": 75
  },
  "os": {
-  "ios": 552,
+  "ios": 554,
   "android": 115,
   "desktop": 379
  },
@@ -348,8 +348,8 @@
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 197,
-   "summaries": 91,
+   "opens": 199,
+   "summaries": 92,
    "recordings": 0,
    "zoom": 6
   },
@@ -1735,14 +1735,14 @@
    "date": "2026-12-22",
    "totals": {
     "people": 288,
-    "visits": 1091,
-    "returning": 352,
-    "from-homescreen": 298,
-    "scrolled": 596,
+    "visits": 1093,
+    "returning": 353,
+    "from-homescreen": 300,
+    "scrolled": 598,
     "act-task-done": 340
    },
    "acts": {
-    "summary": 305,
+    "summary": 306,
     "folder": 23,
     "recording": 21,
     "zoom": 23,
@@ -1751,10 +1751,10 @@
     "gmail": 6,
     "copy-mail": 8,
     "install": 14,
-    "other": 30
+    "other": 31
    },
    "opens": {
-    "micro": 197,
+    "micro": 199,
     "change": 162,
     "ob": 166,
     "decisions": 162,
