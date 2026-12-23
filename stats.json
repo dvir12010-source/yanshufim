@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T19:59+02:00",
+ "updated": "2026-12-24T01:17+02:00",
  "failures": 0,
  "totals": {
   "people": 289,
-  "visits": 1113,
+  "visits": 1115,
   "returning": 367,
-  "from-homescreen": 307,
-  "scrolled": 611,
+  "from-homescreen": 309,
+  "scrolled": 613,
   "act-task-done": 356
  },
  "days": [
@@ -312,9 +312,15 @@
   },
   {
    "date": "2026-12-23",
-   "visits": 13,
+   "visits": 15,
    "devices": 9,
    "returning": 8
+  },
+  {
+   "date": "2026-12-24",
+   "visits": 0,
+   "devices": 0,
+   "returning": 0
   }
  ],
  "acts": {
@@ -331,9 +337,9 @@
  },
  "stay": {
   "0-10s": 441,
-  "10-30s": 258,
+  "10-30s": 259,
   "30-60s": 162,
-  "1-2m": 88,
+  "1-2m": 89,
   "2-5m": 69,
   "5-10m": 12,
   "10m-plus": 10
@@ -341,12 +347,12 @@
  "clicks": {
   "0": 463,
   "1": 179,
-  "2-3": 247,
-  "4-6": 69,
+  "2-3": 248,
+  "4-6": 70,
   "7-plus": 79
  },
  "os": {
-  "ios": 567,
+  "ios": 569,
   "android": 115,
   "desktop": 386
  },
@@ -354,7 +360,7 @@
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 204,
+   "opens": 206,
    "summaries": 98,
    "recordings": 0,
    "zoom": 6
@@ -1794,6 +1800,39 @@
    },
    "opens": {
     "micro": 204,
+    "change": 165,
+    "ob": 172,
+    "decisions": 169,
+    "ai": 108,
+    "labor": 133,
+    "ketubah": 101,
+    "writing-eliav": 34
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "totals": {
+    "people": 289,
+    "visits": 1115,
+    "returning": 367,
+    "from-homescreen": 309,
+    "scrolled": 613,
+    "act-task-done": 356
+   },
+   "acts": {
+    "summary": 327,
+    "folder": 23,
+    "recording": 22,
+    "zoom": 23,
+    "lemida": 83,
+    "calendar": 18,
+    "gmail": 6,
+    "copy-mail": 8,
+    "install": 14,
+    "other": 31
+   },
+   "opens": {
+    "micro": 206,
     "change": 165,
     "ob": 172,
     "decisions": 169,
