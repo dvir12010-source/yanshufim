@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T04:38+02:00",
+ "updated": "2026-12-23T12:30+02:00",
  "failures": 0,
  "totals": {
   "people": 288,
-  "visits": 1100,
-  "returning": 359,
-  "from-homescreen": 304,
-  "scrolled": 603,
-  "act-task-done": 348
+  "visits": 1103,
+  "returning": 362,
+  "from-homescreen": 305,
+  "scrolled": 605,
+  "act-task-done": 350
  },
  "days": [
   {
@@ -312,13 +312,13 @@
   },
   {
    "date": "2026-12-23",
-   "visits": 0,
-   "devices": 0,
-   "returning": 0
+   "visits": 3,
+   "devices": 3,
+   "returning": 3
   }
  ],
  "acts": {
-  "summary": 312,
+  "summary": 314,
   "folder": 23,
   "recording": 22,
   "zoom": 23,
@@ -333,20 +333,20 @@
   "0-10s": 439,
   "10-30s": 256,
   "30-60s": 158,
-  "1-2m": 87,
+  "1-2m": 88,
   "2-5m": 69,
-  "5-10m": 11,
-  "10m-plus": 9
+  "5-10m": 12,
+  "10m-plus": 10
  },
  "clicks": {
-  "0": 459,
+  "0": 460,
   "1": 179,
   "2-3": 243,
   "4-6": 68,
-  "7-plus": 77
+  "7-plus": 79
  },
  "os": {
-  "ios": 559,
+  "ios": 562,
   "android": 115,
   "desktop": 381
  },
@@ -354,8 +354,8 @@
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 200,
-   "summaries": 93,
+   "opens": 201,
+   "summaries": 94,
    "recordings": 0,
    "zoom": 6
   },
@@ -370,7 +370,7 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 168,
+   "opens": 169,
    "summaries": 86,
    "recordings": 0,
    "zoom": 0
@@ -378,15 +378,15 @@
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 165,
-   "summaries": 40,
+   "opens": 168,
+   "summaries": 41,
    "recordings": 0,
    "zoom": 0
   },
   {
    "id": "ai",
    "name": "בינה מלאכותית",
-   "opens": 106,
+   "opens": 107,
    "summaries": 7,
    "recordings": 0,
    "zoom": 0
@@ -1774,14 +1774,14 @@
    "date": "2026-12-23",
    "totals": {
     "people": 288,
-    "visits": 1100,
-    "returning": 359,
-    "from-homescreen": 304,
-    "scrolled": 603,
-    "act-task-done": 348
+    "visits": 1103,
+    "returning": 362,
+    "from-homescreen": 305,
+    "scrolled": 605,
+    "act-task-done": 350
    },
    "acts": {
-    "summary": 312,
+    "summary": 314,
     "folder": 23,
     "recording": 22,
     "zoom": 23,
@@ -1793,11 +1793,11 @@
     "other": 31
    },
    "opens": {
-    "micro": 200,
+    "micro": 201,
     "change": 163,
-    "ob": 168,
-    "decisions": 165,
-    "ai": 106,
+    "ob": 169,
+    "decisions": 168,
+    "ai": 107,
     "labor": 132,
     "ketubah": 101,
     "writing-eliav": 34
