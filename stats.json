@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T12:30+02:00",
+ "updated": "2026-12-23T19:59+02:00",
  "failures": 0,
  "totals": {
-  "people": 288,
-  "visits": 1103,
-  "returning": 362,
-  "from-homescreen": 305,
-  "scrolled": 605,
-  "act-task-done": 350
+  "people": 289,
+  "visits": 1113,
+  "returning": 367,
+  "from-homescreen": 307,
+  "scrolled": 611,
+  "act-task-done": 356
  },
  "days": [
   {
@@ -312,17 +312,17 @@
   },
   {
    "date": "2026-12-23",
-   "visits": 3,
-   "devices": 3,
-   "returning": 3
+   "visits": 13,
+   "devices": 9,
+   "returning": 8
   }
  ],
  "acts": {
-  "summary": 314,
+  "summary": 327,
   "folder": 23,
   "recording": 22,
   "zoom": 23,
-  "lemida": 82,
+  "lemida": 83,
   "calendar": 18,
   "gmail": 6,
   "copy-mail": 8,
@@ -330,63 +330,63 @@
   "other": 31
  },
  "stay": {
-  "0-10s": 439,
-  "10-30s": 256,
-  "30-60s": 158,
+  "0-10s": 441,
+  "10-30s": 258,
+  "30-60s": 162,
   "1-2m": 88,
   "2-5m": 69,
   "5-10m": 12,
   "10m-plus": 10
  },
  "clicks": {
-  "0": 460,
+  "0": 463,
   "1": 179,
-  "2-3": 243,
-  "4-6": 68,
+  "2-3": 247,
+  "4-6": 69,
   "7-plus": 79
  },
  "os": {
-  "ios": 562,
+  "ios": 567,
   "android": 115,
-  "desktop": 381
+  "desktop": 386
  },
  "courses": [
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 201,
-   "summaries": 94,
+   "opens": 204,
+   "summaries": 98,
    "recordings": 0,
    "zoom": 6
   },
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 163,
-   "summaries": 39,
+   "opens": 165,
+   "summaries": 41,
    "recordings": 0,
    "zoom": 5
   },
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 169,
-   "summaries": 86,
+   "opens": 172,
+   "summaries": 91,
    "recordings": 0,
    "zoom": 0
   },
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 168,
-   "summaries": 41,
+   "opens": 169,
+   "summaries": 42,
    "recordings": 0,
    "zoom": 0
   },
   {
    "id": "ai",
    "name": "בינה מלאכותית",
-   "opens": 107,
+   "opens": 108,
    "summaries": 7,
    "recordings": 0,
    "zoom": 0
@@ -394,8 +394,8 @@
   {
    "id": "labor",
    "name": "דיני עבודה",
-   "opens": 132,
-   "summaries": 42,
+   "opens": 133,
+   "summaries": 43,
    "recordings": 22,
    "zoom": 0
   },
@@ -1773,19 +1773,19 @@
   {
    "date": "2026-12-23",
    "totals": {
-    "people": 288,
-    "visits": 1103,
-    "returning": 362,
-    "from-homescreen": 305,
-    "scrolled": 605,
-    "act-task-done": 350
+    "people": 289,
+    "visits": 1113,
+    "returning": 367,
+    "from-homescreen": 307,
+    "scrolled": 611,
+    "act-task-done": 356
    },
    "acts": {
-    "summary": 314,
+    "summary": 327,
     "folder": 23,
     "recording": 22,
     "zoom": 23,
-    "lemida": 82,
+    "lemida": 83,
     "calendar": 18,
     "gmail": 6,
     "copy-mail": 8,
@@ -1793,12 +1793,12 @@
     "other": 31
    },
    "opens": {
-    "micro": 201,
-    "change": 163,
-    "ob": 169,
-    "decisions": 168,
-    "ai": 107,
-    "labor": 132,
+    "micro": 204,
+    "change": 165,
+    "ob": 172,
+    "decisions": 169,
+    "ai": 108,
+    "labor": 133,
     "ketubah": 101,
     "writing-eliav": 34
    }
