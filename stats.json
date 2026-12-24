@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T01:17+02:00",
+ "updated": "2026-12-24T05:29+02:00",
  "failures": 0,
  "totals": {
-  "people": 289,
-  "visits": 1115,
+  "people": 290,
+  "visits": 1116,
   "returning": 367,
   "from-homescreen": 309,
-  "scrolled": 613,
+  "scrolled": 614,
   "act-task-done": 356
  },
  "days": [
@@ -318,13 +318,13 @@
   },
   {
    "date": "2026-12-24",
-   "visits": 0,
-   "devices": 0,
+   "visits": 1,
+   "devices": 1,
    "returning": 0
   }
  ],
  "acts": {
-  "summary": 327,
+  "summary": 335,
   "folder": 23,
   "recording": 22,
   "zoom": 23,
@@ -340,19 +340,19 @@
   "10-30s": 259,
   "30-60s": 162,
   "1-2m": 89,
-  "2-5m": 69,
+  "2-5m": 70,
   "5-10m": 12,
   "10m-plus": 10
  },
  "clicks": {
   "0": 463,
   "1": 179,
-  "2-3": 248,
+  "2-3": 249,
   "4-6": 70,
   "7-plus": 79
  },
  "os": {
-  "ios": 569,
+  "ios": 570,
   "android": 115,
   "desktop": 386
  },
@@ -360,8 +360,8 @@
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 206,
-   "summaries": 98,
+   "opens": 207,
+   "summaries": 100,
    "recordings": 0,
    "zoom": 6
   },
@@ -376,16 +376,16 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 172,
-   "summaries": 91,
+   "opens": 173,
+   "summaries": 94,
    "recordings": 0,
    "zoom": 0
   },
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 169,
-   "summaries": 42,
+   "opens": 170,
+   "summaries": 44,
    "recordings": 0,
    "zoom": 0
   },
@@ -400,8 +400,8 @@
   {
    "id": "labor",
    "name": "דיני עבודה",
-   "opens": 133,
-   "summaries": 43,
+   "opens": 134,
+   "summaries": 44,
    "recordings": 22,
    "zoom": 0
   },
@@ -1812,15 +1812,15 @@
   {
    "date": "2026-12-24",
    "totals": {
-    "people": 289,
-    "visits": 1115,
+    "people": 290,
+    "visits": 1116,
     "returning": 367,
     "from-homescreen": 309,
-    "scrolled": 613,
+    "scrolled": 614,
     "act-task-done": 356
    },
    "acts": {
-    "summary": 327,
+    "summary": 335,
     "folder": 23,
     "recording": 22,
     "zoom": 23,
@@ -1832,12 +1832,12 @@
     "other": 31
    },
    "opens": {
-    "micro": 206,
+    "micro": 207,
     "change": 165,
-    "ob": 172,
-    "decisions": 169,
+    "ob": 173,
+    "decisions": 170,
     "ai": 108,
-    "labor": 133,
+    "labor": 134,
     "ketubah": 101,
     "writing-eliav": 34
    }
