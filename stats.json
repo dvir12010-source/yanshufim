@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24T05:29+02:00",
+ "updated": "2026-12-24T13:44+02:00",
  "failures": 0,
  "totals": {
-  "people": 290,
-  "visits": 1116,
-  "returning": 367,
-  "from-homescreen": 309,
-  "scrolled": 614,
-  "act-task-done": 356
+  "people": 291,
+  "visits": 1123,
+  "returning": 371,
+  "from-homescreen": 315,
+  "scrolled": 619,
+  "act-task-done": 361
  },
  "days": [
   {
@@ -318,13 +318,13 @@
   },
   {
    "date": "2026-12-24",
-   "visits": 1,
-   "devices": 1,
-   "returning": 0
+   "visits": 9,
+   "devices": 7,
+   "returning": 5
   }
  ],
  "acts": {
-  "summary": 335,
+  "summary": 340,
   "folder": 23,
   "recording": 22,
   "zoom": 23,
@@ -332,27 +332,27 @@
   "calendar": 18,
   "gmail": 6,
   "copy-mail": 8,
-  "install": 14,
+  "install": 16,
   "other": 31
  },
  "stay": {
-  "0-10s": 441,
-  "10-30s": 259,
-  "30-60s": 162,
-  "1-2m": 89,
+  "0-10s": 443,
+  "10-30s": 260,
+  "30-60s": 164,
+  "1-2m": 91,
   "2-5m": 70,
   "5-10m": 12,
   "10m-plus": 10
  },
  "clicks": {
-  "0": 463,
-  "1": 179,
-  "2-3": 249,
-  "4-6": 70,
-  "7-plus": 79
+  "0": 464,
+  "1": 181,
+  "2-3": 251,
+  "4-6": 71,
+  "7-plus": 80
  },
  "os": {
-  "ios": 570,
+  "ios": 577,
   "android": 115,
   "desktop": 386
  },
@@ -360,32 +360,32 @@
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 207,
-   "summaries": 100,
+   "opens": 210,
+   "summaries": 101,
    "recordings": 0,
    "zoom": 6
   },
   {
    "id": "change",
    "name": "ניהול שינויים",
-   "opens": 165,
-   "summaries": 41,
+   "opens": 167,
+   "summaries": 42,
    "recordings": 0,
    "zoom": 5
   },
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 173,
-   "summaries": 94,
+   "opens": 176,
+   "summaries": 96,
    "recordings": 0,
    "zoom": 0
   },
   {
    "id": "decisions",
    "name": "קבלת החלטות",
-   "opens": 170,
-   "summaries": 44,
+   "opens": 171,
+   "summaries": 45,
    "recordings": 0,
    "zoom": 0
   },
@@ -1812,15 +1812,15 @@
   {
    "date": "2026-12-24",
    "totals": {
-    "people": 290,
-    "visits": 1116,
-    "returning": 367,
-    "from-homescreen": 309,
-    "scrolled": 614,
-    "act-task-done": 356
+    "people": 291,
+    "visits": 1123,
+    "returning": 371,
+    "from-homescreen": 315,
+    "scrolled": 619,
+    "act-task-done": 361
    },
    "acts": {
-    "summary": 335,
+    "summary": 340,
     "folder": 23,
     "recording": 22,
     "zoom": 23,
@@ -1828,14 +1828,14 @@
     "calendar": 18,
     "gmail": 6,
     "copy-mail": 8,
-    "install": 14,
+    "install": 16,
     "other": 31
    },
    "opens": {
-    "micro": 207,
-    "change": 165,
-    "ob": 173,
-    "decisions": 170,
+    "micro": 210,
+    "change": 167,
+    "ob": 176,
+    "decisions": 171,
     "ai": 108,
     "labor": 134,
     "ketubah": 101,
