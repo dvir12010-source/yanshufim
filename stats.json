@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T20:58+02:00",
+ "updated": "2026-12-25T01:37+02:00",
  "failures": 0,
  "totals": {
   "people": 291,
-  "visits": 1130,
-  "returning": 373,
-  "from-homescreen": 321,
-  "scrolled": 624,
+  "visits": 1132,
+  "returning": 374,
+  "from-homescreen": 323,
+  "scrolled": 626,
   "act-task-done": 361
  },
  "days": [
@@ -318,9 +318,15 @@
   },
   {
    "date": "2026-12-24",
-   "visits": 16,
-   "devices": 9,
-   "returning": 7
+   "visits": 18,
+   "devices": 10,
+   "returning": 8
+  },
+  {
+   "date": "2026-12-25",
+   "visits": 0,
+   "devices": 0,
+   "returning": 0
   }
  ],
  "acts": {
@@ -337,7 +343,7 @@
  },
  "stay": {
   "0-10s": 444,
-  "10-30s": 264,
+  "10-30s": 265,
   "30-60s": 165,
   "1-2m": 92,
   "2-5m": 70,
@@ -349,10 +355,10 @@
   "1": 181,
   "2-3": 257,
   "4-6": 72,
-  "7-plus": 80
+  "7-plus": 81
  },
  "os": {
-  "ios": 583,
+  "ios": 585,
   "android": 115,
   "desktop": 387
  },
@@ -360,7 +366,7 @@
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 213,
+   "opens": 215,
    "summaries": 105,
    "recordings": 0,
    "zoom": 6
@@ -376,7 +382,7 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 178,
+   "opens": 179,
    "summaries": 98,
    "recordings": 0,
    "zoom": 0
@@ -1835,6 +1841,39 @@
     "micro": 213,
     "change": 169,
     "ob": 178,
+    "decisions": 173,
+    "ai": 109,
+    "labor": 135,
+    "ketubah": 102,
+    "writing-eliav": 34
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "totals": {
+    "people": 291,
+    "visits": 1132,
+    "returning": 374,
+    "from-homescreen": 323,
+    "scrolled": 626,
+    "act-task-done": 361
+   },
+   "acts": {
+    "summary": 353,
+    "folder": 23,
+    "recording": 22,
+    "zoom": 23,
+    "lemida": 83,
+    "calendar": 18,
+    "gmail": 6,
+    "copy-mail": 8,
+    "install": 16,
+    "other": 32
+   },
+   "opens": {
+    "micro": 215,
+    "change": 169,
+    "ob": 179,
     "decisions": 173,
     "ai": 109,
     "labor": 135,
