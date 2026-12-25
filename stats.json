@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T16:55+02:00",
+ "updated": "2026-12-25T22:41+02:00",
  "failures": 0,
  "totals": {
   "people": 291,
-  "visits": 1146,
+  "visits": 1147,
   "returning": 385,
   "from-homescreen": 331,
   "scrolled": 633,
-  "act-task-done": 361
+  "act-task-done": 362
  },
  "days": [
   {
@@ -324,13 +324,13 @@
   },
   {
    "date": "2026-12-25",
-   "visits": 14,
+   "visits": 15,
    "devices": 11,
    "returning": 11
   }
  ],
  "acts": {
-  "summary": 355,
+  "summary": 356,
   "folder": 23,
   "recording": 22,
   "zoom": 35,
@@ -358,7 +358,7 @@
   "7-plus": 82
  },
  "os": {
-  "ios": 596,
+  "ios": 597,
   "android": 116,
   "desktop": 389
  },
@@ -407,7 +407,7 @@
    "id": "labor",
    "name": "דיני עבודה",
    "opens": 135,
-   "summaries": 45,
+   "summaries": 46,
    "recordings": 22,
    "zoom": 0
   },
@@ -1852,14 +1852,14 @@
    "date": "2026-12-25",
    "totals": {
     "people": 291,
-    "visits": 1146,
+    "visits": 1147,
     "returning": 385,
     "from-homescreen": 331,
     "scrolled": 633,
-    "act-task-done": 361
+    "act-task-done": 362
    },
    "acts": {
-    "summary": 355,
+    "summary": 356,
     "folder": 23,
     "recording": 22,
     "zoom": 35,
