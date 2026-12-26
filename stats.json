@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26T22:13+02:00",
+ "updated": "2026-12-27T01:48+02:00",
  "failures": 0,
  "totals": {
   "people": 293,
-  "visits": 1154,
-  "returning": 389,
+  "visits": 1157,
+  "returning": 390,
   "from-homescreen": 334,
-  "scrolled": 638,
+  "scrolled": 641,
   "act-task-done": 364
  },
  "days": [
@@ -330,13 +330,19 @@
   },
   {
    "date": "2026-12-26",
-   "visits": 7,
-   "devices": 6,
-   "returning": 4
+   "visits": 10,
+   "devices": 7,
+   "returning": 5
+  },
+  {
+   "date": "2026-12-27",
+   "visits": 0,
+   "devices": 0,
+   "returning": 0
   }
  ],
  "acts": {
-  "summary": 358,
+  "summary": 364,
   "folder": 23,
   "recording": 22,
   "zoom": 35,
@@ -345,35 +351,35 @@
   "gmail": 6,
   "copy-mail": 8,
   "install": 16,
-  "other": 34
+  "other": 36
  },
  "stay": {
   "0-10s": 453,
   "10-30s": 268,
   "30-60s": 167,
-  "1-2m": 95,
+  "1-2m": 97,
   "2-5m": 71,
   "5-10m": 12,
-  "10m-plus": 11
+  "10m-plus": 12
  },
  "clicks": {
   "0": 469,
   "1": 190,
-  "2-3": 260,
-  "4-6": 73,
+  "2-3": 261,
+  "4-6": 75,
   "7-plus": 82
  },
  "os": {
-  "ios": 603,
-  "android": 116,
+  "ios": 604,
+  "android": 118,
   "desktop": 390
  },
  "courses": [
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 220,
-   "summaries": 107,
+   "opens": 222,
+   "summaries": 113,
    "recordings": 0,
    "zoom": 7
   },
@@ -1911,6 +1917,39 @@
    },
    "opens": {
     "micro": 220,
+    "change": 177,
+    "ob": 181,
+    "decisions": 176,
+    "ai": 111,
+    "labor": 136,
+    "ketubah": 104,
+    "writing-eliav": 34
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "totals": {
+    "people": 293,
+    "visits": 1157,
+    "returning": 390,
+    "from-homescreen": 334,
+    "scrolled": 641,
+    "act-task-done": 364
+   },
+   "acts": {
+    "summary": 364,
+    "folder": 23,
+    "recording": 22,
+    "zoom": 35,
+    "lemida": 83,
+    "calendar": 18,
+    "gmail": 6,
+    "copy-mail": 8,
+    "install": 16,
+    "other": 36
+   },
+   "opens": {
+    "micro": 222,
     "change": 177,
     "ob": 181,
     "decisions": 176,
