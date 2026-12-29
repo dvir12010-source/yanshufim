@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29T06:44+02:00",
+ "updated": "2026-12-29T15:44+02:00",
  "failures": 0,
  "totals": {
-  "people": 301,
-  "visits": 1205,
-  "returning": 408,
-  "from-homescreen": 356,
-  "scrolled": 677,
-  "act-task-done": 373
+  "people": 305,
+  "visits": 1214,
+  "returning": 411,
+  "from-homescreen": 362,
+  "scrolled": 684,
+  "act-task-done": 384
  },
  "days": [
   {
@@ -348,13 +348,13 @@
   },
   {
    "date": "2026-12-29",
-   "visits": 0,
-   "devices": 0,
-   "returning": 0
+   "visits": 9,
+   "devices": 7,
+   "returning": 3
   }
  ],
  "acts": {
-  "summary": 393,
+  "summary": 396,
   "folder": 23,
   "recording": 36,
   "zoom": 35,
@@ -366,32 +366,32 @@
   "other": 36
  },
  "stay": {
-  "0-10s": 464,
-  "10-30s": 285,
+  "0-10s": 466,
+  "10-30s": 288,
   "30-60s": 171,
-  "1-2m": 100,
+  "1-2m": 103,
   "2-5m": 78,
-  "5-10m": 12,
+  "5-10m": 13,
   "10m-plus": 12
  },
  "clicks": {
-  "0": 486,
-  "1": 195,
-  "2-3": 273,
+  "0": 487,
+  "1": 197,
+  "2-3": 277,
   "4-6": 80,
-  "7-plus": 85
+  "7-plus": 87
  },
  "os": {
-  "ios": 636,
+  "ios": 643,
   "android": 123,
-  "desktop": 401
+  "desktop": 403
  },
  "courses": [
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 230,
-   "summaries": 120,
+   "opens": 234,
+   "summaries": 123,
    "recordings": 0,
    "zoom": 7
   },
@@ -406,7 +406,7 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 193,
+   "opens": 194,
    "summaries": 113,
    "recordings": 0,
    "zoom": 0
@@ -438,7 +438,7 @@
   {
    "id": "ketubah",
    "name": "הרי זו כתובתך",
-   "opens": 107,
+   "opens": 108,
    "summaries": 5,
    "recordings": 0,
    "zoom": 0
@@ -2007,15 +2007,15 @@
   {
    "date": "2026-12-29",
    "totals": {
-    "people": 301,
-    "visits": 1205,
-    "returning": 408,
-    "from-homescreen": 356,
-    "scrolled": 677,
-    "act-task-done": 373
+    "people": 305,
+    "visits": 1214,
+    "returning": 411,
+    "from-homescreen": 362,
+    "scrolled": 684,
+    "act-task-done": 384
    },
    "acts": {
-    "summary": 393,
+    "summary": 396,
     "folder": 23,
     "recording": 36,
     "zoom": 35,
@@ -2027,13 +2027,13 @@
     "other": 36
    },
    "opens": {
-    "micro": 230,
+    "micro": 234,
     "change": 185,
-    "ob": 193,
+    "ob": 194,
     "decisions": 181,
     "ai": 117,
     "labor": 140,
-    "ketubah": 107,
+    "ketubah": 108,
     "writing-eliav": 34
    }
   }
