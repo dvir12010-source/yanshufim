@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-30T19:48+02:00",
+ "updated": "2026-12-31T01:49+02:00",
  "failures": 0,
  "totals": {
   "people": 314,
-  "visits": 1238,
-  "returning": 422,
-  "from-homescreen": 369,
-  "scrolled": 704,
-  "act-task-done": 421
+  "visits": 1240,
+  "returning": 423,
+  "from-homescreen": 370,
+  "scrolled": 706,
+  "act-task-done": 426
  },
  "days": [
   {
@@ -354,9 +354,15 @@
   },
   {
    "date": "2026-12-30",
-   "visits": 12,
-   "devices": 11,
-   "returning": 7
+   "visits": 14,
+   "devices": 12,
+   "returning": 8
+  },
+  {
+   "date": "2026-12-31",
+   "visits": 0,
+   "devices": 0,
+   "returning": 0
   }
  ],
  "acts": {
@@ -364,33 +370,33 @@
   "folder": 23,
   "recording": 37,
   "zoom": 35,
-  "lemida": 95,
+  "lemida": 97,
   "calendar": 18,
-  "gmail": 8,
+  "gmail": 9,
   "copy-mail": 8,
   "install": 18,
   "other": 36
  },
  "stay": {
   "0-10s": 472,
-  "10-30s": 292,
+  "10-30s": 293,
   "30-60s": 175,
-  "1-2m": 107,
+  "1-2m": 108,
   "2-5m": 80,
   "5-10m": 13,
   "10m-plus": 13
  },
  "clicks": {
   "0": 492,
-  "1": 201,
+  "1": 203,
   "2-3": 283,
   "4-6": 83,
   "7-plus": 90
  },
  "os": {
-  "ios": 657,
+  "ios": 658,
   "android": 124,
-  "desktop": 412
+  "desktop": 413
  },
  "courses": [
   {
@@ -436,7 +442,7 @@
   {
    "id": "labor",
    "name": "דיני עבודה",
-   "opens": 144,
+   "opens": 147,
    "summaries": 53,
    "recordings": 37,
    "zoom": 0
@@ -2072,6 +2078,39 @@
     "decisions": 184,
     "ai": 119,
     "labor": 144,
+    "ketubah": 109,
+    "writing-eliav": 36
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "totals": {
+    "people": 314,
+    "visits": 1240,
+    "returning": 423,
+    "from-homescreen": 370,
+    "scrolled": 706,
+    "act-task-done": 426
+   },
+   "acts": {
+    "summary": 409,
+    "folder": 23,
+    "recording": 37,
+    "zoom": 35,
+    "lemida": 97,
+    "calendar": 18,
+    "gmail": 9,
+    "copy-mail": 8,
+    "install": 18,
+    "other": 36
+   },
+   "opens": {
+    "micro": 238,
+    "change": 188,
+    "ob": 201,
+    "decisions": 184,
+    "ai": 119,
+    "labor": 147,
     "ketubah": 109,
     "writing-eliav": 36
    }
