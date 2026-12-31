@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T17:29+02:00",
+ "updated": "2026-12-31T23:59+02:00",
  "failures": 0,
  "totals": {
   "people": 314,
-  "visits": 1242,
-  "returning": 425,
+  "visits": 1243,
+  "returning": 426,
   "from-homescreen": 372,
-  "scrolled": 708,
+  "scrolled": 709,
   "act-task-done": 426
  },
  "days": [
@@ -360,13 +360,13 @@
   },
   {
    "date": "2026-12-31",
-   "visits": 2,
-   "devices": 2,
-   "returning": 2
+   "visits": 3,
+   "devices": 3,
+   "returning": 3
   }
  ],
  "acts": {
-  "summary": 409,
+  "summary": 411,
   "folder": 23,
   "recording": 37,
   "zoom": 35,
@@ -378,32 +378,32 @@
   "other": 36
  },
  "stay": {
-  "0-10s": 472,
+  "0-10s": 473,
   "10-30s": 294,
   "30-60s": 176,
-  "1-2m": 108,
+  "1-2m": 109,
   "2-5m": 80,
   "5-10m": 13,
   "10m-plus": 13
  },
  "clicks": {
-  "0": 492,
+  "0": 493,
   "1": 204,
-  "2-3": 283,
+  "2-3": 284,
   "4-6": 84,
   "7-plus": 90
  },
  "os": {
   "ios": 660,
   "android": 124,
-  "desktop": 413
+  "desktop": 414
  },
  "courses": [
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 239,
-   "summaries": 125,
+   "opens": 240,
+   "summaries": 127,
    "recordings": 0,
    "zoom": 7
   },
@@ -2086,14 +2086,14 @@
    "date": "2026-12-31",
    "totals": {
     "people": 314,
-    "visits": 1242,
-    "returning": 425,
+    "visits": 1243,
+    "returning": 426,
     "from-homescreen": 372,
-    "scrolled": 708,
+    "scrolled": 709,
     "act-task-done": 426
    },
    "acts": {
-    "summary": 409,
+    "summary": 411,
     "folder": 23,
     "recording": 37,
     "zoom": 35,
@@ -2105,7 +2105,7 @@
     "other": 36
    },
    "opens": {
-    "micro": 239,
+    "micro": 240,
     "change": 189,
     "ob": 201,
     "decisions": 184,
