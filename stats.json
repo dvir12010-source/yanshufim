@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T13:29+02:00",
+ "updated": "2027-01-01T22:07+02:00",
  "failures": 0,
  "totals": {
-  "people": 317,
-  "visits": 1275,
-  "returning": 435,
+  "people": 318,
+  "visits": 1277,
+  "returning": 436,
   "from-homescreen": 390,
-  "scrolled": 716,
+  "scrolled": 717,
   "act-task-done": 440
  },
  "days": [
@@ -366,13 +366,13 @@
   },
   {
    "date": "2027-01-01",
-   "visits": 33,
-   "devices": 13,
-   "returning": 10
+   "visits": 35,
+   "devices": 15,
+   "returning": 11
   }
  ],
  "acts": {
-  "summary": 415,
+  "summary": 416,
   "folder": 23,
   "recording": 37,
   "zoom": 58,
@@ -384,8 +384,8 @@
   "other": 37
  },
  "stay": {
-  "0-10s": 497,
-  "10-30s": 296,
+  "0-10s": 498,
+  "10-30s": 297,
   "30-60s": 180,
   "1-2m": 111,
   "2-5m": 82,
@@ -393,22 +393,22 @@
   "10m-plus": 13
  },
  "clicks": {
-  "0": 508,
+  "0": 509,
   "1": 216,
-  "2-3": 290,
+  "2-3": 291,
   "4-6": 84,
   "7-plus": 92
  },
  "os": {
-  "ios": 676,
+  "ios": 677,
   "android": 130,
-  "desktop": 424
+  "desktop": 425
  },
  "courses": [
   {
    "id": "micro",
    "name": "כלכלה מיקרו",
-   "opens": 243,
+   "opens": 244,
    "summaries": 131,
    "recordings": 0,
    "zoom": 9
@@ -424,8 +424,8 @@
   {
    "id": "ob",
    "name": "התנהגות ארגונית",
-   "opens": 201,
-   "summaries": 116,
+   "opens": 202,
+   "summaries": 117,
    "recordings": 0,
    "zoom": 0
   },
@@ -2124,15 +2124,15 @@
   {
    "date": "2027-01-01",
    "totals": {
-    "people": 317,
-    "visits": 1275,
-    "returning": 435,
+    "people": 318,
+    "visits": 1277,
+    "returning": 436,
     "from-homescreen": 390,
-    "scrolled": 716,
+    "scrolled": 717,
     "act-task-done": 440
    },
    "acts": {
-    "summary": 415,
+    "summary": 416,
     "folder": 23,
     "recording": 37,
     "zoom": 58,
@@ -2144,9 +2144,9 @@
     "other": 37
    },
    "opens": {
-    "micro": 243,
+    "micro": 244,
     "change": 194,
-    "ob": 201,
+    "ob": 202,
     "decisions": 186,
     "ai": 120,
     "labor": 147,
